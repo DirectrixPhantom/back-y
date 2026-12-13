@@ -2,7 +2,7 @@ import { S2ImageAdd } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import { useEditor } from '../context'
 import { COMIC_PAGES } from '../kit/comicPages'
-import { type Kit, loadKit, partUrl } from '../kit/kit'
+import { type Kit, loadKit, partUrl, thumbUrl } from '../kit/kit'
 import { LibrarySearch } from './library'
 import styles from './Kit.module.css'
 
@@ -30,7 +30,7 @@ function PartGrid({ kit, ids, background }: { kit: Kit; ids: string[]; backgroun
         const part = kit.parts[id]
         return (
           <button key={id} type="button" className={styles.cell} title={part.name} aria-label={part.name} onClick={() => void editor.insert.kitPart({ url: partUrl(id, part), name: part.name, background })}>
-            <img src={partUrl(id, part)} alt="" loading="lazy" draggable={false} />
+            <img src={thumbUrl(id, part)} alt="" loading="lazy" draggable={false} />
           </button>
         )
       })}

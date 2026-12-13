@@ -44,6 +44,12 @@ for name, sheets in THEMES:
         parts[pid] = {'name': sheet.title(), 'w': w, 'h': h, 'cat': 'Backgrounds', 'tags': [slug(name), 'background'], 'file': pid + ext}
         dst = os.path.join(OUT, pid + ext)
         if not os.path.exists(dst): shutil.copyfile(os.path.join(SCENES, f), dst)
+        # A small preview for the Themes grid only; the page always gets the original file above.
+        os.makedirs(os.path.join(OUT, 'thumbs'), exist_ok=True)
+        thumb = Image.open(os.path.join(SCENES, f)); thumb.thumbnail((480, 480))
+        tname = 'thumbs/' + pid + ext
+        thumb.save(os.path.join(OUT, tname), **({'quality': 90} if ext == '.jpg' else {'optimize': True}))
+        parts[pid]['thumb'] = tname
         ids.append(pid)
     themes.append({'slug': slug(name), 'name': name, 'parts': ids})
 

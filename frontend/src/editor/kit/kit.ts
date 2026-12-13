@@ -9,6 +9,8 @@ export interface KitPart {
   fits?: string
   /** File name in public/kit when it is not `<id>.png` (Yacermino's background pictures keep their own format). */
   file?: string
+  /** A small preview in public/kit for the pickers (the page gets `file`). */
+  thumb?: string
 }
 export interface KitGroup {
   name: string
@@ -34,3 +36,4 @@ export function loadKit(): Promise<Kit> {
 }
 
 export const partUrl = (id: string, part?: KitPart): string => `${import.meta.env.BASE_URL}kit/${part?.file ?? `${id}.png`}`
+export const thumbUrl = (id: string, part?: KitPart): string => (part?.thumb ? `${import.meta.env.BASE_URL}kit/${part.thumb}` : partUrl(id, part))
