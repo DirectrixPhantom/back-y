@@ -50,7 +50,7 @@
   border-radius: 8px;
   background: none;
   color: var(--ed-text);
-  font: 600 var(--spectrum-font-size-100) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-100) var(--font-sans);
   cursor: pointer;
   transition: background var(--ed-dur);
 }
@@ -90,7 +90,7 @@
   border-radius: 8px;
   background: transparent;
   color: var(--ed-text);
-  font: 600 var(--spectrum-font-size-100) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-100) var(--font-sans);
   text-align: center;
   text-overflow: ellipsis;
 }

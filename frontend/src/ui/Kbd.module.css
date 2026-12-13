@@ -10,8 +10,8 @@
   border-bottom-width: 2px;
   border-radius: var(--radius-sm);
   font-family: var(--font-sans);
-  font-size: var(--text-xs);
-  font-weight: 600;
+  font-size: var(--spectrum-font-size-50);
+  font-weight: var(--spectrum-bold-font-weight);
   color: var(--color-text-muted);
-  line-height: 1;
+  line-height: var(--spectrum-line-height-100);
 }

@@ -23,8 +23,8 @@
 }
 
 .label {
-  font-size: var(--text-sm);
-  font-weight: 600;
+  font-size: var(--spectrum-font-size-75);
+  font-weight: var(--spectrum-bold-font-weight);
   color: var(--color-text);
 }
 
@@ -33,12 +33,12 @@
 }
 
 .hint {
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--color-text-muted);
 }
 
 .error {
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--color-danger);
-  font-weight: 500;
+  font-weight: var(--spectrum-medium-font-weight);
 }

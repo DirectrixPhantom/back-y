@@ -6,7 +6,7 @@
   border: 1px solid var(--color-brand);
   border-radius: var(--radius-sm);
   box-shadow: var(--focus-ring);
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
   color: var(--color-text);
 }
 

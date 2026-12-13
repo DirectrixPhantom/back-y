@@ -15,7 +15,7 @@
   border-radius: var(--radius-lg);
   background: transparent;
   color: var(--color-text-muted);
-  font: 500 var(--text-sm) / 1.4 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
   text-align: center;
   cursor: pointer;
   transition:
@@ -29,7 +29,7 @@
 }
 .zone strong {
   color: var(--color-text);
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 .zone u {
   color: var(--color-brand);
@@ -52,7 +52,7 @@
 .limits {
   margin: calc(-1 * var(--spectrum-spacing-75)) 0 0;
   color: var(--color-text-muted);
-  font: 400 var(--text-xs) / 1.4 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-200) var(--font-sans);
   text-align: center;
 }
 
@@ -71,7 +71,7 @@
   border-radius: var(--radius-md);
   background: var(--color-warning-soft);
   color: var(--color-warning);
-  font: 500 var(--text-xs) / 1.4 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-200) var(--font-sans);
 }
 
 .list {
@@ -111,7 +111,7 @@
   background: var(--color-bg-muted);
   color: var(--color-text);
   font-size: var(--spectrum-font-size-600);
-  line-height: 1;
+  line-height: var(--spectrum-line-height-100);
 }
 
 .itemBody {
@@ -124,14 +124,14 @@
 .itemTitle {
   overflow: hidden;
   font-size: var(--spectrum-font-size-200);
-  font-weight: 600;
-  line-height: 1.25;
+  font-weight: var(--spectrum-bold-font-weight);
+  line-height: var(--spectrum-line-height-100);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 .itemMeta {
   color: var(--color-text-muted);
-  font: 400 var(--text-xs) / 1.4 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-200) var(--font-sans);
   overflow-wrap: anywhere;
 }
 
@@ -155,7 +155,7 @@
   gap: var(--spectrum-spacing-85);
   margin-top: var(--spectrum-spacing-50);
   color: var(--color-text);
-  font: 500 var(--text-xs) / 1.4 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-200) var(--font-sans);
 }
 .done svg {
   flex: none;
@@ -168,7 +168,7 @@
   gap: var(--spectrum-spacing-85);
   margin-top: var(--spectrum-spacing-50);
   color: var(--color-danger);
-  font: 500 var(--text-xs) / 1.4 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-200) var(--font-sans);
 }
 .problem svg {
   flex: none;
@@ -184,7 +184,7 @@
   border-radius: var(--radius-md);
   background: var(--color-brand-soft);
   color: var(--color-text);
-  font: 600 var(--text-sm) / 1.4 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
 }
 .success svg {
   flex: none;
@@ -197,11 +197,11 @@
   gap: var(--spectrum-spacing-85);
 }
 .label {
-  font: 600 var(--text-sm) / 1.2 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .label span {
   color: var(--color-text-muted);
-  font-weight: 400;
+  font-weight: var(--spectrum-regular-font-weight);
 }
 .input {
   width: 100%;
@@ -211,7 +211,7 @@
   border-radius: var(--radius-md);
   background: var(--color-surface);
   color: var(--color-text);
-  font: 500 var(--text-sm) / 1 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .input:focus {
   outline: none;
@@ -224,7 +224,7 @@
 .hint {
   margin: 0;
   color: var(--color-text-muted);
-  font: 400 var(--text-xs) / 1.5 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-200) var(--font-sans);
 }
 
 .licence {
@@ -236,7 +236,7 @@
   border-radius: var(--radius-md);
   background: var(--color-bg-subtle);
   color: var(--color-text-muted);
-  font: 400 var(--text-xs) / 1.5 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-200) var(--font-sans);
 }
 .licence svg {
   flex: none;

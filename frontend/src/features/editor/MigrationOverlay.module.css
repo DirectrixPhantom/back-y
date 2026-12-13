@@ -9,7 +9,7 @@
   align-items: center;
   gap: var(--spectrum-spacing-200);
   color: var(--color-text-muted);
-  font-weight: 500;
+  font-weight: var(--spectrum-medium-font-weight);
 }
 
 .progress {

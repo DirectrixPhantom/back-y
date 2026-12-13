@@ -90,7 +90,7 @@
 .title {
   overflow: hidden;
   color: var(--color-text);
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -101,7 +101,7 @@
 }
 
 .meta {
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--color-text-muted);
 }
 

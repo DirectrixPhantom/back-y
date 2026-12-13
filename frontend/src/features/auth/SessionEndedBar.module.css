@@ -19,8 +19,8 @@
 .text {
   flex: 1;
   margin: 0;
-  font-size: var(--text-sm);
-  line-height: 1.45;
+  font-size: var(--spectrum-font-size-75);
+  line-height: var(--spectrum-line-height-200);
   overflow-wrap: anywhere;
 }
 

@@ -63,7 +63,7 @@
 }
 
 .title {
-  font-size: var(--text-xl);
+  font-size: var(--spectrum-font-size-300);
 }
 
 .srOnly {
@@ -78,7 +78,7 @@
 
 .description {
   color: var(--color-text-muted);
-  font-size: var(--text-base);
+  font-size: var(--spectrum-font-size-100);
 }
 
 .header > :last-child:not(.headings) {

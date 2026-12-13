@@ -29,7 +29,7 @@
 }
 
 .gateTitle {
-  font-size: var(--text-2xl);
+  font-size: var(--spectrum-font-size-500);
 }
 
 .gateLead {
@@ -46,7 +46,7 @@
   display: none;
   align-items: center;
   gap: var(--spectrum-spacing-100);
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--color-text-muted);
 }
 

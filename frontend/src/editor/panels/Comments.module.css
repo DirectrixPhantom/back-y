@@ -17,7 +17,7 @@
   border-radius: 12px;
   background: var(--ed-surface);
   color: var(--ed-text);
-  font: 400 var(--spectrum-font-size-100) / 1.4 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-200) var(--font-sans);
   resize: vertical;
 }
 .text:focus {
@@ -38,7 +38,7 @@
   align-items: center;
   gap: var(--spectrum-spacing-85);
   color: var(--ed-text-dim);
-  font: 500 var(--spectrum-font-size-75) / 1.2 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .pin input {
   accent-color: var(--color-brand);
@@ -75,7 +75,7 @@
   border-radius: 50%;
   background: var(--color-brand-soft);
   color: var(--color-brand);
-  font: 700 var(--spectrum-font-size-50) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .avatarImage {
   width: 100%;
@@ -94,16 +94,16 @@
 }
 .who strong {
   color: var(--ed-text);
-  font: 700 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .who small {
   color: var(--ed-text-dim);
-  font: 400 var(--spectrum-font-size-50) / 1.3 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .words {
   margin: var(--spectrum-spacing-50) 0 0;
   color: var(--ed-text);
-  font: 400 var(--spectrum-font-size-100) / 1.45 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-200) var(--font-sans);
   overflow-wrap: anywhere;
   white-space: pre-wrap;
 }
@@ -130,7 +130,7 @@
   border-radius: 999px;
   background: var(--ed-surface-3);
   color: var(--ed-text-dim);
-  font: 600 var(--spectrum-font-size-25) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-25) / var(--spectrum-line-height-100) var(--font-sans);
   cursor: pointer;
 }
 .page:hover {
@@ -143,19 +143,19 @@
 .heading {
   margin: 0;
   color: var(--ed-text-dim);
-  font: 600 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .state {
   margin: 0;
   padding: var(--spectrum-spacing-400) var(--spectrum-spacing-200);
   color: var(--ed-text-dim);
-  font: 400 var(--spectrum-font-size-75) / 1.5 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
   text-align: center;
 }
 .error {
   margin: 0;
   color: var(--ed-danger);
-  font: 500 var(--spectrum-font-size-75) / 1.4 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
 }
 
 .list {
@@ -184,7 +184,7 @@
   border-radius: 999px;
   background: var(--color-bg-muted);
   color: var(--color-text-muted);
-  font: 600 var(--spectrum-font-size-25) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-25) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .entryAction {
   position: absolute;
@@ -213,14 +213,14 @@
 .help {
   margin: calc(-1 * var(--spectrum-spacing-85)) 0 0;
   color: var(--ed-text-dim);
-  font: 400 var(--spectrum-font-size-75) / 1.45 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
 }
 .filters {
   width: 100%;
 }
 .counter {
   color: var(--ed-text-dim);
-  font: 500 var(--spectrum-font-size-50) / 1 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .pinChip {
   gap: var(--spectrum-spacing-75);
@@ -235,7 +235,7 @@
   border-radius: 7px;
   background: var(--color-brand);
   color: var(--color-on-brand);
-  font: 700 var(--spectrum-font-size-25) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-25) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .thread[data-resolved] .chipNumber {
   background: var(--color-text-muted);
@@ -256,5 +256,5 @@
   border-radius: 12px;
   background: var(--color-danger-soft);
   color: var(--color-danger);
-  font: 500 var(--spectrum-font-size-75) / 1.4 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
 }

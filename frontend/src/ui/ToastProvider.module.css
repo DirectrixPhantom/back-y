@@ -60,13 +60,13 @@
 }
 
 .title {
-  font-size: var(--text-base);
-  font-weight: 600;
+  font-size: var(--spectrum-font-size-100);
+  font-weight: var(--spectrum-bold-font-weight);
 }
 
 .description {
   margin-top: var(--spectrum-spacing-50);
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--color-text-muted);
 }
 
@@ -74,8 +74,8 @@
   flex: none;
   padding: var(--spectrum-spacing-75) var(--spectrum-spacing-100);
   border-radius: var(--radius-sm);
-  font-size: var(--text-sm);
-  font-weight: 700;
+  font-size: var(--spectrum-font-size-75);
+  font-weight: var(--spectrum-bold-font-weight);
   color: var(--color-brand-strong);
 }
 

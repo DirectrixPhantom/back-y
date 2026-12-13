@@ -119,8 +119,8 @@
 }
 .input span {
   color: var(--color-text-subtle);
-  font: 600 var(--spectrum-font-size-25) / 1 var(--font-sans);
-  letter-spacing: 0.04em;
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-25) / var(--spectrum-line-height-100) var(--font-sans);
+  
   text-align: center;
 }
 .input input {
@@ -131,7 +131,7 @@
   border-radius: var(--radius-sm);
   background: var(--color-surface);
   color: var(--color-text);
-  font: 600 var(--text-xs) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
   text-align: center;
   text-transform: uppercase;
   font-variant-numeric: tabular-nums;
@@ -163,7 +163,7 @@
 }
 .rowLabel {
   color: var(--color-text-muted);
-  font: 600 var(--text-xs) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .swatches {
   display: flex;

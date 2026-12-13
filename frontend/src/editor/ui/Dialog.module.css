@@ -33,15 +33,15 @@
 
 .title {
   margin: 0;
-  font: 700 var(--text-xl) / 1.2 var(--font-display);
-  letter-spacing: -0.01em;
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-300) / var(--spectrum-line-height-100) var(--font-display);
+  
 }
 
 .desc {
   margin: 0;
   padding: 0 var(--spectrum-spacing-400);
   color: var(--color-text-muted);
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
 }
 
 .body {

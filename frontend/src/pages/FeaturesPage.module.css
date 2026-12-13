@@ -25,17 +25,17 @@
   color: var(--color-text-muted);
   font-family: var(--font-hand);
   font-size: var(--spectrum-font-size-600);
-  font-weight: 700;
-  line-height: 1;
+  font-weight: var(--spectrum-bold-font-weight);
+  line-height: var(--spectrum-line-height-100);
   transform: rotate(-2deg);
 }
 
 .heading {
   max-width: 36rem;
   margin-top: var(--spectrum-spacing-200);
-  font-size: clamp(var(--spectrum-font-size-800), 4vw, var(--spectrum-font-size-1100));
-  font-weight: 600;
-  letter-spacing: -0.03em;
+  font-size: var(--spectrum-font-size-1100);
+  font-weight: var(--spectrum-bold-font-weight);
+  
 }
 
 /* Features: plain cards, one per feature */
@@ -71,8 +71,8 @@
 .noteTitle {
   color: var(--ink);
   font-size: var(--spectrum-font-size-300);
-  font-weight: 700;
-  letter-spacing: -0.01em;
+  font-weight: var(--spectrum-bold-font-weight);
+  
 }
 
 .noteText {
@@ -122,20 +122,20 @@
   font-family: var(--font-display);
   font-size: var(--spectrum-font-size-800);
   font-style: italic;
-  font-weight: 700;
-  line-height: 1;
+  font-weight: var(--spectrum-bold-font-weight);
+  line-height: var(--spectrum-line-height-100);
 }
 
 .stepTitle {
   margin-top: var(--spectrum-spacing-100);
   font-size: var(--spectrum-font-size-500);
-  font-weight: 700;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 
 .stepText {
   max-width: 19rem;
   color: var(--color-text-muted);
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 
 .end {

@@ -54,8 +54,8 @@
   box-shadow: 4px 4px 0 var(--pastel-pink);
   font-family: var(--font-hand);
   font-size: var(--spectrum-font-size-700);
-  font-weight: 700;
-  line-height: 1;
+  font-weight: var(--spectrum-bold-font-weight);
+  line-height: var(--spectrum-line-height-100);
   white-space: nowrap;
   transform: rotate(6deg);
 }
@@ -66,7 +66,7 @@
   left: -4rem;
   color: var(--pastel-blush);
   font-size: var(--spectrum-font-size-500);
-  line-height: 1.1;
+  line-height: var(--spectrum-line-height-100);
   transform: rotate(-14deg);
 }
 
@@ -117,16 +117,16 @@
 
 .title {
   margin-top: var(--spectrum-spacing-400);
-  font-size: clamp(var(--spectrum-font-size-1000), 6vw, var(--spectrum-font-size-1400));
-  font-weight: 600;
-  line-height: 1.02;
-  letter-spacing: -0.035em;
+  font-size: var(--spectrum-font-size-1400);
+  font-weight: var(--spectrum-bold-font-weight);
+  line-height: var(--spectrum-line-height-100);
+  
 }
 
 .accent {
   position: relative;
   z-index: 0;
-  font-weight: 700;
+  font-weight: var(--spectrum-bold-font-weight);
   white-space: nowrap;
 }
 
@@ -148,7 +148,7 @@
   margin-top: var(--spectrum-spacing-400);
   color: var(--color-text-muted);
   font-size: var(--spectrum-font-size-300);
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 
 /* Create a design */
@@ -169,8 +169,8 @@
   color: var(--accent-lilac);
   font-family: var(--font-hand);
   font-size: var(--spectrum-font-size-600);
-  font-weight: 700;
-  line-height: 1.05;
+  font-weight: var(--spectrum-bold-font-weight);
+  line-height: var(--spectrum-line-height-100);
   text-align: left;
   transform: rotate(-6deg);
 }
@@ -192,8 +192,8 @@
   justify-content: center;
   gap: var(--spectrum-spacing-100) var(--spectrum-spacing-400);
   color: var(--color-text-muted);
-  font-size: var(--text-sm);
-  font-weight: 700;
+  font-size: var(--spectrum-font-size-75);
+  font-weight: var(--spectrum-bold-font-weight);
 }
 
 .perks li::before {
@@ -214,8 +214,8 @@
   color: var(--color-text-muted);
   font-family: var(--font-hand);
   font-size: var(--spectrum-font-size-500);
-  font-weight: 700;
-  line-height: 1;
+  font-weight: var(--spectrum-bold-font-weight);
+  line-height: var(--spectrum-line-height-100);
 }
 
 .chips {
@@ -235,8 +235,8 @@
   border: 1.5px solid var(--color-border-strong);
   border-radius: var(--radius-full);
   color: var(--color-text);
-  font-size: var(--text-sm);
-  font-weight: 700;
+  font-size: var(--spectrum-font-size-75);
+  font-weight: var(--spectrum-bold-font-weight);
   transition:
     transform var(--duration-fast) var(--ease-out),
     border-color var(--duration-fast) var(--ease-out),
@@ -257,7 +257,7 @@
 .customChip {
   height: 2.25rem;
   color: var(--color-brand-strong);
-  font-weight: 700;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 
 @media (max-width: 900px) {

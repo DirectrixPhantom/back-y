@@ -59,7 +59,7 @@
 
 .caption {
   color: var(--color-text-muted);
-  font: 600 var(--spectrum-font-size-50) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
   font-variant-numeric: tabular-nums;
 }
 .active .caption {

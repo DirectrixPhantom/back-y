@@ -8,7 +8,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--spectrum-spacing-100);
-  font: 600 var(--text-sm) / 1.2 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 
 .fieldset {
@@ -22,7 +22,7 @@
 .fieldset legend {
   margin-bottom: var(--spectrum-spacing-100);
   padding: 0;
-  font: 600 var(--text-sm) / 1.2 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 
 .input,
@@ -34,7 +34,7 @@
   border-radius: var(--radius-md);
   background: var(--color-surface);
   color: var(--color-text);
-  font: 500 var(--text-sm) / 1 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .input:focus,
 .filter:focus {
@@ -49,7 +49,7 @@
 .muted {
   margin: 0;
   color: var(--color-text-muted);
-  font: 400 var(--text-xs) / 1.5 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-200) var(--font-sans);
 }
 
 .error {
@@ -58,12 +58,12 @@
   border-radius: var(--radius-md);
   background: var(--color-danger-soft);
   color: var(--color-danger);
-  font: 500 var(--text-sm) / 1.4 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
 }
 small.error {
   padding: 0;
   background: none;
-  font-size: var(--text-xs);
+  font-size: var(--spectrum-font-size-50);
 }
 
 .progress {
@@ -108,7 +108,7 @@ small.error {
 .shortcutGroup h3 {
   margin: 0 0 var(--spectrum-spacing-100);
   color: var(--color-text-muted);
-  font: 600 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .shortcutGroup dl {
   margin: 0;
@@ -120,7 +120,7 @@ small.error {
   gap: var(--spectrum-spacing-200);
   padding: var(--spectrum-spacing-85) 0;
   border-bottom: 1px solid var(--color-border);
-  font: 500 var(--text-sm) / 1.2 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .shortcutRow dd {
   display: flex;
@@ -134,7 +134,7 @@ small.error {
   border-radius: 6px;
   background: var(--color-bg-subtle);
   color: var(--color-text);
-  font: 600 var(--spectrum-font-size-50) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
   white-space: nowrap;
 }
 
@@ -154,7 +154,7 @@ small.error {
 .groupTitle {
   margin: 0 0 var(--spectrum-spacing-100);
   color: var(--color-text-muted);
-  font: 600 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .custom {
   display: flex;
@@ -190,11 +190,11 @@ small.error {
   gap: var(--spectrum-spacing-50);
 }
 .mode strong {
-  font: 700 var(--text-sm) / 1.2 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .mode small {
   color: var(--color-text-muted);
-  font: 400 var(--text-xs) / 1.3 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .modeOn {
   border-color: var(--color-brand);

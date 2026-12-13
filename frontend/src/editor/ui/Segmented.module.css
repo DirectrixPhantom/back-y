@@ -17,7 +17,7 @@
   padding: 0 var(--spectrum-spacing-200);
   border-radius: calc(var(--radius-md) - 3px);
   color: var(--color-text-muted);
-  font: 600 var(--text-xs) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
   cursor: pointer;
   transition: background var(--duration-fast) var(--ease-out), color var(--duration-fast) var(--ease-out);
 }

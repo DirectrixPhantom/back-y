@@ -10,7 +10,7 @@
 .section legend {
   margin-bottom: var(--spectrum-spacing-100);
   padding: 0;
-  font: 600 var(--text-sm) / 1.2 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 
 .field {
@@ -20,7 +20,7 @@
   min-width: 0;
 }
 .fieldLabel {
-  font: 600 var(--text-sm) / 1.2 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .row {
   display: flex;
@@ -40,13 +40,13 @@
 }
 .readout {
   color: var(--color-text-muted);
-  font: 500 var(--text-xs) / 1.3 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
   font-variant-numeric: tabular-nums;
 }
 .hint {
   margin: 0;
   color: var(--color-text-muted);
-  font: 400 var(--text-xs) / 1.5 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-200) var(--font-sans);
 }
 
 .checking {
@@ -55,7 +55,7 @@
   gap: var(--spectrum-spacing-100);
   margin: 0;
   color: var(--color-text-muted);
-  font: 500 var(--text-sm) / 1.4 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
 }
 .spinner {
   width: 14px;
@@ -88,7 +88,7 @@
 }
 .summaryLine {
   margin: 0;
-  font: 600 var(--text-sm) / 1.4 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
   font-variant-numeric: tabular-nums;
 }
 
@@ -105,7 +105,7 @@
   margin: 0;
   padding: var(--spectrum-spacing-100) var(--spectrum-spacing-100);
   border-radius: var(--radius-md);
-  font: 500 var(--text-xs) / 1.45 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-200) var(--font-sans);
 }
 .note {
   background: var(--color-bg-muted);
@@ -139,7 +139,7 @@
   justify-content: space-between;
   gap: var(--spectrum-spacing-200);
   margin: 0;
-  font: 500 var(--text-sm) / 1.4 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
   font-variant-numeric: tabular-nums;
 }
 .progressLine span:last-child {
@@ -159,7 +159,7 @@
 }
 .resultHead h3 {
   margin: 0;
-  font: 700 var(--text-base) / 1.3 var(--font-display);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-100) var(--font-display);
 }
 .tick {
   flex: none;
@@ -175,7 +175,7 @@
 .facts {
   margin: 0;
   color: var(--color-text-muted);
-  font: 500 var(--text-xs) / 1.5 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-200) var(--font-sans);
   font-variant-numeric: tabular-nums;
 }
 .stage {
@@ -206,13 +206,13 @@
 }
 .problem p {
   margin: 0;
-  font: 600 var(--text-sm) / 1.4 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
 }
 .problem .problemHint {
-  font-weight: 400;
+  font-weight: var(--spectrum-regular-font-weight);
 }
 .problem details {
-  font: 400 var(--text-xs) / 1.4 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-200) var(--font-sans);
   word-break: break-word;
 }
 .problemActions {

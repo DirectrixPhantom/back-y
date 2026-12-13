@@ -83,14 +83,14 @@
 .wayTitle {
   color: var(--ink);
   font-size: var(--spectrum-font-size-600);
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-weight: var(--spectrum-bold-font-weight);
+  
 }
 
 .wayText {
   flex: 1;
   color: var(--spectrum-gray-700);
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 
 .wayAction {
@@ -98,7 +98,7 @@
   border: 1px solid var(--color-border-strong);
   background: var(--color-surface);
   color: var(--ink);
-  font-weight: 700;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 
 .wayAction:hover {
@@ -128,21 +128,21 @@
   color: var(--color-text-muted);
   font-family: var(--font-hand);
   font-size: var(--spectrum-font-size-600);
-  font-weight: 700;
-  line-height: 1;
+  font-weight: var(--spectrum-bold-font-weight);
+  line-height: var(--spectrum-line-height-100);
   transform: rotate(-2deg);
   transform-origin: left center;
 }
 
 .noteTitle {
-  font-size: clamp(var(--spectrum-font-size-800), 4vw, var(--spectrum-font-size-1000));
-  font-weight: 600;
-  letter-spacing: -0.03em;
+  font-size: var(--spectrum-font-size-1000);
+  font-weight: var(--spectrum-bold-font-weight);
+  
 }
 
 .noteLead {
   color: var(--color-text-muted);
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 
 .form {

@@ -190,7 +190,7 @@ function samplePages(colors: ThumbColors, width: number, height: number): { from
     ctx.fillStyle = fill
     ctx.fillRect(0, 0, width, height)
     ctx.fillStyle = ink
-    ctx.font = `700 ${Math.round(height * 0.5)}px sans-serif`
+    ctx.font = `700 ${Math.round(height * 0.5)}px Redaction, Georgia, serif`
     ctx.textAlign = 'center'
     ctx.textBaseline = 'middle'
     ctx.fillText(letter, width / 2, height / 2 + height * 0.04)

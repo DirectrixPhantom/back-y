@@ -10,9 +10,9 @@
   border: 1px solid transparent;
   border-radius: var(--radius-full);
   font-family: var(--font-sans);
-  font-size: var(--text-base);
-  font-weight: 600;
-  line-height: 1;
+  font-size: var(--spectrum-font-size-100);
+  font-weight: var(--spectrum-bold-font-weight);
+  line-height: var(--spectrum-line-height-100);
   white-space: nowrap;
   text-decoration: none;
   user-select: none;
@@ -43,20 +43,20 @@
 .button[data-size='sm'] {
   height: 2rem;
   padding: 0 var(--spectrum-spacing-200);
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   gap: var(--spectrum-spacing-75);
 }
 
 .button[data-size='lg'] {
   height: 3rem;
   padding: 0 var(--spectrum-spacing-400);
-  font-size: var(--text-lg);
+  font-size: var(--spectrum-font-size-200);
 }
 
 .button[data-variant='primary'] {
   background: var(--color-cta);
   color: var(--color-on-cta);
-  font-weight: 800;
+  font-weight: var(--spectrum-extra-bold-font-weight);
 }
 
 .button[data-variant='primary']:hover:not(:disabled) {

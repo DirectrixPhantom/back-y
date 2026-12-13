@@ -24,7 +24,7 @@
   background: var(--color-surface-raised);
   color: var(--color-text);
   box-shadow: var(--shadow-lg);
-  font: 500 var(--text-sm) / 1.35 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   animation: toast-in var(--duration-slow) var(--ease-out);
 }
 
@@ -51,7 +51,7 @@
   border: 0;
   background: transparent;
   color: var(--color-brand);
-  font: 700 var(--text-sm) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   cursor: pointer;
   padding: var(--spectrum-spacing-85) var(--spectrum-spacing-100);
   border-radius: var(--radius-sm);

@@ -68,17 +68,17 @@
   color: var(--spectrum-gray-700);
   font-family: var(--font-hand);
   font-size: var(--spectrum-font-size-500);
-  font-weight: 700;
-  line-height: 1;
+  font-weight: var(--spectrum-bold-font-weight);
+  line-height: var(--spectrum-line-height-100);
 }
 
 .cardTitle {
   margin-top: var(--spectrum-spacing-200);
   font-family: var(--font-display);
   font-size: var(--spectrum-font-size-1000);
-  font-weight: 700;
-  line-height: 0.95;
-  letter-spacing: -0.03em;
+  font-weight: var(--spectrum-bold-font-weight);
+  line-height: var(--spectrum-line-height-100);
+  
   text-align: left;
 }
 
@@ -124,8 +124,8 @@
   box-shadow: 4px 4px 0 var(--pastel-pink);
   font-family: var(--font-hand);
   font-size: var(--spectrum-font-size-600);
-  font-weight: 700;
-  line-height: 1;
+  font-weight: var(--spectrum-bold-font-weight);
+  line-height: var(--spectrum-line-height-100);
   transform: rotate(-5deg);
 }
 
@@ -158,8 +158,8 @@
 
 .headline {
   max-width: 22rem;
-  font-size: var(--text-4xl);
-  font-weight: 600;
+  font-size: var(--spectrum-font-size-1100);
+  font-weight: var(--spectrum-bold-font-weight);
   color: var(--ink);
 }
 

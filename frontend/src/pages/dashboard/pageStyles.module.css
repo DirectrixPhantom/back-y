@@ -19,9 +19,9 @@
 }
 
 .title {
-  font-size: var(--text-3xl);
-  font-weight: 600;
-  letter-spacing: -0.03em;
+  font-size: var(--spectrum-font-size-800);
+  font-weight: var(--spectrum-bold-font-weight);
+  
 }
 
 .lead {
@@ -82,7 +82,7 @@
 }
 
 .sectionTitle {
-  font-size: var(--text-lg);
+  font-size: var(--spectrum-font-size-200);
 }
 
 .crumbs {
@@ -90,12 +90,12 @@
   align-items: center;
   gap: var(--spectrum-spacing-100);
   flex-wrap: wrap;
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--color-text-muted);
 }
 
 .crumbs a {
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 
 .skeletonCard {

@@ -72,11 +72,11 @@
 }
 
 .label {
-  font-size: var(--text-base);
+  font-size: var(--spectrum-font-size-100);
   cursor: pointer;
 }
 
 .description {
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--color-text-muted);
 }

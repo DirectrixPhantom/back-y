@@ -14,7 +14,7 @@
   border-radius: var(--ed-radius-sm);
   background: transparent;
   color: var(--ed-text-dim);
-  font: 500 var(--spectrum-font-size-100) / 1.2 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-100) var(--font-sans);
   white-space: nowrap;
   cursor: pointer;
   transition:
@@ -46,7 +46,7 @@
   border-radius: 999px;
   background: var(--color-cta);
   color: var(--color-on-cta);
-  font-weight: 800;
+  font-weight: var(--spectrum-extra-bold-font-weight);
 
 }
 .primary:hover:not(:disabled) {
@@ -172,7 +172,7 @@
   border-radius: 8px;
   background: transparent;
   color: var(--ed-text-dim);
-  font: 500 var(--spectrum-font-size-100) / 1 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-100) var(--font-sans);
   cursor: pointer;
   transition:
     background var(--ed-dur),
@@ -211,7 +211,7 @@
 .toolText {
   white-space: nowrap;
   font-size: var(--spectrum-font-size-75);
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 .textButton {
   padding-inline: var(--spectrum-spacing-100);
@@ -221,7 +221,7 @@
   flex: none;
   padding: 0 var(--spectrum-spacing-100);
   color: var(--ed-text-dim);
-  font: 500 var(--spectrum-font-size-75) / 1 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   white-space: nowrap;
 }
 
@@ -267,7 +267,7 @@
   border-radius: 999px;
   background: var(--ed-surface);
   color: var(--ed-text);
-  font: 500 var(--spectrum-font-size-100) / 1.2 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-100) var(--font-sans);
   text-align: left;
   cursor: pointer;
   transition:
@@ -322,7 +322,7 @@
   border: none;
   background: transparent;
   color: var(--ed-text-dim);
-  font: 600 var(--spectrum-font-size-200) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-200) / var(--spectrum-line-height-100) var(--font-sans);
   cursor: pointer;
   transition: background var(--ed-dur);
 }
@@ -347,7 +347,7 @@
   background: var(--ed-text);
   color: var(--ed-surface);
   text-align: center;
-  font: 600 var(--spectrum-font-size-100) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-100) var(--font-sans);
   appearance: textfield;
   -moz-appearance: textfield;
 }
@@ -373,7 +373,7 @@
 .propLabel {
   margin-bottom: var(--spectrum-spacing-100);
   color: var(--ed-text-dim);
-  font: 600 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .propLabelRow {
   display: flex;
@@ -386,7 +386,7 @@
   border-radius: var(--ed-radius-sm);
   background: var(--ed-surface-2);
   color: var(--ed-text);
-  font: 500 var(--spectrum-font-size-100) / 1.2 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-100) var(--font-sans);
   transition:
     border-color var(--ed-dur),
     box-shadow var(--ed-dur);
@@ -407,7 +407,7 @@
 .hintText {
   margin: var(--spectrum-spacing-100) 0 0;
   color: var(--ed-text-dim);
-  font: 400 var(--spectrum-font-size-50) / 1.5 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-200) var(--font-sans);
 }
 .slider {
   width: 100%;
@@ -480,7 +480,7 @@
   border-radius: 7px;
   background: transparent;
   color: var(--ed-text);
-  font: 400 var(--spectrum-font-size-75) / 1.2 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   text-align: left;
   cursor: pointer;
 }
@@ -499,7 +499,7 @@
 }
 .menuItem[aria-checked='true'] {
   background: var(--ed-accent-glow);
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 /* High contrast: these lists have no tick, so the checked item gets a bar on its left, apart from the focus ring. */
 :global(:root[data-contrast='more']) .menuItem[aria-checked='true'] {
@@ -520,8 +520,8 @@
 .sectionTitle {
   margin: 0 0 var(--spectrum-spacing-100);
   color: var(--ed-text);
-  font: 700 var(--spectrum-font-size-100) / 1.3 var(--font-sans);
-  letter-spacing: 0.1px;
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-100) var(--font-sans);
+  
 }
 .sectionTitle:not(:first-child) {
   margin-top: var(--spectrum-spacing-350);
@@ -554,20 +554,20 @@
   display: block;
   margin-bottom: var(--spectrum-spacing-75);
   color: var(--ed-text-dim);
-  font: 600 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .presetHeading {
   font-size: var(--spectrum-font-size-400);
-  font-weight: 700;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 .presetSub {
   font-size: var(--spectrum-font-size-200);
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 .presetBody {
   color: var(--ed-text-dim);
   font-size: var(--spectrum-font-size-100);
-  font-weight: 400;
+  font-weight: var(--spectrum-regular-font-weight);
 }
 .presetRow {
   display: flex;
@@ -599,7 +599,7 @@
   border-radius: var(--ed-radius);
   background: var(--ed-surface);
   color: var(--ed-text-dim);
-  font: 600 var(--spectrum-font-size-75) / 1.25 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   text-align: center;
   cursor: pointer;
   transition: all var(--ed-dur) var(--ed-ease);
@@ -629,7 +629,7 @@
   border-radius: var(--ed-radius);
   background: transparent;
   color: var(--ed-text-dim);
-  font: 500 var(--spectrum-font-size-100) / 1.4 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-200) var(--font-sans);
   text-align: center;
   cursor: pointer;
   transition: all var(--ed-dur);
@@ -685,7 +685,7 @@
   min-width: 0;
   overflow: hidden;
   color: var(--ed-text-dim);
-  font: 500 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -701,7 +701,7 @@
 .cpTitle {
   margin: var(--spectrum-spacing-200) 0 var(--spectrum-spacing-100);
   color: var(--ed-text-dim);
-  font: 600 var(--spectrum-font-size-50) / 1.2 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .cpTitle:first-child {
   margin-top: var(--spectrum-spacing-50);
@@ -746,7 +746,7 @@
   background: var(--ed-surface-2);
   color: var(--ed-text-dim);
   font-size: var(--spectrum-font-size-200);
-  line-height: 1;
+  line-height: var(--spectrum-line-height-100);
 }
 .cpRainbow {
   background: conic-gradient(from 90deg, #ff0000, #ffff00, #00ff00, #00ffff, #0000ff, #ff00ff, #ff0000);
@@ -777,7 +777,7 @@
   border-radius: 6px;
   background: transparent;
   color: var(--ed-text-dim);
-  font: 600 var(--spectrum-font-size-75) / 1.2 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   cursor: pointer;
 }
 .cpBack:hover {
@@ -817,7 +817,7 @@
   border-radius: 8px;
   background: transparent;
   color: var(--ed-text);
-  font: 600 var(--spectrum-font-size-75) / 1.2 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   text-align: left;
   cursor: pointer;
 }

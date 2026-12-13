@@ -22,8 +22,8 @@
 .sidebarTitle {
   margin: 0;
   color: var(--ed-text);
-  font: 700 var(--spectrum-font-size-400) / 1.2 var(--font-display);
-  letter-spacing: -0.02em;
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-400) / var(--spectrum-line-height-100) var(--font-display);
+  
 }
 .close {
   display: flex;

@@ -11,8 +11,8 @@
 .tab {
   position: relative;
   padding: var(--spectrum-spacing-200) var(--spectrum-spacing-300);
-  font-size: var(--text-base);
-  font-weight: 600;
+  font-size: var(--spectrum-font-size-100);
+  font-weight: var(--spectrum-bold-font-weight);
   color: var(--color-text-muted);
   border-radius: var(--radius-sm) var(--radius-sm) 0 0;
   transition: color var(--duration-fast) var(--ease-out);

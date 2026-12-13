@@ -12,7 +12,7 @@
   align-items: center;
   gap: var(--spectrum-spacing-100);
   align-self: flex-start;
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
   color: var(--color-text-muted);
 }
 
@@ -59,19 +59,19 @@
 }
 
 .title {
-  font-size: clamp(var(--spectrum-font-size-700), 4vw, var(--text-4xl));
-  font-weight: 800;
+  font-size: var(--spectrum-font-size-1100);
+  font-weight: var(--spectrum-extra-bold-font-weight);
 }
 
 .facts {
   color: var(--color-text-muted);
-  font-weight: 500;
+  font-weight: var(--spectrum-medium-font-weight);
 }
 
 .description {
   max-width: 34rem;
   color: var(--color-text-muted);
-  font-size: var(--text-lg);
+  font-size: var(--spectrum-font-size-200);
 }
 
 .tags {
@@ -86,8 +86,8 @@
   background: var(--color-bg-muted);
   border-radius: var(--radius-full);
   color: var(--color-text);
-  font-size: var(--text-sm);
-  font-weight: 500;
+  font-size: var(--spectrum-font-size-75);
+  font-weight: var(--spectrum-medium-font-weight);
 }
 
 .tag:hover {
@@ -104,7 +104,7 @@
 }
 
 .hint {
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--color-text-muted);
 }
 
@@ -117,7 +117,7 @@
 }
 
 .relatedTitle {
-  font-size: var(--text-2xl);
+  font-size: var(--spectrum-font-size-500);
 }
 
 .relatedGrid {

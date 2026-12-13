@@ -18,8 +18,8 @@ body {
   background: var(--color-bg);
   color: var(--color-text);
   font-family: var(--font-sans);
-  font-size: var(--text-base);
-  line-height: var(--leading-normal);
+  font-size: var(--spectrum-font-size-100);
+  line-height: var(--spectrum-line-height-200);
   font-feature-settings: 'cv11', 'ss01';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -37,8 +37,8 @@ h3,
 h4 {
   margin: 0;
   font-family: var(--font-display);
-  line-height: var(--leading-tight);
-  letter-spacing: -0.02em;
+  line-height: var(--spectrum-line-height-100);
+  
   text-wrap: balance;
 }
 
@@ -72,7 +72,7 @@ select,
 textarea {
   font: inherit;
   color: inherit;
-  letter-spacing: inherit;
+  
 }
 
 button {
@@ -110,7 +110,7 @@ code,
 kbd,
 samp {
   font-family: var(--font-mono);
-  font-size: 0.92em;
+  font-size: var(--spectrum-font-size-100);
 }
 
 :focus {
@@ -142,7 +142,6 @@ samp {
   background: var(--pastel-butter);
   color: var(--ink);
 }
-
 
 * {
   scrollbar-width: thin;
@@ -191,7 +190,6 @@ samp {
   --color-brand-fill-active: var(--spectrum-gray-900);
   --color-brand-strong: var(--ink);
 }
-
 
 /* Redaction (headings): Jet's font for the builder, 2026-12-12 */
 @font-face { font-family: 'Redaction'; src: url('../assets/fonts/Redaction-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }

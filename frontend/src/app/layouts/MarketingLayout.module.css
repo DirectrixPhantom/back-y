@@ -63,8 +63,8 @@
   padding: var(--spectrum-spacing-100) var(--spectrum-spacing-200);
   border-radius: var(--radius-md);
   color: var(--color-text-muted);
-  font-weight: 700;
-  font-size: var(--text-base);
+  font-weight: var(--spectrum-bold-font-weight);
+  font-size: var(--spectrum-font-size-100);
   transition: color var(--duration-fast) var(--ease-out);
 }
 
@@ -101,8 +101,8 @@
   color: var(--color-text);
   font-family: var(--font-hand);
   font-size: var(--spectrum-font-size-600);
-  font-weight: 700;
-  line-height: 1;
+  font-weight: var(--spectrum-bold-font-weight);
+  line-height: var(--spectrum-line-height-100);
 }
 
 .signIn:hover {
@@ -121,7 +121,7 @@
   flex: none;
   max-width: 120px;
   min-width: 0;
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--color-text);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
@@ -230,8 +230,8 @@
   margin-bottom: var(--spectrum-spacing-200);
   font-family: var(--font-hand);
   font-size: var(--spectrum-font-size-600);
-  font-weight: 700;
-  letter-spacing: 0;
+  font-weight: var(--spectrum-bold-font-weight);
+  
   color: var(--violet-300);
 }
 
@@ -243,7 +243,7 @@
 
 .footerNav a {
   color: var(--spectrum-gray-100);
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 
 .footerNav a:hover {
@@ -256,7 +256,7 @@
   margin: var(--spectrum-spacing-600) auto 0;
   padding-top: var(--spectrum-spacing-400);
   border-top: 1px dashed var(--spectrum-transparent-white-300);
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--spectrum-gray-500);
 }
 

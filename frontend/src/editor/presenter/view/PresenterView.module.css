@@ -22,14 +22,14 @@
   min-width: 0;
   margin: 0;
   overflow: hidden;
-  font: 700 var(--text-lg) / 1.2 var(--font-display);
-  letter-spacing: -0.01em;
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-200) / var(--spectrum-line-height-100) var(--font-display);
+  
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 .position {
   color: var(--color-text-muted);
-  font: 600 var(--text-sm) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
@@ -40,15 +40,15 @@
   white-space: nowrap;
 }
 .total strong {
-  font: 700 var(--text-2xl) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-500) / var(--spectrum-line-height-100) var(--font-sans);
   font-variant-numeric: tabular-nums;
 }
 
 .label {
   margin: 0;
   color: var(--color-text-muted);
-  font: 700 var(--spectrum-font-size-50) / 1.2 var(--font-sans);
-  letter-spacing: 0.08em;
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
+  
   text-transform: uppercase;
 }
 
@@ -59,7 +59,7 @@
   border-radius: var(--radius-md);
   background: var(--color-warning-soft);
   color: var(--color-warning);
-  font: 600 var(--text-sm) / 1.4 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
 }
 
 .grid {
@@ -109,7 +109,7 @@
   display: grid;
   place-items: center;
   color: var(--color-text-subtle);
-  font: 500 var(--text-sm) / 1 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .endOfShow {
   position: absolute;
@@ -118,7 +118,7 @@
   place-items: center;
   margin: 0;
   color: var(--color-text-muted);
-  font: 600 var(--text-sm) / 1.4 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
   text-align: center;
 }
 
@@ -143,7 +143,7 @@
   transition: transform 250ms linear;
 }
 .timerText {
-  font: 600 var(--text-sm) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
@@ -172,7 +172,7 @@
 .sizeValue {
   min-width: 28px;
   color: var(--color-text-muted);
-  font: 600 var(--spectrum-font-size-50) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
   text-align: center;
   font-variant-numeric: tabular-nums;
 }
@@ -204,7 +204,7 @@
   flex: 1;
   min-height: 0;
   overflow-y: auto;
-  line-height: 1.45;
+  line-height: var(--spectrum-line-height-200);
   white-space: pre-wrap;
   overflow-wrap: anywhere;
   border-radius: var(--radius-sm);
@@ -216,7 +216,7 @@
 .noNotes {
   margin: 0;
   color: var(--color-text-subtle);
-  font-size: var(--text-base);
+  font-size: var(--spectrum-font-size-100);
 }
 
 .controls {
@@ -240,7 +240,7 @@
   border-radius: var(--radius-md);
   background: var(--color-surface);
   color: var(--color-text);
-  font: 600 var(--text-sm) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   cursor: pointer;
   transition: background var(--duration-fast) var(--ease-out);
 }
@@ -287,12 +287,12 @@
 }
 .card h1 {
   margin: 0;
-  font: 700 var(--text-2xl) / 1.2 var(--font-display);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-500) / var(--spectrum-line-height-100) var(--font-display);
 }
 .card p {
   margin: 0;
   max-width: 44ch;
-  font: 400 var(--text-base) / 1.5 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-200) var(--font-sans);
 }
 .hint {
   color: var(--color-text-muted);

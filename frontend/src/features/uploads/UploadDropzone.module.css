@@ -36,13 +36,13 @@
 }
 
 .title {
-  font-weight: 700;
-  font-size: var(--text-lg);
+  font-weight: var(--spectrum-bold-font-weight);
+  font-size: var(--spectrum-font-size-200);
 }
 
 .hint {
   margin-bottom: var(--spectrum-spacing-100);
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--color-text-muted);
 }
 
@@ -106,18 +106,18 @@
 
 .name {
   overflow: hidden;
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
 .meta {
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--color-text-muted);
 }
 
 .error {
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--color-danger);
 }
 

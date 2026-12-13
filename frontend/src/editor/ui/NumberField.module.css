@@ -22,7 +22,7 @@
 .label {
   flex: none;
   color: var(--color-text-subtle);
-  font: 600 var(--text-xs) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
   user-select: none;
 }
 
@@ -47,7 +47,7 @@
   outline: none;
   background: transparent;
   color: var(--color-text);
-  font: 600 var(--text-sm) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   font-variant-numeric: tabular-nums;
 }
 
@@ -58,7 +58,7 @@
 
 .suffix {
   color: var(--color-text-subtle);
-  font: 500 var(--text-xs) / 1 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
 }
 
 .glyph {

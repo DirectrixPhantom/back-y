@@ -60,7 +60,7 @@ export function Rulers({ scrollRef, artboards }: RulersProps) {
         ctx.strokeStyle = fg
         ctx.fillStyle = fg
         ctx.lineWidth = 1
-        ctx.font = '10px system-ui, sans-serif'
+        ctx.font = '10px Redaction, Georgia, serif' // Spectrum font-size-25
         ctx.textBaseline = 'top'
         const startUnit = Math.floor((0 - origin) / pxPerUnit / minor) * minor
         const endUnit = Math.ceil((length - origin) / pxPerUnit / minor) * minor

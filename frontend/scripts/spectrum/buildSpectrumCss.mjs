@@ -10,6 +10,7 @@ const version = JSON.parse(readFileSync(`${pkgDir}package.json`, 'utf8')).versio
 const tokens = JSON.parse(readFileSync(tokensPath, 'utf8'))
 
 const COLOR_SETS = ['light', 'dark', 'wireframe']
+const WEIGHTS = { light: '300', regular: '400', medium: '500', bold: '700', 'extra-bold': '800', black: '900' }
 const SCALE_SETS = ['desktop', 'mobile']
 
 /** The value of a token for one colour scheme and one scale. */
@@ -50,7 +51,8 @@ function block(selector, scheme, scale, onlyChanged) {
     const v = resolve(tokens[name], scheme, scale)
     if (v == null) continue
     if (onlyChanged && v === resolve(tokens[name], 'light', 'desktop')) continue
-    const value = name.endsWith('font-family') && /\s/.test(v) && !v.includes(',') ? `'${v}'` : v
+    // Spectrum names its weights (regular, extra-bold...); CSS needs the numbers Spectrum gives them.
+    const value = name.endsWith('font-weight') && WEIGHTS[v] ? WEIGHTS[v] : name.endsWith('font-family') && /\s/.test(v) && !v.includes(',') ? `'${v}'` : v
     lines.push(`  --spectrum-${name}: ${value};`)
   }
   return `${selector} {\n${lines.join('\n')}\n}\n`

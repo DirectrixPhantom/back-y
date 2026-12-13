@@ -20,7 +20,7 @@
 
 .name {
   overflow: hidden;
-  font-size: var(--text-xl);
+  font-size: var(--spectrum-font-size-300);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -41,12 +41,12 @@
 }
 
 .none {
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--color-text-muted);
 }
 
 .meta {
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--color-text-muted);
 }
 
@@ -62,5 +62,5 @@
   background: var(--color-warning-soft);
   border-radius: var(--radius-md);
   color: var(--color-warning);
-  font-weight: 500;
+  font-weight: var(--spectrum-medium-font-weight);
 }

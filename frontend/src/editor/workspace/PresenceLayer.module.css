@@ -35,7 +35,7 @@
   border-radius: 6px 6px 6px 0;
   background: var(--peer);
   color: var(--peer-text);
-  font: 600 var(--spectrum-font-size-50) / 1.35 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
   text-overflow: ellipsis;
   white-space: nowrap;
   transform: translateY(calc(-100% - 2px));
@@ -73,7 +73,7 @@
   border-radius: 6px;
   background: var(--peer);
   color: var(--peer-text);
-  font: 600 var(--spectrum-font-size-50) / 1.35 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
   text-overflow: ellipsis;
   white-space: nowrap;
   box-shadow: var(--shadow-sm);

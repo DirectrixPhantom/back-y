@@ -11,7 +11,7 @@
   gap: var(--spectrum-spacing-100);
   margin: 0;
   color: var(--color-warning);
-  font: 600 var(--text-sm) / 1.2 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   white-space: nowrap;
 }
 

@@ -1364,7 +1364,7 @@ export class PageCanvas {
     const seg = hint.segments[0]
     if (!seg) return
     const label = `${Math.round(hint.gap)}`
-    ctx.font = `${600} ${11 * px}px system-ui, sans-serif`
+    ctx.font = `700 ${11 * px}px Redaction, Georgia, serif` // Spectrum font-size-50 (11px), bold
     const tw = ctx.measureText(label).width
     const cx = hint.axis === 'x' ? (seg.from + seg.to) / 2 : seg.at
     const cy = hint.axis === 'x' ? seg.at : (seg.from + seg.to) / 2

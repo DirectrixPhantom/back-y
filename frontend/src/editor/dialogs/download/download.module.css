@@ -31,15 +31,15 @@
   margin: 0;
   padding: 0;
   color: var(--color-text-subtle);
-  font: 800 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
-  letter-spacing: 0.06em;
+  font: var(--spectrum-extra-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
+  
   text-transform: uppercase;
 }
 .label small {
   margin-left: auto;
   color: var(--color-text-muted);
-  font: 600 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
-  letter-spacing: 0;
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
+  
   text-transform: none;
   font-variant-numeric: tabular-nums;
 }
@@ -101,19 +101,19 @@
   min-width: 0;
 }
 .purposeText strong {
-  font: 700 var(--spectrum-font-size-100) / 1.25 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .purposeText small {
   color: var(--color-text-muted);
-  font: 500 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .star {
   position: absolute;
   top: 8px;
   right: 8px;
   color: var(--selection-color);
-  font: 800 var(--spectrum-font-size-25) / 1 var(--font-sans);
-  letter-spacing: 0.04em;
+  font: var(--spectrum-extra-bold-font-weight) var(--spectrum-font-size-25) / var(--spectrum-line-height-100) var(--font-sans);
+  
   text-transform: uppercase;
 }
 .purpose:has(.star) .purposeText {
@@ -155,15 +155,15 @@
   box-shadow: inset 0 0 0 1px var(--selection-color);
 }
 .formatCard strong {
-  font: 700 var(--text-sm) / 1.3 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .formatCard small {
   color: var(--color-text-subtle);
-  font: 500 var(--spectrum-font-size-50) / 1.3 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .bytes {
   color: var(--color-text-muted);
-  font: 700 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   font-variant-numeric: tabular-nums;
 }
 .bytes.min {
@@ -188,7 +188,7 @@
   border-radius: 999px;
   background: var(--color-surface);
   color: var(--color-text);
-  font: 700 var(--spectrum-font-size-75) / 1.2 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   cursor: pointer;
 }
 .chip:hover {
@@ -206,7 +206,7 @@
   gap: var(--spectrum-spacing-85);
   margin: 0;
   color: var(--color-text-muted);
-  font: 500 var(--spectrum-font-size-75) / 1.4 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
 }
 .hint :global(svg) {
   flex: none;
@@ -221,7 +221,7 @@
 .error {
   margin: 0;
   color: var(--color-danger);
-  font: 500 var(--text-xs) / 1.4 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-200) var(--font-sans);
 }
 
 /* Quality */
@@ -242,7 +242,7 @@
   border-radius: var(--radius-sm);
   background: var(--color-surface);
   color: var(--color-text);
-  font: 600 var(--text-sm) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
@@ -263,14 +263,14 @@
   border-radius: var(--radius-sm);
   background: var(--color-surface);
   color: var(--color-text-muted);
-  font: 700 var(--spectrum-font-size-75) / 1.15 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   white-space: nowrap;
   cursor: pointer;
 }
 .stop small {
   display: block;
   color: var(--color-text-subtle);
-  font: 600 var(--spectrum-font-size-50) / 1.2 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .stop.on {
   border-color: var(--accent-lilac);
@@ -282,7 +282,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: var(--spectrum-spacing-100);
-  font: 500 var(--text-sm) / 1.3 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .inline input[type='checkbox'] {
   accent-color: var(--selection-color);
@@ -303,7 +303,7 @@
   border-radius: var(--radius-sm);
   background: var(--color-surface);
   color: var(--color-text);
-  font: 600 var(--text-sm) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .sizeInput[aria-invalid='true'] {
   border-color: var(--color-danger);
@@ -379,15 +379,15 @@
   cursor: pointer;
 }
 .disclosureTitle {
-  font: 800 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
-  letter-spacing: 0.06em;
+  font: var(--spectrum-extra-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
+  
   text-transform: uppercase;
   white-space: nowrap;
 }
 .disclosureSummary {
   overflow: hidden;
   color: var(--color-text-muted);
-  font: 600 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -413,7 +413,7 @@
   border-radius: var(--radius-md);
   background: var(--spectrum-gray-900);
   color: var(--spectrum-gray-100);
-  font: var(--spectrum-font-size-75) / 1.45 ui-monospace, SFMono-Regular, Menlo, monospace;
+  font: var(--spectrum-font-size-75) / var(--spectrum-line-height-200) ui-monospace, SFMono-Regular, Menlo, monospace;
   white-space: pre;
 }
 
@@ -423,7 +423,7 @@
   min-width: 220px;
   margin: 0;
   color: var(--color-text-muted);
-  font: 500 var(--spectrum-font-size-100) / 1.4 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-200) var(--font-sans);
 }
 .summary b {
   color: var(--color-text);
@@ -431,7 +431,7 @@
 }
 .saved {
   color: var(--color-success);
-  font-weight: 700;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 
 /* The preview: a dark stage, whatever the theme, so the page's own colours read true. */
@@ -456,7 +456,7 @@
   padding: var(--spectrum-spacing-75) var(--spectrum-spacing-100);
   border-radius: 999px;
   background: var(--spectrum-transparent-white-100);
-  font: 700 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .zoom {
   display: flex;
@@ -470,7 +470,7 @@
   border-radius: 999px;
   background: transparent;
   color: var(--spectrum-gray-300);
-  font: 700 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   cursor: pointer;
 }
 .zoom button.on {
@@ -483,7 +483,7 @@
   border-radius: 999px;
   background: var(--spectrum-transparent-white-75);
   color: var(--spectrum-gray-300);
-  font: 700 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   cursor: pointer;
 }
 .ask:hover {
@@ -580,7 +580,7 @@
   border-radius: 6px;
   background: var(--spectrum-transparent-black-700);
   color: var(--spectrum-white);
-  font: 800 var(--spectrum-font-size-75) / 1.2 var(--font-sans);
+  font: var(--spectrum-extra-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   pointer-events: none;
 }
 .tagLeft {
@@ -630,7 +630,7 @@
 .moreThumbs,
 .dragHint {
   color: var(--spectrum-gray-400);
-  font: 500 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .dragHint {
   flex: 0 1 auto;

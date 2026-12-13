@@ -18,7 +18,7 @@
 }
 
 .unavailable {
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--color-text-muted);
   text-align: center;
 }

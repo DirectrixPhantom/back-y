@@ -125,8 +125,8 @@
   color: var(--color-text-muted);
   font-family: var(--font-hand);
   font-size: var(--spectrum-font-size-600);
-  font-weight: 700;
-  line-height: 1;
+  font-weight: var(--spectrum-bold-font-weight);
+  line-height: var(--spectrum-line-height-100);
 }
 
 /* A template picture filling its card. */

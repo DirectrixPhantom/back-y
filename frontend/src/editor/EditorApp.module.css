@@ -35,8 +35,8 @@
   background: var(--ed-bg);
   color: var(--ed-text);
   font-family: var(--font-sans);
-  font-size: var(--text-base);
-  line-height: var(--leading-normal);
+  font-size: var(--spectrum-font-size-100);
+  line-height: var(--spectrum-line-height-200);
   -webkit-font-smoothing: antialiased;
   -webkit-tap-highlight-color: transparent;
 }

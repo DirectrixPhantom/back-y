@@ -12,7 +12,7 @@
 .heading {
   margin: 0;
   color: var(--ed-text-dim);
-  font: 600 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 
 .list {
@@ -40,14 +40,14 @@
   overflow: hidden;
   color: var(--ed-text);
   font-size: var(--spectrum-font-size-200);
-  line-height: 1.3;
+  line-height: var(--spectrum-line-height-100);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 .styles {
   overflow: hidden;
   color: var(--ed-text-dim);
-  font: 400 var(--spectrum-font-size-50) / 1.4 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-200) var(--font-sans);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -61,13 +61,13 @@
   border-radius: 10px;
   background: var(--ed-danger-dim);
   color: var(--ed-text);
-  font: 400 var(--spectrum-font-size-75) / 1.45 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
 }
 .confirm strong {
-  font: 700 var(--spectrum-font-size-100) / 1.3 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .used {
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 .confirmActions {
   display: flex;
@@ -77,7 +77,7 @@
 }
 .error {
   color: var(--ed-danger);
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 
 .errorBox {
@@ -89,7 +89,7 @@
   border-radius: 10px;
   background: var(--color-warning-soft);
   color: var(--color-warning);
-  font: 500 var(--spectrum-font-size-75) / 1.4 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
 }
 .loading {
   display: block;
@@ -97,5 +97,5 @@
 .note {
   margin: 0;
   color: var(--ed-text-dim);
-  font: 400 var(--spectrum-font-size-75) / 1.5 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
 }

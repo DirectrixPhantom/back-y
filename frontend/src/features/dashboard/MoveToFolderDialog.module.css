@@ -14,7 +14,7 @@
   padding: var(--spectrum-spacing-100) var(--spectrum-spacing-200);
   border-radius: var(--radius-md);
   text-align: left;
-  font-weight: 500;
+  font-weight: var(--spectrum-medium-font-weight);
 }
 
 .row:hover:not(:disabled) {
@@ -33,7 +33,7 @@
 
 .count {
   margin-left: auto;
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
   color: var(--color-text-muted);
 }
 
@@ -51,5 +51,5 @@
 
 .error {
   color: var(--color-danger);
-  font-size: var(--text-sm);
+  font-size: var(--spectrum-font-size-75);
 }

@@ -20,19 +20,19 @@
   color: var(--ink);
   font-family: var(--font-hand);
   font-size: var(--spectrum-font-size-600);
-  font-weight: 700;
-  line-height: 1.1;
+  font-weight: var(--spectrum-bold-font-weight);
+  line-height: var(--spectrum-line-height-100);
   background: linear-gradient(transparent 55%, var(--pastel-butter) 55%, var(--pastel-butter) 92%, transparent 92%);
   transform: rotate(-2deg);
 }
 
 .title {
-  font-size: clamp(var(--spectrum-font-size-900), 5vw, var(--spectrum-font-size-1200));
-  font-weight: 600;
-  letter-spacing: -0.035em;
+  font-size: var(--spectrum-font-size-1200);
+  font-weight: var(--spectrum-bold-font-weight);
+  
 }
 
 .lead {
-  font-size: var(--text-lg);
+  font-size: var(--spectrum-font-size-200);
   color: var(--color-text-muted);
 }

@@ -14,12 +14,12 @@
 
 .label {
   color: var(--color-text-muted);
-  font: 500 var(--text-xs) / 1 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
 }
 
 .value {
   color: var(--color-text);
-  font: 600 var(--text-xs) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
   font-variant-numeric: tabular-nums;
 }
 

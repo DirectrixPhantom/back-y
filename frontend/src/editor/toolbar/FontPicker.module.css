@@ -25,7 +25,7 @@
   border-radius: 6px;
   background: var(--ed-bg);
   color: var(--ed-text);
-  font: 400 var(--spectrum-font-size-100) / 1 var(--font-sans);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .search input:focus {
   outline: none;
@@ -47,7 +47,7 @@
   border-radius: var(--radius-full);
   background: transparent;
   color: var(--color-text-muted);
-  font: 600 var(--spectrum-font-size-50) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
   cursor: pointer;
 }
 .chip:hover {
@@ -74,7 +74,7 @@
   border-radius: 6px;
   background: transparent;
   color: var(--color-text);
-  font: 600 var(--spectrum-font-size-75) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
   cursor: pointer;
   transition:
     border-color var(--duration-fast) var(--ease-out),
@@ -120,7 +120,7 @@
   align-items: flex-end;
   padding-bottom: var(--spectrum-spacing-75);
   color: var(--ed-text-dim);
-  font: 600 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 
 .row {
@@ -136,7 +136,7 @@
   background: transparent;
   color: var(--color-text);
   font-size: var(--spectrum-font-size-100);
-  line-height: 1.3;
+  line-height: var(--spectrum-line-height-100);
   text-align: left;
   white-space: nowrap;
   overflow: hidden;
@@ -170,14 +170,14 @@
   border-radius: var(--radius-md);
   background: var(--color-warning-soft);
   color: var(--color-warning);
-  font: 500 var(--text-xs) / 1.35 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
 }
 
 .empty {
   margin: 0;
   padding: var(--spectrum-spacing-300);
   color: var(--color-text-muted);
-  font: 500 var(--text-sm) / 1.4 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-200) var(--font-sans);
   text-align: center;
 }
 
@@ -189,7 +189,7 @@
   gap: var(--spectrum-spacing-100);
   color: var(--color-text-muted);
   font-size: var(--spectrum-font-size-75);
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 .script select {
   flex: 1;
@@ -200,7 +200,7 @@
   border-radius: var(--radius-sm);
   background: var(--color-surface);
   color: var(--color-text);
-  font: 500 var(--spectrum-font-size-100) / 1 var(--font-sans);
+  font: var(--spectrum-medium-font-weight) var(--spectrum-font-size-100) / var(--spectrum-line-height-100) var(--font-sans);
 }
 .script select:focus-visible {
   outline: none;

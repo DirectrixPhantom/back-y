@@ -7,7 +7,7 @@
   background: var(--color-brand-fill);
   color: var(--color-on-brand);
   border-radius: var(--radius-md);
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
   transform: translateY(-200%);
   transition: transform var(--duration-fast) var(--ease-out);
 }

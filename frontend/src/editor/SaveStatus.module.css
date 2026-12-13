@@ -8,7 +8,7 @@
   height: 30px;
   padding: 0 var(--spectrum-spacing-200);
   border-radius: var(--radius-full);
-  font: 600 var(--text-xs) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
   white-space: nowrap;
   overflow: hidden;
 }
@@ -64,7 +64,7 @@
   border-radius: var(--radius-full);
   background: var(--color-danger);
   color: var(--color-bg);
-  font: 700 var(--spectrum-font-size-50) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
   cursor: pointer;
 }
 

@@ -10,7 +10,7 @@
 }
 
 .title {
-  font-size: var(--text-2xl);
+  font-size: var(--spectrum-font-size-500);
 }
 
 .text {
@@ -23,5 +23,5 @@
   background: var(--color-brand-fill);
   border-radius: var(--radius-md);
   color: var(--color-on-brand);
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
 }

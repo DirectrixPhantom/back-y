@@ -30,8 +30,8 @@
 .question {
   font-family: var(--font-sans);
   font-size: var(--spectrum-font-size-300);
-  font-weight: 800;
-  letter-spacing: 0;
+  font-weight: var(--spectrum-extra-bold-font-weight);
+  
 }
 
 .trigger {
@@ -65,7 +65,7 @@
   padding: 0 var(--spectrum-spacing-400) var(--spectrum-spacing-400);
   color: var(--spectrum-gray-700);
   font-size: var(--spectrum-font-size-200);
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 
 .more {
@@ -81,12 +81,12 @@
   color: var(--color-text-muted);
   font-family: var(--font-hand);
   font-size: var(--spectrum-font-size-600);
-  font-weight: 700;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 
 .moreLink {
   color: var(--ink);
-  font-weight: 800;
+  font-weight: var(--spectrum-extra-bold-font-weight);
   text-decoration: underline;
   text-decoration-color: var(--pastel-blush);
   text-decoration-thickness: 3px;

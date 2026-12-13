@@ -13,7 +13,7 @@
   border-radius: 8px;
   background: var(--color-brand);
   color: var(--color-on-brand);
-  font: 700 var(--spectrum-font-size-25) / 16px var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-25) / var(--spectrum-line-height-100) var(--font-sans);
   text-align: center;
   font-variant-numeric: tabular-nums;
   box-shadow: 0 0 0 2px var(--color-surface);

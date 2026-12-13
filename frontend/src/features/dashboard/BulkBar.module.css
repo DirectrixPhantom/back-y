@@ -20,7 +20,7 @@
 
 .count {
   padding: 0 var(--spectrum-spacing-100);
-  font-weight: 700;
+  font-weight: var(--spectrum-bold-font-weight);
   color: var(--color-brand-strong);
 }
 

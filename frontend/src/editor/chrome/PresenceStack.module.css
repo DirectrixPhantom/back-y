@@ -47,9 +47,9 @@
   overflow: hidden;
   border-radius: 50%;
   font-family: var(--font-sans);
-  font-weight: 700;
-  line-height: 1;
-  letter-spacing: 0.2px;
+  font-weight: var(--spectrum-bold-font-weight);
+  line-height: var(--spectrum-line-height-100);
+  
   user-select: none;
 }
 .photo {
@@ -63,7 +63,7 @@
   height: 32px;
   background: var(--ed-surface-3);
   color: var(--ed-text-dim);
-  font: 700 var(--spectrum-font-size-50) / 1 var(--font-sans);
+  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
 }
 
 @media (max-width: 1099px) {

@@ -6,7 +6,7 @@
 }
 
 .title {
-  font-size: var(--text-3xl);
+  font-size: var(--spectrum-font-size-800);
 }
 
 .lead {
@@ -20,7 +20,7 @@
 }
 
 .footer a {
-  font-weight: 600;
+  font-weight: var(--spectrum-bold-font-weight);
 }
 
 .stateIcon {
