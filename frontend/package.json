@@ -51,6 +51,7 @@
     "zustand": "^5.0.0"
   },
   "devDependencies": {
+    "@adobe/spectrum-tokens": "^15.9.1",
     "@axe-core/playwright": "^4.13.0",
     "@eslint/js": "^9.39.0",
     "@playwright/test": "^1.64.1",

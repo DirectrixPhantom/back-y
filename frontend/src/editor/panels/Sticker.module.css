@@ -122,7 +122,7 @@
   border: 1px solid var(--ed-border);
   border-radius: 12px;
   background: var(--ed-surface);
-  box-shadow: 0 12px 32px rgb(0 0 0 / 0.12);
+  box-shadow: var(--spectrum-drop-shadow-dragged);
   animation: menu-in 0.14s var(--ed-ease);
 }
 .menu li {

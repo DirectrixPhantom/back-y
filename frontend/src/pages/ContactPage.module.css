@@ -21,9 +21,7 @@
   padding: var(--space-8) var(--space-6) var(--space-6);
   border-radius: var(--radius-lg);
   background: var(--tone);
-  box-shadow:
-    0 1px 0 rgb(43 28 23 / 0.06),
-    0 18px 30px -18px rgb(43 28 23 / 0.35);
+  box-shadow: var(--spectrum-drop-shadow-dragged);
   transform: rotate(var(--tilt));
 }
 
@@ -49,7 +47,7 @@
   height: 1.4rem;
   margin-left: -2.375rem;
   background:
-    repeating-linear-gradient(45deg, rgb(255 255 255 / 0.5) 0 6px, transparent 6px 12px),
+    repeating-linear-gradient(45deg, var(--spectrum-transparent-white-600) 0 6px, transparent 6px 12px),
     var(--tape);
   opacity: 0.9;
   transform: rotate(-3deg);
@@ -79,7 +77,7 @@
   border-radius: 50%;
   background: var(--paper);
   color: var(--ink);
-  box-shadow: 2px 2px 0 rgb(43 28 23 / 0.15);
+  box-shadow: var(--spectrum-drop-shadow-emphasized);
 }
 
 .wayTitle {
@@ -91,7 +89,7 @@
 
 .wayText {
   flex: 1;
-  color: #4a3b3f;
+  color: var(--spectrum-gray-700);
   font-weight: 600;
 }
 

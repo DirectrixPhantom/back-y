@@ -173,7 +173,7 @@
   margin-top: var(--space-12);
   padding: var(--space-10) var(--space-4) var(--space-8);
   background: var(--footer-bg);
-  color: #efe8f2;
+  color: var(--spectrum-gray-100);
   --footer-bg: var(--ink);
 }
 
@@ -217,7 +217,7 @@
 }
 
 .footerBrand p {
-  color: #bdb0c4;
+  color: var(--spectrum-gray-400);
 }
 
 .footerNav {
@@ -242,7 +242,7 @@
 }
 
 .footerNav a {
-  color: #efe8f2;
+  color: var(--spectrum-gray-100);
   font-weight: 600;
 }
 
@@ -255,15 +255,15 @@
   max-width: 76rem;
   margin: var(--space-10) auto 0;
   padding-top: var(--space-6);
-  border-top: 1px dashed rgb(255 255 255 / 0.18);
+  border-top: 1px dashed var(--spectrum-transparent-white-300);
   font-size: var(--text-sm);
-  color: #a597ad;
+  color: var(--spectrum-gray-500);
 }
 
 .legal a {
-  color: #efe8f2;
+  color: var(--spectrum-gray-100);
   text-decoration: underline;
-  text-decoration-color: rgb(255 255 255 / 0.3);
+  text-decoration-color: var(--spectrum-transparent-white-400);
   text-underline-offset: 3px;
 }
 

@@ -13,10 +13,10 @@
 /* The same white frame as the cards on the designs page. */
 .thumb {
   padding: 6px;
-  border: 1px solid rgb(43 28 23 / 0.08);
+  border: 1px solid var(--spectrum-transparent-black-100);
   border-radius: var(--radius-lg);
-  background: #ffffff;
-  box-shadow: 0 14px 24px -16px rgb(43 28 23 / 0.35);
+  background: var(--spectrum-white);
+  box-shadow: var(--spectrum-drop-shadow-dragged);
   transition:
     transform var(--duration-base) var(--ease-out),
     box-shadow var(--duration-base) var(--ease-out);

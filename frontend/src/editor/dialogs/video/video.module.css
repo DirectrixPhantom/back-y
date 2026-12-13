@@ -193,7 +193,7 @@
   display: block;
   max-width: 100%;
   max-height: 280px;
-  background: #000;
+  background: var(--spectrum-black);
 }
 .problem {
   display: flex;

@@ -1,126 +1,129 @@
 /*
- * Doory design tokens — the lilac theme: a soft lavender page, ink-brown lines and pastel accents taken from the
- * Doory bunny.
- * Components must use these variables and never hard-code colours.
- * There is one light theme, with a high-contrast variant (the `data-contrast='more'` block at the end).
+ * BACK-Y design tokens. Every value is an Adobe Spectrum 2 token (src/styles/spectrum.css, generated from
+ * @adobe/spectrum-tokens by scripts/spectrum/buildSpectrumCss.mjs). Components use these names and never hard-code
+ * colours, sizes or shadows.
+ *
+ * Where Spectrum 2 is blank:
+ *   motion  - Spectrum 1 tokens (@spectrum-css/vars 9.0.8): duration-100/300/600, ease-out. S2 has no motion tokens.
+ *   fonts   - Spectrum's Adobe Clean can't be hosted outside Adobe. BACK-Y uses the device's system sans for the
+ *             interface and Redaction for headings (Jet 2026-12-12: Redaction plus the device's default sans).
+ *   layout  - editor bar and panel sizes and z-order are layout, not Spectrum tokens.
  */
 :root {
-  /* Brand — violet scale */
-  --violet-50: #f5f2ff;
-  --violet-100: #ece6ff;
-  --violet-200: #dcd2ff;
-  --violet-300: #c9bcff;
-  --violet-400: #a996f5;
-  --violet-500: #8b75ea;
-  --violet-600: #6a52d9;
-  --violet-700: #5b43c4;
-  --violet-800: #4a35a3;
-  --violet-900: #3a2b7d;
-  --violet-950: #221a4a;
+  /* Spectrum colour scales, under the names the components already use */
+  --violet-50: var(--spectrum-accent-color-100);
+  --violet-100: var(--spectrum-accent-color-200);
+  --violet-200: var(--spectrum-accent-color-300);
+  --violet-300: var(--spectrum-accent-color-400);
+  --violet-400: var(--spectrum-accent-color-600);
+  --violet-500: var(--spectrum-accent-color-800);
+  --violet-600: var(--spectrum-accent-color-900);
+  --violet-700: var(--spectrum-accent-color-1000);
+  --violet-800: var(--spectrum-accent-color-1100);
+  --violet-900: var(--spectrum-accent-color-1300);
+  --violet-950: var(--spectrum-accent-color-1400);
 
-  /* Ink and pastels — the bunny's outline and colours, used for illustration and accents */
-  --ink: #2b1c17;
-  --paper: #fffdf8;
-  --pastel-lilac: #c9bcff;
-  --pastel-pink: #ffc9d3;
-  --pastel-blush: #ffa9b9;
-  --pastel-butter: #ffe8a8;
-  --pastel-mint: #c4ecd9;
-  --pastel-sky: #cfe1ff;
+  --ink: var(--spectrum-gray-800);
+  --paper: var(--spectrum-gray-25);
+  --pastel-lilac: var(--spectrum-purple-300);
+  --pastel-pink: var(--spectrum-pink-300);
+  --pastel-blush: var(--spectrum-pink-400);
+  --pastel-butter: var(--spectrum-yellow-300);
+  --pastel-mint: var(--spectrum-seafoam-300);
+  --pastel-sky: var(--spectrum-blue-300);
 
-  /* Semantic — light. The accent is the bunny's ink; selected and hovered things get a pale lilac wash, and violet is
-     kept for the canvas selection handles and as a drawn accent (--accent-lilac), never for whole surfaces. */
-  --color-brand: var(--ink);
-  --color-brand-hover: #4a3530;
-  --color-brand-active: #160e0b;
-  --color-brand-soft: #f1edff;
-  --color-brand-soft-hover: #e4ddff;
-  --color-on-brand: var(--paper);
-  --accent-lilac: #7a64e0;
+  /* Accent: Spectrum's accent fill for the one primary action, its subtle fill for selected and hovered things */
+  --color-brand: var(--spectrum-accent-background-color-default);
+  --color-brand-hover: var(--spectrum-accent-background-color-hover);
+  --color-brand-active: var(--spectrum-accent-background-color-down);
+  --color-brand-soft: var(--spectrum-accent-subtle-background-color-default);
+  --color-brand-soft-hover: var(--spectrum-accent-color-200);
+  --color-on-brand: var(--spectrum-white);
+  --accent-lilac: var(--spectrum-accent-visual-color);
 
-  /* Call to action: ink pills with a lilac offset shadow */
-  --color-cta: var(--ink);
-  --color-cta-hover: #3f2b24;
-  --color-on-cta: var(--paper);
-  --color-cta-shadow: var(--violet-300);
+  --color-cta: var(--spectrum-accent-background-color-default);
+  --color-cta-hover: var(--spectrum-accent-background-color-hover);
+  --color-on-cta: var(--spectrum-white);
+  --color-cta-shadow: transparent;
 
-  --color-bg: #f9f7ff;
-  --color-bg-subtle: #f6f2f6;
-  --color-bg-muted: #f0e9ee;
-  --color-surface: #ffffff;
-  --color-surface-raised: #ffffff;
-  --color-canvas-workspace: #ebe7f5; /* area around the artboard in the editor */
-  --color-border: #ebe2e8;
-  --color-border-strong: #d9ccd5;
-  --color-checker: #d9ccd5; /* transparency checkerboards; high contrast leaves it, so colours preview the same */
-  --color-text: var(--ink);
-  --color-text-muted: #6f6170;
-  --color-text-subtle: #73667a;
-  --color-overlay: rgb(43 28 23 / 0.5);
-  /* The slideshow stage is black and its text white in every theme: it is a projected screen, not chrome. */
-  --color-stage: #000000;
-  --color-on-stage: #ffffff;
+  /* Background layers */
+  --color-bg: var(--spectrum-background-base-color);
+  --color-bg-subtle: var(--spectrum-background-layer-1-color);
+  --color-bg-muted: var(--spectrum-background-layer-2-color);
+  --color-surface: var(--spectrum-background-base-color);
+  --color-surface-raised: var(--spectrum-background-elevated-color);
+  --color-canvas-workspace: var(--spectrum-background-pasteboard-color);
+  --color-border: var(--spectrum-gray-200);
+  --color-border-strong: var(--spectrum-gray-300);
+  --color-checker: var(--spectrum-gray-300);
+  --color-text: var(--spectrum-neutral-content-color-default);
+  --color-text-muted: var(--spectrum-neutral-subdued-content-color-default);
+  --color-text-subtle: var(--spectrum-neutral-subdued-content-color-default);
+  --color-overlay: rgb(0 0 0 / var(--spectrum-overlay-opacity));
+  --color-stage: var(--spectrum-black);
+  --color-on-stage: var(--spectrum-white);
 
-  --color-success: #15803d;
-  --color-success-soft: #dcfce7;
-  --color-warning: #b45309;
-  --color-warning-soft: #fef3c7;
-  --color-danger: #b91c1c;
-  --color-danger-soft: #fee2e2;
-  --color-info: #1d4ed8;
-  --color-info-soft: #dbeafe;
+  /* Semantic */
+  --color-success: var(--spectrum-positive-visual-color);
+  --color-success-soft: var(--spectrum-positive-subtle-background-color-default);
+  --color-warning: var(--spectrum-notice-visual-color);
+  --color-warning-soft: var(--spectrum-notice-subtle-background-color-default);
+  --color-danger: var(--spectrum-negative-content-color-default);
+  --color-danger-soft: var(--spectrum-negative-subtle-background-color-default);
+  --color-info: var(--spectrum-informative-visual-color);
+  --color-info-soft: var(--spectrum-informative-subtle-background-color-default);
 
-  --focus-ring: 0 0 0 3px rgb(122 100 224 / 0.35);
-  --selection-color: #6a52d9; /* canvas selection handles & guides */
-  --guide-color: #ec5f98;
+  --focus-ring: 0 0 0 var(--spectrum-focus-indicator-thickness) var(--spectrum-focus-indicator-color);
+  --selection-color: var(--spectrum-accent-visual-color);
+  --guide-color: var(--spectrum-magenta-visual-color);
 
-  /* Typography */
-  --font-sans: 'Nunito Variable', 'Nunito', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --font-display: 'Fraunces Variable', 'Fraunces', Georgia, 'Times New Roman', serif;
-  --font-hand: 'Caveat Variable', 'Caveat', 'Segoe Print', 'Bradley Hand', cursive;
-  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
-  --text-xs: 0.75rem;
-  --text-sm: 0.8125rem;
-  --text-base: 0.9375rem;
-  --text-lg: 1.0625rem;
-  --text-xl: 1.25rem;
-  --text-2xl: 1.5rem;
-  --text-3xl: 2rem;
-  --text-4xl: 2.75rem;
-  --text-5xl: 3.75rem;
-  --leading-tight: 1.15;
-  --leading-normal: 1.5;
+  /* Typography: Spectrum's type scale and line heights */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Redaction', Georgia, serif;
+  --font-hand: 'Redaction', Georgia, serif;
+  --font-mono: var(--spectrum-code-font-family), ui-monospace, Menlo, Consolas, monospace;
+  --text-xs: var(--spectrum-font-size-50);
+  --text-sm: var(--spectrum-font-size-75);
+  --text-base: var(--spectrum-font-size-100);
+  --text-lg: var(--spectrum-font-size-200);
+  --text-xl: var(--spectrum-font-size-300);
+  --text-2xl: var(--spectrum-font-size-500);
+  --text-3xl: var(--spectrum-font-size-800);
+  --text-4xl: var(--spectrum-font-size-1100);
+  --text-5xl: var(--spectrum-font-size-1300);
+  --leading-tight: var(--spectrum-line-height-100);
+  --leading-normal: var(--spectrum-line-height-200);
 
-  /* Space (4px grid) */
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-5: 1.25rem;
-  --space-6: 1.5rem;
-  --space-8: 2rem;
-  --space-10: 2.5rem;
-  --space-12: 3rem;
-  --space-16: 4rem;
-  --space-24: 6rem;
+  /* Space: Spectrum's spacing scale */
+  --space-1: var(--spectrum-spacing-75);
+  --space-2: var(--spectrum-spacing-100);
+  --space-3: var(--spectrum-spacing-200);
+  --space-4: var(--spectrum-spacing-300);
+  --space-5: var(--spectrum-spacing-400);
+  --space-6: var(--spectrum-spacing-400);
+  --space-8: var(--spectrum-spacing-500);
+  --space-10: var(--spectrum-spacing-600);
+  --space-12: var(--spectrum-spacing-700);
+  --space-16: var(--spectrum-spacing-800);
+  --space-24: var(--spectrum-spacing-1000);
 
-  /* Shape & depth */
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 14px;
-  --radius-xl: 20px;
-  --radius-full: 999px;
-  --shadow-sm: 0 1px 2px rgb(60 40 110 / 0.07), 0 1px 1px rgb(43 28 23 / 0.04);
-  --shadow-md: 0 4px 12px rgb(60 40 110 / 0.1), 0 2px 4px rgb(43 28 23 / 0.04);
-  --shadow-lg: 0 18px 40px rgb(60 40 110 / 0.16), 0 4px 10px rgb(43 28 23 / 0.06);
-  --shadow-artboard: 0 2px 6px rgb(60 40 110 / 0.12), 0 12px 32px rgb(60 40 110 / 0.12);
-  --shadow-card: 0 0 0 1px rgb(43 28 23 / 0.06), 0 2px 0 rgb(43 28 23 / 0.05), 0 28px 50px -18px rgb(90 60 150 / 0.38);
+  /* Rounding and shadows */
+  --radius-sm: var(--spectrum-corner-radius-small-default);
+  --radius-md: var(--spectrum-corner-radius-medium-default);
+  --radius-lg: var(--spectrum-corner-radius-large-default);
+  --radius-xl: var(--spectrum-corner-radius-extra-large-default);
+  --radius-full: var(--spectrum-corner-radius-full);
+  --shadow-sm: var(--spectrum-drop-shadow-emphasized);
+  --shadow-md: var(--spectrum-drop-shadow-elevated);
+  --shadow-lg: var(--spectrum-drop-shadow-dragged);
+  --shadow-artboard: var(--spectrum-drop-shadow-emphasized);
+  --shadow-card: var(--spectrum-drop-shadow-emphasized);
 
-  /* Motion */
-  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
-  --duration-fast: 120ms;
-  --duration-base: 200ms;
-  --duration-slow: 320ms;
+  /* Motion: Spectrum 1 tokens (S2 has none) */
+  --ease-out: cubic-bezier(0, 0, 0.4, 1);
+  --duration-fast: 130ms;
+  --duration-base: 190ms;
+  --duration-slow: 300ms;
 
   /* Layout */
   --editor-topbar-h: 56px;
@@ -136,26 +139,21 @@
   color-scheme: light;
 }
 
-/*
- * High contrast: the same light theme with darker text, lines and focus rings. Set on <html> by src/lib/contrast.ts.
- * Colours only, and never the page, workspace or stage backgrounds, so presenting and exports look the same.
- */
+/* High contrast: Spectrum's darker greys for text, lines and focus. */
 :root[data-contrast='more'] {
-  --color-text-muted: #3f3340; /* at least 9:1 on every surface, the workspace and the lilac washes */
-  --color-text-subtle: #4a3d4b; /* at least 7.8:1 */
-  /* Mid-tones: tracks and meters pair them with ink fills, so they keep 3:1 against ink as well as the surfaces. */
-  --color-border: #837585; /* at least 3.3:1 on every surface, 3.7:1 against ink */
-  --color-border-strong: #7a6c7b; /* at least 3.7:1 on every surface, 3.3:1 against ink */
-  --accent-lilac: var(--violet-800);
-  --selection-color: var(--violet-800); /* 7.4:1 on the workspace */
-  --guide-color: #86198f; /* fuchsia-800, 6.8:1 on the workspace, and told apart from the violet selection */
-  --color-success: #166534;
-  --color-warning: #92400e;
-  --color-danger: #991b1b;
-  --color-info: #1e40af;
-  /* One shadow, so the `inset var(--focus-ring)` rings keep working. */
-  --focus-ring: 0 0 0 3px var(--violet-800);
-  --shadow-artboard: 0 0 0 1px var(--color-border-strong), 0 2px 6px rgb(60 40 110 / 0.12);
+  --color-text-muted: var(--spectrum-gray-800);
+  --color-text-subtle: var(--spectrum-gray-800);
+  --color-border: var(--spectrum-gray-500);
+  --color-border-strong: var(--spectrum-gray-600);
+  --accent-lilac: var(--spectrum-accent-color-1100);
+  --selection-color: var(--spectrum-accent-color-1100);
+  --guide-color: var(--spectrum-magenta-1100);
+  --color-success: var(--spectrum-positive-color-1100);
+  --color-warning: var(--spectrum-notice-color-1100);
+  --color-danger: var(--spectrum-negative-color-1100);
+  --color-info: var(--spectrum-informative-color-1100);
+  --focus-ring: 0 0 0 var(--spectrum-focus-indicator-thickness) var(--spectrum-accent-color-1100);
+  --shadow-artboard: 0 0 0 var(--spectrum-border-width-100) var(--color-border-strong);
 }
 
 @media (prefers-reduced-motion: reduce) {

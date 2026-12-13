@@ -264,7 +264,7 @@
   outline-offset: 1px;
 }
 .bar[data-late] {
-  background-image: repeating-linear-gradient(135deg, transparent 0 5px, rgb(255 255 255 / 0.28) 5px 8px);
+  background-image: repeating-linear-gradient(135deg, transparent 0 5px, var(--spectrum-transparent-white-400) 5px 8px);
   box-shadow: 0 0 0 2px var(--color-warning);
 }
 .bar:focus-visible[data-late] {
@@ -301,7 +301,7 @@
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
 }
 .handle:hover {
-  background: rgb(0 0 0 / 0.18);
+  background: var(--spectrum-transparent-black-300);
 }
 
 .ghost {

@@ -22,9 +22,7 @@
   color: var(--color-on-brand);
   font: 700 12px / 1 var(--font-sans);
   font-variant-numeric: tabular-nums;
-  box-shadow:
-    0 2px 6px rgb(0 0 0 / 0.35),
-    0 0 0 1px rgb(0 0 0 / 0.12);
+  box-shadow: var(--spectrum-drop-shadow-elevated);
   cursor: pointer;
   pointer-events: auto;
   translate: var(--drag-x, 0) var(--drag-y, 0);
@@ -48,14 +46,14 @@
   outline: none;
   box-shadow:
     var(--focus-ring),
-    0 2px 6px rgb(0 0 0 / 0.35);
+    0 2px 6px var(--spectrum-transparent-black-500);
 }
 .pin[data-active] {
   z-index: 2;
   transform: scale(1.14);
   box-shadow:
     0 0 0 4px color-mix(in srgb, var(--color-brand) 30%, transparent),
-    0 3px 10px rgb(0 0 0 / 0.4);
+    0 3px 10px var(--spectrum-transparent-black-500);
 }
 .pin[data-resolved] {
   border-color: var(--color-border-strong);
@@ -65,7 +63,7 @@
 .pin[data-resolved][data-active] {
   box-shadow:
     0 0 0 4px color-mix(in srgb, var(--color-text-muted) 30%, transparent),
-    0 3px 10px rgb(0 0 0 / 0.3);
+    0 3px 10px var(--spectrum-transparent-black-400);
 }
 .pin[data-pending] {
   opacity: 0.6;
@@ -78,7 +76,7 @@
   z-index: 3;
   cursor: grabbing;
   transition: none;
-  box-shadow: 0 8px 20px rgb(0 0 0 / 0.35);
+  box-shadow: var(--spectrum-drop-shadow-dragged);
 }
 .pin[data-pulse]::after {
   content: '';

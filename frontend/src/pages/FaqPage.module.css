@@ -63,7 +63,7 @@
 
 .answer {
   padding: 0 var(--space-6) var(--space-6);
-  color: #4a3b3f;
+  color: var(--spectrum-gray-700);
   font-size: 1.05rem;
   font-weight: 600;
 }

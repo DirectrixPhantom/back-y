@@ -13,13 +13,14 @@ export interface CanvasTheme {
   workspace: string
 }
 
+/** Spectrum 2 light values (spectrum-tokens 15.9.1), used only where there is no document to read the tokens from. */
 const FALLBACK: CanvasTheme = {
-  selection: '#6a52d9',
-  guide: '#ec5f98',
-  surface: '#ffffff',
-  muted: '#73667a',
-  text: '#2b1c17',
-  workspace: '#ebe7f5',
+  selection: 'rgb(59, 99, 251)', // accent-visual-color
+  guide: 'rgb(240, 45, 110)', // magenta-visual-color
+  surface: 'rgb(255, 255, 255)', // background-base-color
+  muted: 'rgb(80, 80, 80)', // neutral-subdued-content-color-default
+  text: 'rgb(41, 41, 41)', // neutral-content-color-default
+  workspace: 'rgb(233, 233, 233)', // background-pasteboard-color
 }
 
 export function readCanvasTheme(el: Element = document.documentElement): CanvasTheme {
@@ -40,7 +41,7 @@ export function readCanvasTheme(el: Element = document.documentElement): CanvasT
 export function selectionStyle(theme: CanvasTheme): Partial<FabricObject> {
   return {
     borderColor: theme.selection,
-    cornerColor: '#ffffff',
+    cornerColor: theme.surface,
     cornerStrokeColor: theme.selection,
     cornerStyle: 'circle',
     transparentCorners: false,
@@ -75,8 +76,11 @@ export function applyThemeToCanvas(canvas: Canvas, theme: CanvasTheme): void {
 }
 
 function withAlpha(color: string, alpha: number): string {
-  const m = /^#([0-9a-f]{6})$/i.exec(color.trim())
-  if (!m) return color
-  const n = parseInt(m[1], 16)
-  return `rgba(${(n >> 16) & 255}, ${(n >> 8) & 255}, ${n & 255}, ${alpha})`
+  const hex = /^#([0-9a-f]{6})$/i.exec(color.trim())
+  if (hex) {
+    const n = parseInt(hex[1], 16)
+    return `rgba(${(n >> 16) & 255}, ${(n >> 8) & 255}, ${n & 255}, ${alpha})`
+  }
+  const rgb = /^rgba?\(\s*(\d+)[\s,]+(\d+)[\s,]+(\d+)/i.exec(color.trim())
+  return rgb ? `rgba(${rgb[1]}, ${rgb[2]}, ${rgb[3]}, ${alpha})` : color
 }

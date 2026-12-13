@@ -96,7 +96,7 @@ export function customizeControls(obj: FabricObject): void {
     rotate.sizeX = rotate.sizeY = ROTATE_RADIUS * 2 + 4
     rotate.touchSizeX = rotate.touchSizeY = ROTATE_RADIUS * 2 + 12
     rotate.render = (ctx: CanvasRenderingContext2D, left: number, top: number, _style: unknown, target: FabricObject) => {
-      paintRotateGlyph(ctx, left, top, typeof target.borderColor === 'string' ? target.borderColor : '#6a52d9')
+      paintRotateGlyph(ctx, left, top, typeof target.borderColor === 'string' ? target.borderColor : 'rgb(59, 99, 251)')
     }
   }
 }

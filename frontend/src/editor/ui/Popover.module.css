@@ -20,7 +20,7 @@
 .plain {
   padding: 0;
   border-radius: 14px;
-  box-shadow: 0 16px 40px rgb(43 28 23 / 0.12);
+  box-shadow: var(--spectrum-drop-shadow-dragged);
   animation: pop-in 140ms var(--ease-out);
 }
 

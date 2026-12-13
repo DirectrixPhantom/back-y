@@ -83,7 +83,7 @@
   height: 0.9rem;
   margin-top: -0.8rem;
   border-radius: 50%;
-  background: rgb(43 28 23 / 0.08);
+  background: var(--spectrum-transparent-black-100);
 }
 
 .bubble {
@@ -116,13 +116,13 @@
 .sparkle {
   top: 5rem;
   left: -0.5rem;
-  stroke: #e8b84a;
+  stroke: var(--spectrum-gray-500);
 }
 
 .heart {
   right: -0.5rem;
   bottom: 3rem;
-  stroke: #ff8fa6;
+  stroke: var(--spectrum-gray-400);
   animation-delay: -3s;
 }
 

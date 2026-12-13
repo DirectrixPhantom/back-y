@@ -8,7 +8,13 @@ const API_TARGET = process.env.VITE_API_PROXY ?? 'http://localhost:8000'
 export default defineConfig({
   base: process.env.VITE_STATIC === '1' ? (process.env.VITE_BASE ?? '/back-y/') : '/',
   plugins: [react()],
-  resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
+  resolve: {
+    alias: {
+      '@': fileURLToPath(new URL('./src', import.meta.url)),
+      // Spectrum 2 icons under the lucide-react names the app imports (src/icons/spectrumIcons.ts).
+      'lucide-react': fileURLToPath(new URL('./src/icons/spectrumIcons.ts', import.meta.url)),
+    },
+  },
   // Loaded with import() when a video is made: listed so the dev server bundles them at start instead of discovering them
   // mid-session, which reloads the page under a running test.
   optimizeDeps: { include: ['mp4-muxer', 'webm-muxer', 'gifenc'] },

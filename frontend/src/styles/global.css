@@ -187,8 +187,13 @@ samp {
  */
 :root {
   --color-brand-fill: var(--ink);
-  --color-brand-fill-hover: #4a3530;
-  --color-brand-fill-active: #160e0b;
+  --color-brand-fill-hover: var(--spectrum-gray-800);
+  --color-brand-fill-active: var(--spectrum-gray-900);
   --color-brand-strong: var(--ink);
 }
 
+
+/* Redaction (headings): Jet's font for the builder, 2026-12-12 */
+@font-face { font-family: 'Redaction'; src: url('../assets/fonts/Redaction-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Redaction'; src: url('../assets/fonts/Redaction-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Redaction'; src: url('../assets/fonts/Redaction-Italic.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }

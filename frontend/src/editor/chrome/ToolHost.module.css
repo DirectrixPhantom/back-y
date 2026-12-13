@@ -75,7 +75,7 @@
   position: fixed;
   inset: 0;
   z-index: calc(var(--z-drawer) - 1);
-  background: rgb(0 0 0 / 0.25);
+  background: var(--spectrum-transparent-black-400);
   animation: fade 0.2s ease;
 }
 .sheet {
@@ -90,7 +90,7 @@
   background: var(--ed-surface);
   border-top: 1px solid var(--ed-border);
   border-radius: 16px 16px 0 0;
-  box-shadow: 0 -4px 24px rgb(0 0 0 / 0.12);
+  box-shadow: var(--spectrum-drop-shadow-dragged);
   animation: sheet-in 0.22s var(--ed-ease);
 }
 .sheet:focus {

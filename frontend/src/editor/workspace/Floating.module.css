@@ -15,7 +15,7 @@
   border-radius: 999px;
   background: var(--ed-surface);
   color: var(--ed-text-dim);
-  box-shadow: 0 4px 14px rgb(0 0 0 / 0.08);
+  box-shadow: var(--spectrum-drop-shadow-elevated);
   cursor: pointer;
   transition:
     color var(--ed-dur),
@@ -169,7 +169,7 @@
   border: 1px solid var(--ed-border);
   border-radius: 999px;
   background: var(--ed-surface);
-  box-shadow: 0 4px 14px rgb(0 0 0 / 0.08);
+  box-shadow: var(--spectrum-drop-shadow-elevated);
 }
 .zoomBtn {
   display: inline-flex;
@@ -270,7 +270,7 @@
   border: 1px solid var(--ed-border);
   border-radius: 999px;
   background: var(--ed-surface);
-  box-shadow: 0 4px 14px rgb(0 0 0 / 0.08);
+  box-shadow: var(--spectrum-drop-shadow-elevated);
 }
 .pagesText {
   min-width: 52px;
