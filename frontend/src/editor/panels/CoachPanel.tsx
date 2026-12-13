@@ -46,7 +46,9 @@ function check(editor: EditorEngine): Problem[] {
   }
 
   const bg = editor.state.doc.pages.find((p) => p.id === pageId)?.background
-  if (!objs.some(covers) && (!bg || bg.type === 'solid')) {
+  // Comic panels (empty frames or filled ones) carry their own settings.
+  const panelled = objs.some((o) => asDory(o).isPlaceholder || asDory(o).slot)
+  if (!panelled && !objs.some(covers) && (!bg || bg.type === 'solid')) {
     out.push({ key: 'nobg', title: 'No Background', fix: { label: 'Pick a Theme', run: () => editor.patchUi({ panelId: 'themes' }) } })
   }
 
@@ -126,7 +128,7 @@ function check(editor: EditorEngine): Problem[] {
       }
     }
 
-    if (!covers(o)) {
+    if (!covers(o) && !asDory(o).isPlaceholder && !asDory(o).slot) {
       const off = o.getCenterPoint().x - page.width / 2
       if (Math.abs(off) > page.width * 0.004 && Math.abs(off) < page.width * 0.02) {
         out.push({

@@ -248,6 +248,13 @@ export class InsertApi {
   async kitPart(part: { url: string; name: string; background?: boolean; assetId?: string }): Promise<void> {
     const pageId = this.engine.state.activePageId
     const page = this.engine.pageSizeOf(pageId)
+    // A setting picked while a comic panel is selected fills that panel instead of the page.
+    const selected = this.engine.viewOf(pageId)?.selectedObjects()[0]
+    if (part.background && selected && asDory(selected).isPlaceholder && asDory(selected).id) {
+      const ref: AssetRef = { id: part.assetId ?? '', url: part.url, thumbUrl: part.url, width: 0, height: 0, name: part.name, kind: 'image' }
+      await this.fillPlaceholderWith(pageId, asDory(selected).id!, ref)
+      return
+    }
     try {
       const url = await this.engine.assets.resolve(part.url)
       const probe = await createImage({ src: part.url, url }, { x: 0, y: 0 }, { width: 1e6, height: 1e6 })
@@ -372,6 +379,32 @@ export class InsertApi {
   async qr(spec = DEFAULT_QR): Promise<void> {
     const page = this.engine.pageSizeOf(this.engine.state.activePageId)
     await this.add([await createQrCode(spec, this.center(), Math.round(defaultShapeSize(page) * 0.8))], t.history.addQrCode)
+  }
+
+  /**
+   * Lays a comic page's panels on the open page as empty frames. `panels` are [x, y, w, h] as parts of the page.
+   * An empty page first takes a comic page's shape (1 : 1.414, like Yacermino's pages).
+   */
+  async comicLayout(panels: readonly (readonly [number, number, number, number])[]): Promise<void> {
+    const pageId = this.engine.state.activePageId
+    const view = this.engine.viewOf(pageId)
+    const empty = !view || view.canvas.getObjects().every((o) => asDory(o).isUi)
+    if (empty) {
+      const now = this.engine.pageSizeOf(pageId)
+      const width = Math.max(now.width, 1414)
+      const height = Math.round(width * 1.4142)
+      this.engine.pages.setSize(pageId, width, height, 'keep')
+      // The live page redraws at its new size a moment later; panels added before that would be drawn over.
+      for (let i = 0; i < 120; i++) {
+        const v = this.engine.viewOf(pageId)
+        const page = this.engine.state.doc.pages.find((p) => p.id === pageId)
+        if (v && v.pageSize.width === width && v.pageSize.height === height && v.loadedPage === page) break
+        await new Promise((r) => setTimeout(r, 25))
+      }
+    }
+    const page = this.engine.pageSizeOf(pageId)
+    const frames = panels.map(([x, y, w, h]) => createPlaceholder({ x: (x + w / 2) * page.width, y: (y + h / 2) * page.height }, w * page.width, h * page.height))
+    await this.add(frames, t.history.addImagePlaceholder, { pageId })
   }
 
   async placeholder(mask?: MaskShape): Promise<void> {

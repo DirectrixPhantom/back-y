@@ -127,3 +127,50 @@
   outline: var(--spectrum-focus-indicator-thickness) solid var(--spectrum-focus-indicator-color);
   outline-offset: var(--spectrum-focus-indicator-gap);
 }
+
+.pages {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spectrum-spacing-100);
+}
+
+.pageCell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spectrum-spacing-75);
+  padding: var(--spectrum-spacing-75);
+  border: 0;
+  border-radius: var(--spectrum-corner-radius-medium-default);
+  background: var(--spectrum-gray-100);
+  color: var(--spectrum-gray-800);
+  font: inherit;
+  font-size: var(--spectrum-font-size-50);
+  text-align: center;
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-out), transform var(--duration-fast) var(--ease-out);
+}
+
+.pageCell svg {
+  width: 100%;
+  background: var(--spectrum-white);
+}
+
+.pageCell rect {
+  fill: var(--spectrum-gray-300);
+  stroke: var(--spectrum-gray-900);
+  stroke-width: 1.2;
+}
+
+.pageCell:hover {
+  background: var(--spectrum-gray-200);
+}
+
+.pageCell:active {
+  transform: scale(0.96);
+}
+
+.pageCell:focus-visible {
+  outline: var(--spectrum-focus-indicator-thickness) solid var(--spectrum-focus-indicator-color);
+  outline-offset: var(--spectrum-focus-indicator-gap);
+}

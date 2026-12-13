@@ -1,6 +1,7 @@
 import { S2ImageAdd } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import { useEditor } from '../context'
+import { COMIC_PAGES } from '../kit/comicPages'
 import { type Kit, loadKit, partUrl } from '../kit/kit'
 import { LibrarySearch } from './library'
 import styles from './Kit.module.css'
@@ -81,6 +82,21 @@ export function ThemesPanel() {
         <S2ImageAdd size={20} aria-hidden="true" />
         Add Your Own
       </button>
+      <section className={styles.section}>
+        <h3 className={styles.heading}>Comic Pages</h3>
+        <div className={styles.pages}>
+          {COMIC_PAGES.map((page) => (
+            <button key={page.id} type="button" className={styles.pageCell} title={page.name} onClick={() => void editor.insert.comicLayout(page.panels)}>
+              <svg viewBox="0 0 100 141.42" aria-hidden="true">
+                {page.panels.map(([x, y, w, h], i) => (
+                  <rect key={i} x={x * 100} y={y * 141.42} width={w * 100} height={h * 141.42} />
+                ))}
+              </svg>
+              <span>{page.name}</span>
+            </button>
+          ))}
+        </div>
+      </section>
       {kit.themes.map((theme) => (
         <section key={theme.slug} className={styles.section}>
           <h3 className={styles.heading}>{theme.name}</h3>

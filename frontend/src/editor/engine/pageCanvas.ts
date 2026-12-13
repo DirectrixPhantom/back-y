@@ -1411,10 +1411,7 @@ export class PageCanvas {
       ctx.lineWidth = 2 * px
       ctx.strokeStyle = theme.muted
       ctx.stroke()
-      ctx.font = `600 ${Math.max(10, Math.min(15, size * 0.1)) * px}px system-ui, sans-serif`
-      ctx.textAlign = 'center'
-      ctx.textBaseline = 'top'
-      if (r.width * this.zoom > 90) ctx.fillText(strings.workspace.placeholderHint, cx, cy + iconW * 0.45)
+      // BACK-Y: the empty frame shows its picture icon only, no instruction text.
       ctx.restore()
     }
   }
