@@ -1,13 +1,14 @@
 """Builds public/kit/: a few of Yacermino's construction-kit parts, copied as the original PNGs (no re-encoding),
 plus kit.json for the Characters, Themes and All Parts panels. Add to CHARACTERS and THEMES to ship more.
-Run: python scripts/kit/buildKit.py <ComicApp folder> <Yacermino Comic Builder/parts folder>"""
+Themes are Yacermino's background pictures whole, with their own backgrounds (not the kit's cut-outs).
+Run: python scripts/kit/buildKit.py <ComicApp folder> <Yacermino Comic Builder/parts folder> <ComicMaker/Backgrounds and Environments>"""
 import io, json, os, re, shutil, sys
 
-APP, CURATED = sys.argv[1], sys.argv[2]
+APP, CURATED, SCENES = sys.argv[1], sys.argv[2], sys.argv[3]
 OUT = os.path.join(os.path.dirname(__file__), '..', '..', 'public', 'kit')
 
 CHARACTERS = ['Dona Miranda', 'Livia Barlow']  # hand-named sets in the Yacermino Comic Builder parts folder
-THEMES = [('Castle', ['Castle', 'Castle corridor']), ('Inn', ['Inn']), ('Lake Placid', ['Lake Placid']), ('Remote Ruins', ['Remote Ruins'])]
+THEMES = [('Castle', ['Castle', 'Castle corridor']), ('Inn', ['Inn']), ('Lake Placid', ['Lake Placid']), ('Remote Ruins', ['Remote Ruins'])]  # file name starts
 
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 os.makedirs(OUT, exist_ok=True)
@@ -31,14 +32,19 @@ for name in CHARACTERS:
         groups.append({'name': g['name'], 'parts': ids})
     characters.append({'slug': slug(name), 'name': name, 'groups': groups})
 
-man = json.load(io.open(os.path.join(APP, 'manifest.json'), encoding='utf-8'))
+from PIL import Image
+files = sorted(os.listdir(SCENES))
 for name, sheets in THEMES:
     ids = []
-    for p in man['parts']:
-        if p['sheet'] in sheets:
-            pid = slug(p['id'])
-            parts[pid] = {'name': '%s %d' % (p['sheet'], p['n'] + 1) if len(ids) or p['sheet'] != name else name, 'w': p['w'], 'h': p['h'], 'cat': 'Backgrounds', 'tags': sorted(set(p['tags']))}
-            ship(os.path.join(APP, 'parts', p['id'] + '.png'), pid); ids.append(pid)
+    for sheet in sheets:
+        f = next(f for f in files if f.startswith(sheet + ' - '))
+        ext = os.path.splitext(f)[1].lower()
+        pid = 'scene-' + slug(sheet)
+        w, h = Image.open(os.path.join(SCENES, f)).size
+        parts[pid] = {'name': sheet.title(), 'w': w, 'h': h, 'cat': 'Backgrounds', 'tags': [slug(name), 'background'], 'file': pid + ext}
+        dst = os.path.join(OUT, pid + ext)
+        if not os.path.exists(dst): shutil.copyfile(os.path.join(SCENES, f), dst)
+        ids.append(pid)
     themes.append({'slug': slug(name), 'name': name, 'parts': ids})
 
 kit = {'characters': characters, 'themes': themes, 'parts': parts}

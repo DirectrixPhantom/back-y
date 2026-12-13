@@ -80,6 +80,7 @@ export const FILTER_RANGES: readonly FilterRange[] = [
   { type: 'saturation', min: -1, max: 1, step: 0.01, display: 100, suffix: '' },
   { type: 'hue', min: -1, max: 1, step: 0.01, display: 180, suffix: '°' },
   { type: 'blur', min: 0, max: 1, step: 0.01, display: 100, suffix: '' },
+  { type: 'sharpen', min: 0, max: 1, step: 0.01, display: 100, suffix: '' },
   { type: 'vignette', min: 0, max: 1, step: 0.01, display: 100, suffix: '' },
 ]
 
@@ -104,6 +105,10 @@ export function buildFilters(specs: readonly ImageFilterSpec[]): FilterInstance[
       case 'blur':
         if (value > 0) out.push(new F.Blur({ blur: value * 0.25 }))
         break
+      case 'sharpen':
+        // A 3x3 unsharp kernel; the amount weights the four neighbours.
+        if (value > 0) out.push(new F.Convolute({ matrix: [0, -value, 0, -value, 1 + 4 * value, -value, 0, -value, 0] }))
+        break
       case 'vignette':
         if (value > 0) out.push(new Vignette({ amount: value }))
         break
@@ -122,7 +127,7 @@ export function buildFilters(specs: readonly ImageFilterSpec[]): FilterInstance[
 export function normalizeSpecs(specs: readonly ImageFilterSpec[]): ImageFilterSpec[] {
   const byType = new Map<ImageFilterType, number>()
   for (const s of specs) byType.set(s.type, s.value)
-  const order: ImageFilterType[] = ['brightness', 'contrast', 'saturation', 'hue', 'blur', 'vignette', 'grayscale', 'sepia']
+  const order: ImageFilterType[] = ['brightness', 'contrast', 'saturation', 'hue', 'blur', 'sharpen', 'vignette', 'grayscale', 'sepia']
   return order
     .filter((t) => (byType.get(t) ?? 0) !== 0)
     .map((t) => ({ type: t, value: Math.round((byType.get(t) ?? 0) * 1000) / 1000 }))

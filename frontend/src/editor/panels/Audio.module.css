@@ -898,3 +898,13 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* The result count is read out to screen readers only. */
+.live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

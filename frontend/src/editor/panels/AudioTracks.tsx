@@ -232,9 +232,7 @@ export function AudioTracks({ readOnly }: { readOnly: boolean }) {
 
   if (tracks.length === 0) {
     return (
-      <p className={styles.empty} data-testid="audio-tracks-empty">
-        {readOnly ? t.audio.tracks.emptyReadOnly : t.audio.tracks.empty}
-      </p>
+      null
     )
   }
   return (

@@ -115,6 +115,7 @@ export type ImageFilterType =
   | 'saturation'
   | 'hue'
   | 'blur'
+  | 'sharpen'
   | 'vignette'
   | 'grayscale'
   | 'sepia'

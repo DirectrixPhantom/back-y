@@ -375,6 +375,21 @@ export class StyleApi {
     this.setFilters(list, 'auto-adjust')
   }
 
+  /**
+   * Enhance, made local: Canvix sends the picture to an AI server; here it is Auto Adjust's levels and colour plus a light
+   * sharpen, worked out and applied on the device.
+   */
+  enhance(): void {
+    const img = this.images()[0]
+    if (!img) return
+    const source = ((img as unknown as { _originalElement?: CanvasImageSource })._originalElement ?? img.getElement()) as CanvasImageSource & { naturalWidth?: number; width: number; naturalHeight?: number; height: number }
+    const specs = autoAdjustSpecs(source, source.naturalWidth || source.width || 1, source.naturalHeight || source.height || 1)
+    let list = asDory(img).filterSpecs ?? []
+    for (const s of specs) list = withSpec(list, s.type, s.value)
+    list = withSpec(list, 'sharpen', 0.35)
+    this.setFilters(list, 'enhance')
+  }
+
   applyFilterPreset(id: string): void {
     const preset = FILTER_PRESETS.find((p) => p.id === id)
     if (preset) this.setFilters(preset.specs, 'filter-preset')

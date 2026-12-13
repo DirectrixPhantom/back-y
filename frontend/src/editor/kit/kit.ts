@@ -7,6 +7,8 @@ export interface KitPart {
   tags: string[]
   joint?: [number, number]
   fits?: string
+  /** File name in public/kit when it is not `<id>.png` (Yacermino's background pictures keep their own format). */
+  file?: string
 }
 export interface KitGroup {
   name: string
@@ -31,4 +33,4 @@ export function loadKit(): Promise<Kit> {
   return loading
 }
 
-export const partUrl = (id: string): string => `${import.meta.env.BASE_URL}kit/${id}.png`
+export const partUrl = (id: string, part?: KitPart): string => `${import.meta.env.BASE_URL}kit/${part?.file ?? `${id}.png`}`

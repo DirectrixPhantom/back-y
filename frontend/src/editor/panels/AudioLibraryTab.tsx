@@ -91,7 +91,7 @@ export function AudioLibraryTab() {
   const editor = useEditor()
   const readOnly = useEditorState((s) => s.readOnly)
   const state = useCatalogue()
-  const [kind, setKind] = useState<LibraryKind>('music')
+  const [chosenKind, setKind] = useState<LibraryKind>('music')
   const [query, setQuery] = useState('')
   const [mood, setMood] = useState<Mood | null>(null)
   const [category, setCategory] = useState<Category | null>(null)
@@ -103,6 +103,9 @@ export function AudioLibraryTab() {
   const q = query.trim() === '' ? '' : debounced
 
   const entries = useMemo(() => (state.status === 'ready' ? state.catalogue.entries : []), [state])
+  // BACK-Y's static library is sound effects only: the Music / Sound effects switch shows when both kinds exist.
+  const kinds = useMemo(() => new Set(entries.map((e) => e.kind)), [entries])
+  const kind: LibraryKind = kinds.size === 1 ? [...kinds][0] : chosenKind
   const facets = useMemo(() => facetsOf(entries, kind), [entries, kind])
   const shown = useMemo(
     () => filterEntries(entries, { kind, query: q, mood: kind === 'music' ? mood : null, category: kind === 'sfx' ? category : null, genre: kind === 'music' && genre ? genre : null, duration, sort }),
@@ -124,7 +127,7 @@ export function AudioLibraryTab() {
 
   return (
     <div className={styles.tab} data-testid="audio-library">
-      <Segmented
+      {kinds.size === 1 ? null : <Segmented
         label={t.audio.library.kindLabel}
         value={kind}
         options={[
@@ -136,7 +139,7 @@ export function AudioLibraryTab() {
           setDuration('any')
           previewStop(editor)
         }}
-      />
+      />}
       <div className={styles.search}>
         <Search size={15} aria-hidden="true" />
         <input type="search" value={query} placeholder={kind === 'music' ? t.audio.library.searchMusic : t.audio.library.searchEffects} aria-label={t.audio.library.search} onChange={(e) => setQuery(e.target.value)} data-testid="audio-search" />
@@ -196,7 +199,7 @@ export function AudioLibraryTab() {
             </Select>
           </div>
           <div className={styles.listHead}>
-            <span aria-live="polite" data-testid="audio-count">
+            <span aria-live="polite" data-testid="audio-count" className={styles.live}>
               {t.audio.library.count(shown.length)}
             </span>
             {filtered ? (
@@ -221,21 +224,6 @@ export function AudioLibraryTab() {
               ))}
             </ul>
           )}
-          <p className={styles.fine}>
-            {t.audio.library.license} {state.catalogue.release ? t.audio.library.release(state.catalogue.release) : ''}
-          </p>
-          {state.catalogue.packs.length > 0 ? (
-            <details className={styles.credits}>
-              <summary>{t.audio.library.credits}</summary>
-              <ul>
-                {state.catalogue.packs.map((pack) => (
-                  <li key={pack.id}>
-                    {pack.attribution || pack.name} ({pack.license})
-                  </li>
-                ))}
-              </ul>
-            </details>
-          ) : null}
         </>
       ) : state.status === 'loading' ? (
         <p className={styles.note} role="status" data-testid="audio-loading">

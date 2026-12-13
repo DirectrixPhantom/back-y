@@ -1,3 +1,4 @@
+import { S2ImageAdd } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import { useEditor } from '../context'
 import { type Kit, loadKit, partUrl } from '../kit/kit'
@@ -27,8 +28,8 @@ function PartGrid({ kit, ids, background }: { kit: Kit; ids: string[]; backgroun
       {ids.map((id) => {
         const part = kit.parts[id]
         return (
-          <button key={id} type="button" className={styles.cell} title={part.name} aria-label={part.name} onClick={() => void editor.insert.kitPart({ url: partUrl(id), name: part.name, background })}>
-            <img src={partUrl(id)} alt="" loading="lazy" draggable={false} />
+          <button key={id} type="button" className={styles.cell} title={part.name} aria-label={part.name} onClick={() => void editor.insert.kitPart({ url: partUrl(id, part), name: part.name, background })}>
+            <img src={partUrl(id, part)} alt="" loading="lazy" draggable={false} />
           </button>
         )
       })}
@@ -71,10 +72,15 @@ export function CharactersPanel() {
 }
 
 export function ThemesPanel() {
+  const editor = useEditor()
   const { kit, failed } = useKit()
   if (!kit) return <State failed={failed} />
   return (
     <div className={styles.panel}>
+      <button type="button" className={styles.add} onClick={() => void editor.insert.pickAndAddBackground()}>
+        <S2ImageAdd size={20} aria-hidden="true" />
+        Add Your Own
+      </button>
       {kit.themes.map((theme) => (
         <section key={theme.slug} className={styles.section}>
           <h3 className={styles.heading}>{theme.name}</h3>

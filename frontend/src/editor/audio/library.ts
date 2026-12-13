@@ -10,7 +10,8 @@
 import { fetchCatalogueText, FetchError } from './cache'
 import { type NewTrackInput, cleanText } from './model'
 
-export const CATALOGUE_URL = '/media/audio/index.json'
+/** On the static site (GitHub Pages) the library is Canvix's sound pack in public/audio (scripts/audio/buildAudio.py). */
+export const CATALOGUE_URL = import.meta.env.VITE_STATIC === '1' ? `${import.meta.env.BASE_URL}audio/index.json` : '/media/audio/index.json'
 
 export const MOODS = ['upbeat', 'calm', 'cinematic', 'lofi', 'corporate', 'playful', 'romantic', 'dramatic'] as const
 export type Mood = (typeof MOODS)[number]

@@ -245,7 +245,7 @@ export class InsertApi {
    * A Yacermino kit part. Parts arrive at the size the artist drew them, so a head and a body cut from one sheet line up,
    * and are only shrunk to fit the page. A setting (`background`) covers the page and goes behind the art.
    */
-  async kitPart(part: { url: string; name: string; background?: boolean }): Promise<void> {
+  async kitPart(part: { url: string; name: string; background?: boolean; assetId?: string }): Promise<void> {
     const pageId = this.engine.state.activePageId
     const page = this.engine.pageSizeOf(pageId)
     try {
@@ -255,7 +255,7 @@ export class InsertApi {
       const h = probe.height || 1
       const scale = part.background ? Math.max(page.width / w, page.height / h) : Math.min(1, page.width / w, page.height / h)
       const at = part.background ? { x: page.width / 2, y: page.height / 2 } : this.center()
-      const img = await createImage({ src: part.url, url }, at, { width: w * scale, height: h * scale })
+      const img = await createImage({ src: part.url, url, assetId: part.assetId }, at, { width: w * scale, height: h * scale })
       asDory(img).name = part.name
       if (!part.background) {
         await this.add([img], t.history.addImage, { pageId })
@@ -309,6 +309,23 @@ export class InsertApi {
   async pickAndInsertImages(): Promise<void> {
     const files = await pickFiles('image/png,image/jpeg,image/webp,image/gif,image/avif,image/svg+xml', true)
     await this.imageFiles(files)
+  }
+
+  /** Themes, "Add Your Own": uploads a picture and lays it behind the art, covering the page like a kit background. */
+  async pickAndAddBackground(): Promise<void> {
+    const [file] = await pickFiles('image/png,image/jpeg,image/webp,image/gif,image/avif', false)
+    if (!file || this.engine.readOnly) return
+    const store = this.engine.store
+    store.setState((s) => ({ uploading: s.uploading + 1 }))
+    try {
+      const ref = await this.engine.assets.upload(file, file.name)
+      store.setState((s) => ({ uploads: [ref, ...s.uploads.filter((u) => u.id !== ref.id)] }))
+      await this.kitPart({ url: ref.url, name: ref.name, background: true, assetId: ref.id })
+    } catch (err) {
+      this.engine.toast(err instanceof UploadError ? err.message : t.errors.upload, 'error')
+    } finally {
+      store.setState((s) => ({ uploading: Math.max(0, s.uploading - 1) }))
+    }
   }
 
   /** Uploads without inserting (Uploads panel "Upload" button). */

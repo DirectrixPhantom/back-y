@@ -59,7 +59,8 @@ export function autoAdjustSpecs(source: CanvasImageSource, naturalWidth: number,
   const span = Math.max(16, hi - lo)
   const contrast = Math.max(-100, Math.min(100, ((255 / span - 1) * 100) / 1.6))
   const avgSat = satSum / n
-  const saturation = Math.max(0, Math.min(100, (0.32 - avgSat) * 160))
+  // Ink and pencil art is near-grey on purpose: lifting its saturation only tints the paper, so it is left alone.
+  const saturation = avgSat < 0.1 ? 0 : Math.max(0, Math.min(100, (0.32 - avgSat) * 160))
 
   const round = (v: number) => Math.round(v * 100) / 100
   return [
