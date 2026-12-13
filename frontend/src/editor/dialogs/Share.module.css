@@ -1,8 +1,8 @@
 .create {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
-  padding: var(--space-4);
+  gap: var(--spectrum-spacing-200);
+  padding: var(--spectrum-spacing-300);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   background: var(--color-bg-subtle);
@@ -10,7 +10,7 @@
 .row {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: var(--spectrum-spacing-100);
 }
 .row > * {
   min-width: 0;
@@ -21,7 +21,7 @@
 .links {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -29,8 +29,8 @@
 .link {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  padding: 12px;
+  gap: var(--spectrum-spacing-100);
+  padding: var(--spectrum-spacing-200);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   background: var(--color-surface);
@@ -42,7 +42,7 @@
 .meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 10px;
+  gap: var(--spectrum-spacing-85) var(--spectrum-spacing-100);
   color: var(--color-text-muted);
   font: 500 var(--text-xs) / 1.3 var(--font-sans);
 }
@@ -50,11 +50,11 @@
   display: inline-flex;
   align-items: center;
   height: 20px;
-  padding: 0 8px;
+  padding: 0 var(--spectrum-spacing-100);
   border-radius: 999px;
   background: var(--color-brand-soft);
   color: var(--color-brand);
-  font: 700 11px / 1 var(--font-sans);
+  font: 700 var(--spectrum-font-size-50) / 1 var(--font-sans);
 }
 .chipMuted {
   background: var(--color-bg-muted);
@@ -63,7 +63,7 @@
 .url {
   flex: 1;
   height: 34px;
-  padding: 0 10px;
+  padding: 0 var(--spectrum-spacing-100);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   background: var(--color-bg-subtle);
@@ -72,7 +72,7 @@
 }
 .empty {
   margin: 0;
-  padding: var(--space-4);
+  padding: var(--spectrum-spacing-300);
   color: var(--color-text-muted);
   font: 400 var(--text-sm) / 1.5 var(--font-sans);
   text-align: center;
@@ -80,7 +80,7 @@
 .versions {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: var(--spectrum-spacing-100);
   max-height: 46vh;
   margin: 0;
   padding: 0;
@@ -90,8 +90,8 @@
 .version {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 10px;
+  gap: var(--spectrum-spacing-200);
+  padding: var(--spectrum-spacing-100);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
 }
@@ -122,7 +122,7 @@
   display: flex;
   flex: 1;
   flex-direction: column;
-  gap: 4px;
+  gap: var(--spectrum-spacing-75);
   min-width: 0;
 }
 .full {

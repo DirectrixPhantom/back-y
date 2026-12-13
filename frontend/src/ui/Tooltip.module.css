@@ -2,7 +2,7 @@
   position: fixed;
   z-index: var(--z-toast);
   max-width: 16rem;
-  padding: var(--space-1) var(--space-2);
+  padding: var(--spectrum-spacing-75) var(--spectrum-spacing-100);
   background: var(--color-text);
   color: var(--color-bg);
   border-radius: var(--radius-sm);

@@ -1,20 +1,20 @@
 .form {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
 }
 
 .fields {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   align-items: flex-start;
 }
 
 .preview {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
   align-items: center;
   justify-content: center;
   min-height: 12rem;
@@ -32,7 +32,7 @@
 .row {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   align-items: end;
   width: 100%;
 }

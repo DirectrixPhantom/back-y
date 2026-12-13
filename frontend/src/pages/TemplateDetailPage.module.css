@@ -1,16 +1,16 @@
 .page {
   display: flex;
   flex-direction: column;
-  gap: var(--space-8);
+  gap: var(--spectrum-spacing-500);
   max-width: 76rem;
   margin: 0 auto;
-  padding: var(--space-8) var(--space-4) var(--space-16);
+  padding: var(--spectrum-spacing-500) var(--spectrum-spacing-300) var(--spectrum-spacing-800);
 }
 
 .back {
   display: inline-flex;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
   align-self: flex-start;
   font-weight: 600;
   color: var(--color-text-muted);
@@ -22,14 +22,14 @@
 
 .layout {
   display: grid;
-  gap: var(--space-8);
+  gap: var(--spectrum-spacing-500);
   align-items: start;
 }
 
 .preview {
   display: grid;
   place-items: center;
-  padding: var(--space-8);
+  padding: var(--spectrum-spacing-500);
   background-color: var(--paper);
   background-image: radial-gradient(var(--spectrum-transparent-black-100) 1.2px, transparent 1.3px);
   background-size: 22px 22px;
@@ -49,17 +49,17 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
 }
 
 .skeletonSide {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
 }
 
 .title {
-  font-size: clamp(1.75rem, 4vw, var(--text-4xl));
+  font-size: clamp(var(--spectrum-font-size-700), 4vw, var(--text-4xl));
   font-weight: 800;
 }
 
@@ -77,12 +77,12 @@
 .tags {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
 }
 
 .tag {
   display: inline-flex;
-  padding: var(--space-1) var(--space-3);
+  padding: var(--spectrum-spacing-75) var(--spectrum-spacing-200);
   background: var(--color-bg-muted);
   border-radius: var(--radius-full);
   color: var(--color-text);
@@ -99,8 +99,8 @@
 .actions {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
-  margin-top: var(--space-2);
+  gap: var(--spectrum-spacing-100);
+  margin-top: var(--spectrum-spacing-100);
 }
 
 .hint {
@@ -111,8 +111,8 @@
 .related {
   display: flex;
   flex-direction: column;
-  gap: var(--space-5);
-  padding-top: var(--space-8);
+  gap: var(--spectrum-spacing-400);
+  padding-top: var(--spectrum-spacing-500);
   border-top: 1px solid var(--color-border);
 }
 
@@ -123,7 +123,7 @@
 .relatedGrid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
-  gap: var(--space-6);
+  gap: var(--spectrum-spacing-400);
 }
 
 @media (min-width: 900px) {

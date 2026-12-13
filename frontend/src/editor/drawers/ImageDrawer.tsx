@@ -117,7 +117,7 @@ function UploadsTab({ close }: PanelProps) {
       ) : null}
       {images.length > 0 ? (
         <>
-          <p className={ed.sectionTitle} style={{ marginTop: 16 }}>
+          <p className={ed.sectionTitle} style={{ marginTop: 'var(--spectrum-spacing-300)' }}>
             {t.drawers.yourImages}
           </p>
           {images.map((img) => (
@@ -131,7 +131,7 @@ function UploadsTab({ close }: PanelProps) {
         </p>
       ) : null}
       {library.hasMore && library.items.length > 0 ? (
-        <button type="button" className={`${ed.btn} ${ed.ghost}`} style={{ width: '100%', marginTop: 8 }} onClick={library.loadMore} disabled={library.loading}>
+        <button type="button" className={`${ed.btn} ${ed.ghost}`} style={{ width: '100%', marginTop: 'var(--spectrum-spacing-100)' }} onClick={library.loadMore} disabled={library.loading}>
           {t.imageDrawer.loadMore}
         </button>
       ) : null}

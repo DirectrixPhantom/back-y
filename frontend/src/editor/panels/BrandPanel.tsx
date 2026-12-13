@@ -108,7 +108,7 @@ function AddColor({ onAdd }: { onAdd: (color: string) => void }) {
           <ColorPicker value={color} onChange={setColor} />
           <Button
             variant="primary"
-            style={{ width: '100%', marginTop: 12 }}
+            style={{ width: '100%', marginTop: 'var(--spectrum-spacing-200)' }}
             onClick={() => {
               onAdd(color)
               setOpen(false)

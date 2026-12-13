@@ -3,7 +3,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 4px;
+  gap: var(--spectrum-spacing-75);
   flex: none;
 }
 
@@ -59,7 +59,7 @@
 
 .caption {
   color: var(--color-text-muted);
-  font: 600 11px / 1 var(--font-sans);
+  font: 600 var(--spectrum-font-size-50) / 1 var(--font-sans);
   font-variant-numeric: tabular-nums;
 }
 .active .caption {

@@ -44,7 +44,7 @@
 
 .bar .glyph {
   display: inline-flex;
-  margin-top: -4px;
+  margin-top: calc(-1 * var(--spectrum-spacing-75));
 }
 
 .underline {

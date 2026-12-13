@@ -146,7 +146,7 @@ function GridGapControl({ gap }: { gap: number }) {
 function GridCellControls({ cells, occupiedCellIds }: { cells: SelectedGridCell[]; occupiedCellIds: string[] }) {
   const editor = useEditor()
   return (
-    <div style={{ display: 'grid', gap: 6, width: 288 }} role="list" aria-label={t.imageGrid.manageCells}>
+    <div style={{ display: 'grid', gap: 'var(--spectrum-spacing-85)', width: 288 }} role="list" aria-label={t.imageGrid.manageCells}>
       {cells.map((cell, index) => {
         const position = index + 1
         // An empty cell can only be given a picture: there is nothing to move or remove.
@@ -154,7 +154,7 @@ function GridCellControls({ cells, occupiedCellIds }: { cells: SelectedGridCell[
         const fillLabel = filled ? t.imageGrid.replaceImageInCell(position) : t.imageGrid.addImageToCell(position)
         const buttonStyle = { width: 30, height: 30, padding: 0, display: 'inline-grid', placeItems: 'center' } as const
         return (
-          <div key={cell.gridCellId} role="listitem" style={{ display: 'grid', gridTemplateColumns: '1fr auto auto auto auto', alignItems: 'center', gap: 4 }}>
+          <div key={cell.gridCellId} role="listitem" style={{ display: 'grid', gridTemplateColumns: '1fr auto auto auto auto', alignItems: 'center', gap: 'var(--spectrum-spacing-75)' }}>
             <span className={ed.propLabel}>{t.imageGrid.cell(position)}</span>
             <button
               type="button"

@@ -5,8 +5,8 @@
  *
  * Where Spectrum 2 is blank:
  *   motion  - Spectrum 1 tokens (@spectrum-css/vars 9.0.8): duration-100/300/600, ease-out. S2 has no motion tokens.
- *   fonts   - Spectrum's Adobe Clean can't be hosted outside Adobe. BACK-Y uses the device's system sans for the
- *             interface and Redaction for headings (Jet 2026-12-12: Redaction plus the device's default sans).
+ *   fonts   - Spectrum's Adobe Clean can't be hosted outside Adobe. The whole interface is Redaction
+ *             (Jet 2026-12-13: "i wish to change all to redaction for the ui"). Sizes are Spectrum's font-size steps.
  *   layout  - editor bar and panel sizes and z-order are layout, not Spectrum tokens.
  */
 :root {
@@ -78,7 +78,7 @@
   --guide-color: var(--spectrum-magenta-visual-color);
 
   /* Typography: Spectrum's type scale and line heights */
-  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-sans: 'Redaction', Georgia, serif;
   --font-display: 'Redaction', Georgia, serif;
   --font-hand: 'Redaction', Georgia, serif;
   --font-mono: var(--spectrum-code-font-family), ui-monospace, Menlo, Consolas, monospace;

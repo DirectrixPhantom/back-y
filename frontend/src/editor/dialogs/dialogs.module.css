@@ -1,13 +1,13 @@
 .stack {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
 }
 
 .field {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: var(--spectrum-spacing-100);
   font: 600 var(--text-sm) / 1.2 var(--font-sans);
 }
 
@@ -17,10 +17,10 @@
   border: 0;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: var(--spectrum-spacing-100);
 }
 .fieldset legend {
-  margin-bottom: 8px;
+  margin-bottom: var(--spectrum-spacing-100);
   padding: 0;
   font: 600 var(--text-sm) / 1.2 var(--font-sans);
 }
@@ -29,7 +29,7 @@
 .filter {
   width: 100%;
   height: 40px;
-  padding: 0 12px;
+  padding: 0 var(--spectrum-spacing-200);
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-md);
   background: var(--color-surface);
@@ -43,7 +43,7 @@
   box-shadow: var(--focus-ring);
 }
 .filter {
-  margin-bottom: var(--space-4);
+  margin-bottom: var(--spectrum-spacing-300);
 }
 
 .muted {
@@ -54,7 +54,7 @@
 
 .error {
   margin: 0;
-  padding: 10px 12px;
+  padding: var(--spectrum-spacing-100) var(--spectrum-spacing-200);
   border-radius: var(--radius-md);
   background: var(--color-danger-soft);
   color: var(--color-danger);
@@ -102,13 +102,13 @@ small.error {
 .shortcutGrid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: var(--space-5);
-  margin-bottom: var(--space-4);
+  gap: var(--spectrum-spacing-400);
+  margin-bottom: var(--spectrum-spacing-300);
 }
 .shortcutGroup h3 {
-  margin: 0 0 var(--space-2);
+  margin: 0 0 var(--spectrum-spacing-100);
   color: var(--color-text-muted);
-  font: 600 12px / 1.3 var(--font-sans);
+  font: 600 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
 }
 .shortcutGroup dl {
   margin: 0;
@@ -117,31 +117,31 @@ small.error {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-3);
-  padding: 6px 0;
+  gap: var(--spectrum-spacing-200);
+  padding: var(--spectrum-spacing-85) 0;
   border-bottom: 1px solid var(--color-border);
   font: 500 var(--text-sm) / 1.2 var(--font-sans);
 }
 .shortcutRow dd {
   display: flex;
-  gap: 4px;
+  gap: var(--spectrum-spacing-75);
   margin: 0;
 }
 .shortcutRow kbd {
-  padding: 3px 7px;
+  padding: var(--spectrum-spacing-50) var(--spectrum-spacing-85);
   border: 1px solid var(--color-border-strong);
   border-bottom-width: 2px;
   border-radius: 6px;
   background: var(--color-bg-subtle);
   color: var(--color-text);
-  font: 600 11px / 1 var(--font-sans);
+  font: 600 var(--spectrum-font-size-50) / 1 var(--font-sans);
   white-space: nowrap;
 }
 
 .resize {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 18rem;
-  gap: var(--space-5);
+  gap: var(--spectrum-spacing-400);
 }
 @media (max-width: 720px) {
   .resize {
@@ -152,42 +152,42 @@ small.error {
   min-width: 0;
 }
 .groupTitle {
-  margin: 0 0 8px;
+  margin: 0 0 var(--spectrum-spacing-100);
   color: var(--color-text-muted);
-  font: 600 12px / 1.3 var(--font-sans);
+  font: 600 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
 }
 .custom {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
 }
 .sizeRow {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: var(--spectrum-spacing-85);
 }
 .modes {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: var(--spectrum-spacing-85);
 }
 .mode {
   display: flex;
-  gap: 10px;
+  gap: var(--spectrum-spacing-100);
   align-items: flex-start;
-  padding: 10px 12px;
+  padding: var(--spectrum-spacing-100) var(--spectrum-spacing-200);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   cursor: pointer;
 }
 .mode input {
-  margin-top: 3px;
+  margin-top: var(--spectrum-spacing-50);
   accent-color: var(--color-brand);
 }
 .mode span {
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  gap: var(--spectrum-spacing-50);
 }
 .mode strong {
   font: 700 var(--text-sm) / 1.2 var(--font-sans);

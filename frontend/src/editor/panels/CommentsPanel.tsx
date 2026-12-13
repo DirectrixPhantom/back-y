@@ -192,7 +192,7 @@ function Comments({ controller, close }: { controller: CommentsController; close
       ) : null}
       {snapshot.status === 'ready' && all.length === 0 ? (
         <p className={styles.state}>
-          <MessageSquarePlus size={20} aria-hidden="true" style={{ display: 'block', margin: '0 auto 6px' }} />
+          <MessageSquarePlus size={20} aria-hidden="true" style={{ display: 'block', margin: '0 auto var(--spectrum-spacing-85)' }} />
           {t.comments.empty}
         </p>
       ) : null}

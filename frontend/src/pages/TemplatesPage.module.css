@@ -1,25 +1,25 @@
 .page {
   max-width: 76rem;
   margin: 0 auto;
-  padding: var(--space-12) var(--space-4) var(--space-16);
+  padding: var(--spectrum-spacing-700) var(--spectrum-spacing-300) var(--spectrum-spacing-800);
   display: flex;
   flex-direction: column;
-  gap: var(--space-8);
+  gap: var(--spectrum-spacing-500);
 }
 
 .header {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   max-width: 40rem;
 }
 
 .eyebrow {
   align-self: flex-start;
-  padding: 0 var(--space-2);
+  padding: 0 var(--spectrum-spacing-100);
   color: var(--ink);
   font-family: var(--font-hand);
-  font-size: 1.6rem;
+  font-size: var(--spectrum-font-size-600);
   font-weight: 700;
   line-height: 1.1;
   background: linear-gradient(transparent 55%, var(--pastel-butter) 55%, var(--pastel-butter) 92%, transparent 92%);
@@ -27,7 +27,7 @@
 }
 
 .title {
-  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  font-size: clamp(var(--spectrum-font-size-900), 5vw, var(--spectrum-font-size-1200));
   font-weight: 600;
   letter-spacing: -0.035em;
 }

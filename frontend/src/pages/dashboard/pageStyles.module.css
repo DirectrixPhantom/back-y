@@ -1,21 +1,21 @@
 .page {
   display: flex;
   flex-direction: column;
-  gap: var(--space-8);
+  gap: var(--spectrum-spacing-500);
 }
 
 .header {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
   flex-wrap: wrap;
 }
 
 .heading {
   display: flex;
   flex-direction: column;
-  gap: var(--space-1);
+  gap: var(--spectrum-spacing-75);
 }
 
 .title {
@@ -31,14 +31,14 @@
 .tools {
   display: flex;
   align-items: center;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   flex-wrap: wrap;
 }
 
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
-  gap: var(--space-6);
+  gap: var(--spectrum-spacing-400);
 }
 
 /* One row of cards, as many as fit: the rest are left out rather than wrapping into a ragged second row. */
@@ -48,20 +48,20 @@
   row-gap: 0;
   overflow: hidden;
   /* Room above and beside the cards for their hover lift; none below, where the hidden row starts. */
-  margin: -8px -8px 0;
-  padding: 8px 8px 0;
+  margin: calc(-1 * var(--spectrum-spacing-100)) calc(-1 * var(--spectrum-spacing-100)) 0;
+  padding: var(--spectrum-spacing-100) var(--spectrum-spacing-100) 0;
 }
 
 .list {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
 }
 
 .more {
   display: flex;
   justify-content: center;
-  padding-top: var(--space-4);
+  padding-top: var(--spectrum-spacing-300);
 }
 
 .sentinel {
@@ -71,14 +71,14 @@
 .section {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
 }
 
 .sectionHeader {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
 }
 
 .sectionTitle {
@@ -88,7 +88,7 @@
 .crumbs {
   display: flex;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
   flex-wrap: wrap;
   font-size: var(--text-sm);
   color: var(--color-text-muted);
@@ -101,5 +101,5 @@
 .skeletonCard {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
 }

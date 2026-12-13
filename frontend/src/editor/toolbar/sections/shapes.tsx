@@ -61,7 +61,7 @@ function ShapeMore({ stroke }: { stroke: boolean }) {
   return (
     <PopoverTool label={t.ctx.moreOptions} trigger={<span aria-hidden="true">⋯</span>} width={248} flush testId="ed-shape-more">
       <div className={ed.overflow}>
-        <div className={ed.accordionBody} style={{ paddingTop: 8 }}>
+        <div className={ed.accordionBody} style={{ paddingTop: 'var(--spectrum-spacing-100)' }}>
           {stroke ? <LimitedNumber label={t.toolbar.strokeWidth} value={width} limit={STROKE_WIDTH} testId="ed-stroke-width" onChange={(w) => editor.style.setStroke({ width: w }, 'stroke-width')} /> : null}
           {kind === 'rect' ? <LimitedNumber label={t.toolbar.cornerRadius} value={radius} limit={capLimit(CORNER_RADIUS, maxRadius)} testId="ed-corner-radius" onChange={(v) => editor.style.setCornerRadius(v)} /> : null}
           <div>
@@ -153,7 +153,7 @@ export function LineSection() {
       <ColorTool label={t.toolbar.stroke} value={{ type: 'solid', color: normalizeColor(color) }} ring testId="ed-stroke" onChange={(f) => (f.type === 'solid' ? editor.style.setLine({ color: f.color }) : undefined)} />
       <PopoverTool label={t.ctx.moreOptions} trigger={<span aria-hidden="true">⋯</span>} width={248} flush testId="ed-shape-more">
         <div className={ed.overflow}>
-          <div className={ed.accordionBody} style={{ paddingTop: 8 }}>
+          <div className={ed.accordionBody} style={{ paddingTop: 'var(--spectrum-spacing-100)' }}>
             <LimitedNumber label={t.toolbar.lineWidth} value={width} limit={LINE_WIDTH} testId="ed-stroke-width" onChange={(w) => editor.style.setLine({ width: w })} />
             <div>
               <div className={`${ed.propLabel} ${ed.propLabelRow}`}>

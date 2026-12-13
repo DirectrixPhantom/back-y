@@ -1,7 +1,7 @@
 .field {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
   min-width: 0;
 }
 
@@ -9,14 +9,14 @@
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
 }
 
 .visuallyHidden {
   position: absolute;
   width: 1px;
   height: 1px;
-  margin: -1px;
+  margin: calc(-1 * var(--spectrum-spacing-25));
   overflow: hidden;
   clip-path: inset(50%);
   white-space: nowrap;

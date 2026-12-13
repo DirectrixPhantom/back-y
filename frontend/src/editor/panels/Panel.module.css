@@ -1,7 +1,7 @@
 .panel {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
   min-height: 0;
 }
 
@@ -19,7 +19,7 @@
 .search input {
   width: 100%;
   height: 40px;
-  padding: 0 12px 0 38px;
+  padding: 0 var(--spectrum-spacing-200) 0 var(--spectrum-spacing-600);
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-md);
   background: var(--color-surface);
@@ -38,7 +38,7 @@
 .section {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
 }
 
 .title {
@@ -56,7 +56,7 @@
 .grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
 }
 .grid2 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -66,7 +66,7 @@
   display: grid;
   place-items: center;
   aspect-ratio: 1;
-  padding: 10px;
+  padding: var(--spectrum-spacing-100);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   background: var(--color-bg-subtle);
@@ -98,15 +98,15 @@
 
 .chips {
   display: flex;
-  gap: 6px;
+  gap: var(--spectrum-spacing-85);
   overflow-x: auto;
-  padding-bottom: 2px;
+  padding-bottom: var(--spectrum-spacing-50);
   scrollbar-width: none;
 }
 .chip {
   flex: none;
   height: 30px;
-  padding: 0 12px;
+  padding: 0 var(--spectrum-spacing-200);
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-full);
   background: var(--color-surface);
@@ -131,8 +131,8 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: var(--space-3);
-  padding: var(--space-6) var(--space-2);
+  gap: var(--spectrum-spacing-200);
+  padding: var(--spectrum-spacing-400) var(--spectrum-spacing-100);
   color: var(--color-text-muted);
   font: 500 var(--text-sm) / 1.4 var(--font-sans);
   text-align: center;
@@ -142,7 +142,7 @@
   display: flex;
   align-items: center;
   width: 100%;
-  padding: 12px 16px;
+  padding: var(--spectrum-spacing-200) var(--spectrum-spacing-300);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   background: var(--color-bg-subtle);
@@ -164,13 +164,13 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
 }
 
 .swatchGrid {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
-  gap: 8px;
+  gap: var(--spectrum-spacing-100);
 }
 .swatchBtn {
   aspect-ratio: 1;

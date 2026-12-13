@@ -4,10 +4,10 @@
   display: flex;
   flex: 1;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   min-width: 0;
   min-height: 0;
-  padding: 0 var(--space-1) var(--space-4) 0;
+  padding: 0 var(--spectrum-spacing-75) var(--spectrum-spacing-300) 0;
   overflow-x: hidden;
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -42,33 +42,33 @@
 .sections {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
 }
 
 .group {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
 }
 
 .groupTitle {
   margin: 0;
   color: var(--color-text-muted);
-  font: 600 12px / 1.3 var(--font-sans);
+  font: 600 var(--spectrum-font-size-75) / 1.3 var(--font-sans);
 }
 
 .grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
+  gap: var(--spectrum-spacing-100);
 }
 
 .thumb {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: var(--spectrum-spacing-75);
   min-width: 0;
-  padding: 4px 4px 6px;
+  padding: var(--spectrum-spacing-75) var(--spectrum-spacing-75) var(--spectrum-spacing-85);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   background: var(--color-bg-subtle);
@@ -100,7 +100,7 @@
 }
 .thumbLabel {
   overflow: hidden;
-  font: 600 11px / 1.2 var(--font-sans);
+  font: 600 var(--spectrum-font-size-50) / 1.2 var(--font-sans);
   text-align: center;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -109,21 +109,21 @@
 .settingsBox {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
-  padding-top: var(--space-3);
+  gap: var(--spectrum-spacing-200);
+  padding-top: var(--spectrum-spacing-200);
   border-top: 1px solid var(--color-border);
 }
 
 .settings {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
 }
 
 .field {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: var(--spectrum-spacing-85);
   min-width: 0;
 }
 .fieldLabel {
@@ -134,23 +134,23 @@
 .pair {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
 }
 
 .buttons {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
 }
 
 .styles {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: var(--spectrum-spacing-85);
 }
 .chip {
   height: 32px;
-  padding: 0 14px;
+  padding: 0 var(--spectrum-spacing-200);
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-full);
   background: var(--color-surface);
@@ -179,8 +179,8 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: var(--space-2);
-  padding: var(--space-6) var(--space-2);
+  gap: var(--spectrum-spacing-100);
+  padding: var(--spectrum-spacing-400) var(--spectrum-spacing-100);
   color: var(--color-text-muted);
   font: 400 var(--text-sm) / 1.5 var(--font-sans);
   text-align: center;

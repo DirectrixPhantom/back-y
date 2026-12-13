@@ -1,15 +1,15 @@
 .root {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
 }
 
 .zone {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: var(--space-2);
-  padding: var(--space-8) var(--space-4);
+  gap: var(--spectrum-spacing-100);
+  padding: var(--spectrum-spacing-500) var(--spectrum-spacing-300);
   text-align: center;
   background: var(--color-surface);
   border: 2px dashed var(--color-border-strong);
@@ -29,7 +29,7 @@
   place-items: center;
   width: 3.5rem;
   height: 3.5rem;
-  margin-bottom: var(--space-1);
+  margin-bottom: var(--spectrum-spacing-75);
   border-radius: var(--radius-lg);
   background: var(--color-brand-soft);
   color: var(--color-brand-strong);
@@ -41,7 +41,7 @@
 }
 
 .hint {
-  margin-bottom: var(--space-2);
+  margin-bottom: var(--spectrum-spacing-100);
   font-size: var(--text-sm);
   color: var(--color-text-muted);
 }
@@ -58,21 +58,21 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
 }
 
 .list {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
   width: 100%;
 }
 
 .item {
   display: flex;
   align-items: center;
-  gap: var(--space-3);
-  padding: var(--space-3) var(--space-4);
+  gap: var(--spectrum-spacing-200);
+  padding: var(--spectrum-spacing-200) var(--spectrum-spacing-300);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
@@ -100,7 +100,7 @@
   display: flex;
   flex: 1;
   flex-direction: column;
-  gap: var(--space-1);
+  gap: var(--spectrum-spacing-75);
   min-width: 0;
 }
 

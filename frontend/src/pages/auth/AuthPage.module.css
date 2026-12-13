@@ -1,8 +1,8 @@
 .header {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
-  margin-bottom: var(--space-6);
+  gap: var(--spectrum-spacing-100);
+  margin-bottom: var(--spectrum-spacing-400);
 }
 
 .title {
@@ -14,7 +14,7 @@
 }
 
 .footer {
-  margin-top: var(--space-6);
+  margin-top: var(--spectrum-spacing-400);
   text-align: center;
   color: var(--color-text-muted);
 }
@@ -28,7 +28,7 @@
   place-items: center;
   width: 3.5rem;
   height: 3.5rem;
-  margin-bottom: var(--space-4);
+  margin-bottom: var(--spectrum-spacing-300);
   border-radius: var(--radius-lg);
   background: var(--color-brand-soft);
   color: var(--color-brand-strong);
@@ -42,6 +42,6 @@
 .actions {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
-  margin-top: var(--space-6);
+  gap: var(--spectrum-spacing-200);
+  margin-top: var(--spectrum-spacing-400);
 }

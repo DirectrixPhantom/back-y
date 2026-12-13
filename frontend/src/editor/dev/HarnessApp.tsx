@@ -67,7 +67,7 @@ const style = document.createElement('style')
 style.textContent = `
   html, body, #root { height: 100%; margin: 0; }
   body { background: var(--color-bg); color: var(--color-text); font-family: var(--font-sans); }
-  .harness-logo { display: inline-flex; align-items: center; gap: 8px; padding: 0 8px; font: 800 18px var(--font-display); letter-spacing: -0.02em; color: var(--color-brand); }
+  .harness-logo { display: inline-flex; align-items: center; gap: var(--spectrum-spacing-100); padding: 0 var(--spectrum-spacing-100); font: 800 18px var(--font-display); letter-spacing: -0.02em; color: var(--color-brand); }
   .harness-logo i { width: 22px; height: 22px; border-radius: 7px; background: var(--color-brand); display: inline-block; }
   @media (max-width: 640px) { .harness-logo b { display: none; } }
   .harness-btn { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 8px; border: 0; background: transparent; color: var(--color-text-muted); cursor: pointer; } .harness-btn:hover { background: var(--color-bg-muted); color: var(--color-text); }

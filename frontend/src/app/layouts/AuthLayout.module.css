@@ -8,7 +8,7 @@
   display: flex;
   flex-direction: column;
   min-height: 100dvh;
-  padding: var(--space-4);
+  padding: var(--spectrum-spacing-300);
 }
 
 .top {
@@ -27,7 +27,7 @@
   flex: 1;
   align-items: center;
   justify-items: center;
-  padding: var(--space-8) 0;
+  padding: var(--spectrum-spacing-500) 0;
 }
 
 .main:focus {
@@ -45,6 +45,6 @@
   }
 
   .formSide {
-    padding: var(--space-6) var(--space-10);
+    padding: var(--spectrum-spacing-400) var(--spectrum-spacing-600);
   }
 }

@@ -2,14 +2,14 @@
 .chip {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: var(--spectrum-spacing-75);
   height: 22px;
-  padding: 0 7px;
+  padding: 0 var(--spectrum-spacing-85);
   border: 0;
   border-radius: var(--radius-full);
   background: var(--color-brand-soft);
   color: var(--color-brand);
-  font: 600 11px / 1 var(--font-sans);
+  font: 600 var(--spectrum-font-size-50) / 1 var(--font-sans);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
@@ -49,26 +49,26 @@ button.chip[aria-expanded='true'] {
 
 .panel {
   width: 248px;
-  padding: 14px;
+  padding: var(--spectrum-spacing-200);
 }
 .row {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: var(--spectrum-spacing-100);
 }
 .unit {
   color: var(--color-text-muted);
   font: 500 var(--text-sm) / 1.2 var(--font-sans);
 }
 .hint {
-  margin: 8px 0 12px;
+  margin: var(--spectrum-spacing-100) 0 var(--spectrum-spacing-200);
   color: var(--color-text-muted);
-  font: 400 11px / 1.45 var(--font-sans);
+  font: 400 var(--spectrum-font-size-50) / 1.45 var(--font-sans);
 }
 .wide {
   width: 100%;
   justify-content: center;
 }
 .wide + .wide {
-  margin-top: 6px;
+  margin-top: var(--spectrum-spacing-85);
 }

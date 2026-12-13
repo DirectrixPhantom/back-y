@@ -1,15 +1,15 @@
 .page {
   max-width: 68rem;
   margin: 0 auto;
-  padding: 0 var(--space-4) var(--space-16);
+  padding: 0 var(--spectrum-spacing-300) var(--spectrum-spacing-800);
 }
 
 /* Three ways to reach us, as taped-down cards */
 .ways {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
-  gap: var(--space-10) var(--space-6);
-  margin-top: var(--space-12);
+  gap: var(--spectrum-spacing-600) var(--spectrum-spacing-400);
+  margin-top: var(--spectrum-spacing-700);
 }
 
 .way {
@@ -17,8 +17,8 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: var(--space-3);
-  padding: var(--space-8) var(--space-6) var(--space-6);
+  gap: var(--spectrum-spacing-200);
+  padding: var(--spectrum-spacing-500) var(--spectrum-spacing-400) var(--spectrum-spacing-400);
   border-radius: var(--radius-lg);
   background: var(--tone);
   box-shadow: var(--spectrum-drop-shadow-dragged);
@@ -45,7 +45,7 @@
   left: 50%;
   width: 4.75rem;
   height: 1.4rem;
-  margin-left: -2.375rem;
+  margin-left: calc(-1 * var(--spectrum-spacing-600));
   background:
     repeating-linear-gradient(45deg, var(--spectrum-transparent-white-600) 0 6px, transparent 6px 12px),
     var(--tape);
@@ -82,7 +82,7 @@
 
 .wayTitle {
   color: var(--ink);
-  font-size: 1.5rem;
+  font-size: var(--spectrum-font-size-600);
   font-weight: 700;
   letter-spacing: -0.02em;
 }
@@ -94,7 +94,7 @@
 }
 
 .wayAction {
-  margin-top: var(--space-2);
+  margin-top: var(--spectrum-spacing-100);
   border: 1px solid var(--color-border-strong);
   background: var(--color-surface);
   color: var(--ink);
@@ -109,9 +109,9 @@
 .note {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
-  gap: var(--space-10);
-  margin-top: var(--space-16);
-  padding: var(--space-10);
+  gap: var(--spectrum-spacing-600);
+  margin-top: var(--spectrum-spacing-800);
+  padding: var(--spectrum-spacing-600);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-xl);
   background: var(--color-surface);
@@ -121,13 +121,13 @@
 .noteHead {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
 }
 
 .hand {
   color: var(--color-text-muted);
   font-family: var(--font-hand);
-  font-size: 1.6rem;
+  font-size: var(--spectrum-font-size-600);
   font-weight: 700;
   line-height: 1;
   transform: rotate(-2deg);
@@ -135,7 +135,7 @@
 }
 
 .noteTitle {
-  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  font-size: clamp(var(--spectrum-font-size-800), 4vw, var(--spectrum-font-size-1000));
   font-weight: 600;
   letter-spacing: -0.03em;
 }
@@ -148,18 +148,18 @@
 .form {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
 }
 
 .send {
   align-self: flex-start;
-  margin-top: var(--space-2);
+  margin-top: var(--spectrum-spacing-100);
 }
 
 @media (max-width: 760px) {
   .note {
     grid-template-columns: 1fr;
-    gap: var(--space-6);
-    padding: var(--space-6);
+    gap: var(--spectrum-spacing-400);
+    padding: var(--spectrum-spacing-400);
   }
 }

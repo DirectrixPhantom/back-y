@@ -4,9 +4,9 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
-  gap: 12px;
+  gap: var(--spectrum-spacing-200);
   height: var(--ed-topbar-h);
-  padding: 0 12px 0 14px;
+  padding: 0 var(--spectrum-spacing-200) 0 var(--spectrum-spacing-200);
   background: var(--ed-surface);
   border-bottom: 1px solid var(--ed-border);
 }
@@ -15,7 +15,7 @@
 .right {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: var(--spectrum-spacing-85);
   min-width: 0;
 }
 .right {
@@ -28,7 +28,7 @@
 .end {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: var(--spectrum-spacing-85);
   flex: none;
   white-space: nowrap;
 }
@@ -36,8 +36,8 @@
 .menus {
   display: flex;
   flex: none;
-  gap: 2px;
-  margin-left: 4px;
+  gap: var(--spectrum-spacing-50);
+  margin-left: var(--spectrum-spacing-75);
 }
 .menuBtn {
   display: inline-flex;
@@ -45,12 +45,12 @@
   justify-content: center;
   flex: none;
   height: 32px;
-  padding: 0 10px;
+  padding: 0 var(--spectrum-spacing-100);
   border: none;
   border-radius: 8px;
   background: none;
   color: var(--ed-text);
-  font: 600 13px / 1 var(--font-sans);
+  font: 600 var(--spectrum-font-size-100) / 1 var(--font-sans);
   cursor: pointer;
   transition: background var(--ed-dur);
 }
@@ -71,9 +71,9 @@
 .history {
   display: flex;
   flex: none;
-  gap: 2px;
-  margin-left: 2px;
-  padding-left: 8px;
+  gap: var(--spectrum-spacing-50);
+  margin-left: var(--spectrum-spacing-50);
+  padding-left: var(--spectrum-spacing-100);
   border-left: 1px solid var(--ed-border);
 }
 
@@ -85,12 +85,12 @@
 .title {
   width: clamp(140px, 24vw, 300px);
   height: 32px;
-  padding: 0 10px;
+  padding: 0 var(--spectrum-spacing-100);
   border: 1px solid transparent;
   border-radius: 8px;
   background: transparent;
   color: var(--ed-text);
-  font: 600 14px / 1 var(--font-sans);
+  font: 600 var(--spectrum-font-size-100) / 1 var(--font-sans);
   text-align: center;
   text-overflow: ellipsis;
 }
@@ -107,20 +107,20 @@
 }
 
 .share {
-  gap: 6px;
-  margin-left: 2px;
-  padding-right: 10px;
+  gap: var(--spectrum-spacing-85);
+  margin-left: var(--spectrum-spacing-50);
+  padding-right: var(--spectrum-spacing-100);
 }
 .chevron {
-  margin-left: -1px;
+  margin-left: calc(-1 * var(--spectrum-spacing-25));
   opacity: 0.8;
 }
 
 /* Narrow bars: one menu, the title fills what is left of the left-hand group and the Share label goes. */
 .bar[data-narrow] {
   grid-template-columns: minmax(0, 1fr) auto;
-  gap: 6px;
-  padding: 0 8px;
+  gap: var(--spectrum-spacing-85);
+  padding: 0 var(--spectrum-spacing-100);
 }
 .bar[data-narrow] .title {
   flex: 1 1 60px;
@@ -129,7 +129,7 @@
   text-align: left;
 }
 .bar[data-narrow] .history {
-  padding-left: 4px;
+  padding-left: var(--spectrum-spacing-75);
 }
 .bar[data-narrow] .btnLabel {
   display: none;

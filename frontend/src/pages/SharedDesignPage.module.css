@@ -2,16 +2,16 @@
   display: grid;
   min-height: 100dvh;
   place-items: center;
-  padding: var(--space-4);
+  padding: var(--spectrum-spacing-300);
 }
 
 .gate {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
   width: 100%;
   max-width: 24rem;
-  padding: var(--space-8);
+  padding: var(--spectrum-spacing-500);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-xl);
@@ -39,13 +39,13 @@
 .topEnd {
   display: flex;
   align-items: center;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
 }
 
 .owner {
   display: none;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
   font-size: var(--text-sm);
   color: var(--color-text-muted);
 }

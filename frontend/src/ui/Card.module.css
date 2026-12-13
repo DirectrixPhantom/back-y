@@ -10,7 +10,7 @@
 }
 
 .card[data-padded] {
-  padding: var(--space-5);
+  padding: var(--spectrum-spacing-400);
 }
 
 .card[data-interactive]:hover {

@@ -1,7 +1,7 @@
 .root {
   display: inline-flex;
   align-items: flex-start;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
 }
 
 .track {
@@ -9,7 +9,7 @@
   flex: none;
   width: 2.25rem;
   height: 1.25rem;
-  margin-top: 0.05rem;
+  margin-top: var(--spectrum-spacing-25);
 }
 
 .input {
@@ -68,7 +68,7 @@
 .text {
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: var(--spectrum-spacing-50);
 }
 
 .label {

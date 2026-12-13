@@ -12,9 +12,9 @@ import { PopoverStack } from './parts'
 
 function EffectBlock({ label, enabled, onToggle, children }: { label: string; enabled: boolean; onToggle: (on: boolean) => void; children: React.ReactNode }) {
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--spectrum-spacing-100)' }}>
       <Switch label={label} checked={enabled} onChange={onToggle} />
-      {enabled ? <div style={{ display: 'flex', flexDirection: 'column', gap: 10, paddingLeft: 2 }}>{children}</div> : null}
+      {enabled ? <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--spectrum-spacing-100)', paddingLeft: 'var(--spectrum-spacing-50)' }}>{children}</div> : null}
     </div>
   )
 }
@@ -77,7 +77,7 @@ export function EffectsPanel({ text }: { text: boolean }) {
           <EffectBlock label={t.toolbar.highlight} enabled={!!effects.background} onToggle={(on) => patch({ background: on ? DEFAULT_HIGHLIGHT : undefined })}>
             {effects.background ? <ColorSwatchRow label={t.tools.color} value={effects.background.color} onChange={(color) => patch({ background: { color } }, 'bg-c')} /> : null}
           </EffectBlock>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--spectrum-spacing-100)' }}>
             <Slider label={t.toolbar.curve} value={curve} min={-CURVE_MAX} max={CURVE_MAX} step={5} onChange={(v) => editor.style.setCurve(v)} display={curve === 0 ? t.toolbar.none : String(curve)} />
             {curve !== 0 ? (
               <Button size="sm" variant="ghost" onClick={() => editor.style.setCurve(0)}>

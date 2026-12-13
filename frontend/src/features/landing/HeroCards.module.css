@@ -4,7 +4,7 @@
   position: relative;
   width: 100%;
   height: calc(31.25rem * var(--s));
-  margin-top: var(--space-16);
+  margin-top: var(--spectrum-spacing-800);
 }
 
 .art {
@@ -23,7 +23,7 @@
   left: 50%;
   width: 15.625rem;
   height: 23.125rem;
-  margin-left: -7.8125rem;
+  margin-left: calc(-1 * calc(var(--spectrum-spacing-1000) + var(--spectrum-spacing-500)));
   transition: transform 0.45s cubic-bezier(0.2, 0.9, 0.25, 1.2);
 }
 
@@ -36,7 +36,7 @@
   left: 50%;
   width: 5.75rem;
   height: 1.625rem;
-  margin-left: -2.875rem;
+  margin-left: calc(-1 * var(--spectrum-spacing-700));
   background:
     repeating-linear-gradient(45deg, var(--spectrum-transparent-white-500) 0 6px, transparent 6px 12px),
     var(--tape);
@@ -55,7 +55,7 @@
   z-index: 2;
   width: 15rem;
   height: 26.67rem;
-  margin-left: -7.5rem;
+  margin-left: calc(-1 * calc(var(--spectrum-spacing-1000) + var(--spectrum-spacing-400)));
   transform: translateY(-0.9rem) rotate(1.5deg);
 }
 
@@ -124,7 +124,7 @@
   left: 0;
   color: var(--color-text-muted);
   font-family: var(--font-hand);
-  font-size: 1.55rem;
+  font-size: var(--spectrum-font-size-600);
   font-weight: 700;
   line-height: 1;
 }
@@ -146,7 +146,7 @@
 @media (max-width: 640px) {
   .fan {
     --s: 0.5;
-    margin-top: var(--space-12);
+    margin-top: var(--spectrum-spacing-700);
   }
 
   .left,

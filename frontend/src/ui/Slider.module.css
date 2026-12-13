@@ -1,7 +1,7 @@
 .root {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
 }
 
 .row {
@@ -52,7 +52,7 @@
   appearance: none;
   width: 1.125rem;
   height: 1.125rem;
-  margin-top: calc((4px - 1.125rem) / 2);
+  margin-top: calc((var(--spectrum-spacing-75) - var(--spectrum-spacing-300)) / 2);
   border-radius: 50%;
   background: var(--color-surface);
   border: 2px solid var(--color-brand-fill);

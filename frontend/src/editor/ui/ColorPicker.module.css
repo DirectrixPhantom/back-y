@@ -1,7 +1,7 @@
 .picker {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   width: 264px;
 }
 
@@ -21,7 +21,7 @@
   position: absolute;
   width: 18px;
   height: 18px;
-  margin: -9px 0 0 -9px;
+  margin: calc(-1 * var(--spectrum-spacing-100)) 0 0 calc(-1 * var(--spectrum-spacing-100));
   border: 3px solid var(--spectrum-white);
   border-radius: 50%;
   box-shadow: var(--spectrum-drop-shadow-elevated);
@@ -31,14 +31,14 @@
 .sliders {
   display: flex;
   align-items: center;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
 }
 
 .slidersCol {
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: var(--spectrum-spacing-100);
   min-width: 0;
 }
 
@@ -104,13 +104,13 @@
 
 .inputs {
   display: flex;
-  gap: 6px;
+  gap: var(--spectrum-spacing-85);
 }
 
 .input {
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  gap: var(--spectrum-spacing-50);
   min-width: 0;
   flex: 1;
 }
@@ -119,14 +119,14 @@
 }
 .input span {
   color: var(--color-text-subtle);
-  font: 600 10px / 1 var(--font-sans);
+  font: 600 var(--spectrum-font-size-25) / 1 var(--font-sans);
   letter-spacing: 0.04em;
   text-align: center;
 }
 .input input {
   width: 100%;
   height: 30px;
-  padding: 0 4px;
+  padding: 0 var(--spectrum-spacing-75);
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-sm);
   background: var(--color-surface);
@@ -149,17 +149,17 @@
 .swatchArea {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   max-height: 220px;
   overflow: auto;
-  padding-right: 2px;
-  margin-right: -2px;
+  padding-right: var(--spectrum-spacing-50);
+  margin-right: calc(-1 * var(--spectrum-spacing-50));
 }
 
 .row {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: var(--spectrum-spacing-85);
 }
 .rowLabel {
   color: var(--color-text-muted);
@@ -168,7 +168,7 @@
 .swatches {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: var(--spectrum-spacing-85);
 }
 .swatch {
   width: 24px;

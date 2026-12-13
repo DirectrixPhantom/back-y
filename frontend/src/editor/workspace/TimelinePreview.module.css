@@ -31,7 +31,7 @@
   top: 50%;
   transform: translate(-50%, -50%);
   max-width: 90%;
-  padding: 8px 14px;
+  padding: var(--spectrum-spacing-100) var(--spectrum-spacing-200);
   border-radius: var(--radius-full);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
@@ -48,8 +48,8 @@
   transform: translateX(-50%);
   display: flex;
   align-items: center;
-  gap: 4px;
-  padding: 4px 6px 4px 12px;
+  gap: var(--spectrum-spacing-75);
+  padding: var(--spectrum-spacing-75) var(--spectrum-spacing-85) var(--spectrum-spacing-75) var(--spectrum-spacing-200);
   border-radius: var(--radius-full);
   background: var(--color-surface);
   border: 1px solid var(--color-border);

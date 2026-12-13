@@ -3,8 +3,8 @@
   display: none;
   flex-direction: column;
   justify-content: space-between;
-  gap: var(--space-8);
-  padding: var(--space-12);
+  gap: var(--spectrum-spacing-500);
+  padding: var(--spectrum-spacing-700);
   overflow: hidden;
   color: var(--ink);
   background-color: var(--violet-100);
@@ -39,8 +39,8 @@
   align-items: flex-start;
   width: 13rem;
   height: 17rem;
-  margin: -9.5rem 0 0 -13rem;
-  padding: var(--space-6) var(--space-5);
+  margin: calc(-1 * calc(var(--spectrum-spacing-1000) + var(--spectrum-spacing-700))) 0 0 calc(-1 * calc(var(--spectrum-spacing-1000) + var(--spectrum-spacing-1000) + var(--spectrum-spacing-300)));
+  padding: var(--spectrum-spacing-400) var(--spectrum-spacing-400);
   border-radius: var(--radius-lg);
   background: var(--pastel-butter);
   box-shadow: var(--shadow-card);
@@ -56,7 +56,7 @@
   left: 50%;
   width: 5.5rem;
   height: 1.5rem;
-  margin-left: -2.75rem;
+  margin-left: calc(-1 * var(--spectrum-spacing-600));
   background:
     repeating-linear-gradient(45deg, var(--spectrum-transparent-white-500) 0 6px, transparent 6px 12px),
     var(--pastel-mint);
@@ -67,15 +67,15 @@
 .cardHand {
   color: var(--spectrum-gray-700);
   font-family: var(--font-hand);
-  font-size: 1.4rem;
+  font-size: var(--spectrum-font-size-500);
   font-weight: 700;
   line-height: 1;
 }
 
 .cardTitle {
-  margin-top: var(--space-3);
+  margin-top: var(--spectrum-spacing-200);
   font-family: var(--font-display);
-  font-size: 2.6rem;
+  font-size: var(--spectrum-font-size-1000);
   font-weight: 700;
   line-height: 0.95;
   letter-spacing: -0.03em;
@@ -84,7 +84,7 @@
 
 .cardDots {
   display: flex;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
   margin-top: auto;
 }
 
@@ -108,7 +108,7 @@
   position: relative;
   width: auto;
   height: 16rem;
-  margin-left: 9rem;
+  margin-left: calc(var(--spectrum-spacing-1000) + var(--spectrum-spacing-700));
   transform-origin: 50% 95%;
   animation: bob 4.5s ease-in-out infinite;
 }
@@ -117,13 +117,13 @@
   position: absolute;
   top: 12%;
   right: 6%;
-  padding: 0.5rem 1rem 0.65rem;
+  padding: var(--spectrum-spacing-100) var(--spectrum-spacing-300) var(--spectrum-spacing-200);
   background: var(--paper);
   border: 2.5px solid var(--ink);
   border-radius: 22px 22px 6px 22px;
   box-shadow: 4px 4px 0 var(--pastel-pink);
   font-family: var(--font-hand);
-  font-size: 1.6rem;
+  font-size: var(--spectrum-font-size-600);
   font-weight: 700;
   line-height: 1;
   transform: rotate(-5deg);

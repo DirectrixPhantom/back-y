@@ -9,6 +9,6 @@
   align-self: center;
   width: 1px;
   height: 22px;
-  margin: 0 var(--space-1);
+  margin: 0 var(--spectrum-spacing-75);
   background: var(--color-border);
 }

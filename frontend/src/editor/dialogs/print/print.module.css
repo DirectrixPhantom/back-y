@@ -4,11 +4,11 @@
   border: 0;
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   min-width: 0;
 }
 .section legend {
-  margin-bottom: 8px;
+  margin-bottom: var(--spectrum-spacing-100);
   padding: 0;
   font: 600 var(--text-sm) / 1.2 var(--font-sans);
 }
@@ -16,7 +16,7 @@
 .grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 200px;
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
   align-items: start;
 }
 @media (max-width: 560px) {
@@ -28,18 +28,18 @@
 .controls {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   min-width: 0;
 }
 
 .chips {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
+  gap: var(--spectrum-spacing-100);
 }
 .presetHint {
   display: none;
-  margin: -4px 0 0;
+  margin: calc(-1 * var(--spectrum-spacing-75)) 0 0;
   color: var(--color-text-muted);
   font: 400 var(--text-xs) / 1.4 var(--font-sans);
 }
@@ -56,8 +56,8 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 4px;
-  padding: 10px 12px;
+  gap: var(--spectrum-spacing-75);
+  padding: var(--spectrum-spacing-100) var(--spectrum-spacing-200);
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-md);
   background: var(--color-surface);
@@ -76,7 +76,7 @@
 }
 .chip small {
   color: var(--color-text-muted);
-  font: 400 11px / 1.3 var(--font-sans);
+  font: 400 var(--spectrum-font-size-50) / 1.3 var(--font-sans);
 }
 .chip:hover {
   border-color: var(--color-brand);
@@ -94,7 +94,7 @@
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
 }
 .hint {
   color: var(--color-text-muted);
@@ -111,9 +111,9 @@
 .preview {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: var(--spectrum-spacing-85);
   margin: 0;
-  padding: var(--space-3);
+  padding: var(--spectrum-spacing-200);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   background: var(--color-bg-subtle);
@@ -152,14 +152,14 @@
 .previewCaption {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: var(--spectrum-spacing-75);
   color: var(--color-text-muted);
-  font: 400 11px / 1.3 var(--font-sans);
+  font: 400 var(--spectrum-font-size-50) / 1.3 var(--font-sans);
 }
 .legend {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 10px;
+  gap: var(--spectrum-spacing-75) var(--spectrum-spacing-100);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -167,7 +167,7 @@
 .legend li {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: var(--spectrum-spacing-75);
 }
 .swatchTrim,
 .swatchBleed,
@@ -199,8 +199,8 @@
 .problem {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 10px 12px;
+  gap: var(--spectrum-spacing-85);
+  padding: var(--spectrum-spacing-100) var(--spectrum-spacing-200);
   border-radius: var(--radius-md);
   background: var(--color-danger-soft);
   color: var(--color-danger);
@@ -214,9 +214,9 @@
 }
 .problemActions {
   display: flex;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
   flex-wrap: wrap;
-  margin-top: 2px;
+  margin-top: var(--spectrum-spacing-50);
 }
 
 .stage {

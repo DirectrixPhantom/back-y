@@ -1,7 +1,7 @@
 .chosen {
   display: flex;
   flex: 1;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   align-items: center;
   min-width: 0;
   margin-right: auto;

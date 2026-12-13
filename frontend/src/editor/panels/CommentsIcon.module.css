@@ -8,12 +8,12 @@
   right: -9px;
   min-width: 16px;
   height: 16px;
-  padding: 0 4px;
+  padding: 0 var(--spectrum-spacing-75);
   box-sizing: border-box;
   border-radius: 8px;
   background: var(--color-brand);
   color: var(--color-on-brand);
-  font: 700 10px / 16px var(--font-sans);
+  font: 700 var(--spectrum-font-size-25) / 16px var(--font-sans);
   text-align: center;
   font-variant-numeric: tabular-nums;
   box-shadow: 0 0 0 2px var(--color-surface);

@@ -1,11 +1,11 @@
 .form {
   display: flex;
   flex-direction: column;
-  gap: var(--space-5);
+  gap: var(--spectrum-spacing-400);
 }
 
 .error {
-  padding: var(--space-3) var(--space-4);
+  padding: var(--spectrum-spacing-200) var(--spectrum-spacing-300);
   background: var(--color-danger-soft);
   border-radius: var(--radius-md);
   color: var(--color-danger);
@@ -14,7 +14,7 @@
 
 .row {
   display: grid;
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
   align-items: end;
 }
 
@@ -22,7 +22,7 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   min-width: 0;
   margin: 0;
   padding: 0;
@@ -31,21 +31,21 @@
 
 .fieldset legend {
   padding: 0;
-  margin-bottom: var(--space-2);
+  margin-bottom: var(--spectrum-spacing-100);
   font-weight: 700;
 }
 
 .colors {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
   width: 100%;
 }
 
 .colorRow {
   display: grid;
   grid-template-columns: auto minmax(5rem, 8rem) minmax(0, 1fr) auto;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
   align-items: start;
 }
 
@@ -60,7 +60,7 @@
 }
 
 .swatch::-webkit-color-swatch-wrapper {
-  padding: 3px;
+  padding: var(--spectrum-spacing-50);
 }
 
 .swatch::-webkit-color-swatch {
@@ -71,7 +71,7 @@
 .fonts {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   width: 100%;
 }
 
@@ -83,7 +83,7 @@
 .logos {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   width: 100%;
   max-height: 14rem;
   overflow-y: auto;
@@ -92,8 +92,8 @@
 .logo {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
-  padding: var(--space-2);
+  gap: var(--spectrum-spacing-100);
+  padding: var(--spectrum-spacing-100);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
 }
@@ -110,8 +110,8 @@
 .footer {
   display: flex;
   justify-content: flex-end;
-  gap: var(--space-3);
-  padding-top: var(--space-4);
+  gap: var(--spectrum-spacing-200);
+  padding-top: var(--spectrum-spacing-300);
   border-top: 1px solid var(--color-border);
 }
 

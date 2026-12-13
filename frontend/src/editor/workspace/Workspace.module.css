@@ -30,7 +30,7 @@
   flex-direction: column;
   align-items: center;
   box-sizing: border-box;
-  padding-inline: 64px;
+  padding-inline: var(--spectrum-spacing-800);
   width: max-content;
   min-width: 100%;
   /* A canvas window widened around a selection past the page must not grow the scroll area (and change a fit zoom). */

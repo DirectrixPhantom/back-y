@@ -1,15 +1,15 @@
 .page {
   max-width: 68rem;
   margin: 0 auto;
-  padding: 0 var(--space-4) var(--space-16);
+  padding: 0 var(--spectrum-spacing-300) var(--spectrum-spacing-800);
 }
 
 .list {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
   max-width: 46rem;
-  margin: var(--space-8) auto 0;
+  margin: var(--spectrum-spacing-500) auto 0;
 }
 
 .item {
@@ -29,7 +29,7 @@
 
 .question {
   font-family: var(--font-sans);
-  font-size: 1.1rem;
+  font-size: var(--spectrum-font-size-300);
   font-weight: 800;
   letter-spacing: 0;
 }
@@ -38,9 +38,9 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
   width: 100%;
-  padding: var(--space-5) var(--space-6);
+  padding: var(--spectrum-spacing-400) var(--spectrum-spacing-400);
   color: var(--ink);
   text-align: left;
   border-radius: var(--radius-xl);
@@ -62,9 +62,9 @@
 }
 
 .answer {
-  padding: 0 var(--space-6) var(--space-6);
+  padding: 0 var(--spectrum-spacing-400) var(--spectrum-spacing-400);
   color: var(--spectrum-gray-700);
-  font-size: 1.05rem;
+  font-size: var(--spectrum-font-size-200);
   font-weight: 600;
 }
 
@@ -73,14 +73,14 @@
   flex-wrap: wrap;
   align-items: baseline;
   justify-content: center;
-  gap: var(--space-3);
-  margin-top: var(--space-12);
+  gap: var(--spectrum-spacing-200);
+  margin-top: var(--spectrum-spacing-700);
 }
 
 .hand {
   color: var(--color-text-muted);
   font-family: var(--font-hand);
-  font-size: 1.6rem;
+  font-size: var(--spectrum-font-size-600);
   font-weight: 700;
 }
 

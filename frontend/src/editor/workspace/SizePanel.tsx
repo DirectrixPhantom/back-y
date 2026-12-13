@@ -119,7 +119,7 @@ export function SizePanel({ close, pageId, defaultScope, showFlip = false }: Siz
         {t.canvasSize.allSizes}
       </button>
 
-      <div className={`${ed.sectionTitle} ${styles.titleRow}`} style={{ marginTop: 14 }}>
+      <div className={`${ed.sectionTitle} ${styles.titleRow}`} style={{ marginTop: 'var(--spectrum-spacing-200)' }}>
         <span>{t.canvasSize.customSize}</span>
         <small id={rangeId}>{t.canvasSize.range(MIN_PX, MAX_DIMENSION_PX)}</small>
       </div>
@@ -151,7 +151,7 @@ export function SizePanel({ close, pageId, defaultScope, showFlip = false }: Siz
       ) : null}
       {multiple ? (
         <>
-          <div className={styles.dimLabel} style={{ marginTop: 10 }}>
+          <div className={styles.dimLabel} style={{ marginTop: 'var(--spectrum-spacing-100)' }}>
             {t.canvasSize.scope}
           </div>
           <div className={styles.modes} role="group" aria-label={t.canvasSize.scope} data-testid="ed-canvas-scope">
@@ -167,7 +167,7 @@ export function SizePanel({ close, pageId, defaultScope, showFlip = false }: Siz
       <button type="button" className={`${ed.btn} ${ed.primary} ${styles.fullWidth}`} disabled={!valid} data-testid="ed-canvas-apply" onClick={() => valid && apply(wPx, hPx)}>
         {t.canvasSize.apply}
       </button>
-      <div className={styles.modes} role="group" aria-label={t.canvasSize.resizeContent} style={{ marginTop: 10 }}>
+      <div className={styles.modes} role="group" aria-label={t.canvasSize.resizeContent} style={{ marginTop: 'var(--spectrum-spacing-100)' }}>
         {MODES.map((m) => (
           <button key={m.id} type="button" className={styles.modeBtn} aria-pressed={mode === m.id} onClick={() => setMode(m.id)}>
             {m.label}
@@ -178,7 +178,7 @@ export function SizePanel({ close, pageId, defaultScope, showFlip = false }: Siz
 
       {showFlip ? (
         <>
-          <p className={ed.sectionTitle} style={{ marginTop: 14 }}>
+          <p className={ed.sectionTitle} style={{ marginTop: 'var(--spectrum-spacing-200)' }}>
             {t.canvasSize.flipCanvas}
           </p>
           <div className={styles.flipRow}>

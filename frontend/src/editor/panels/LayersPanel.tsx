@@ -128,7 +128,7 @@ export function LayersPanel() {
             aria-selected={isSel}
             aria-expanded={isGroup ? expanded : undefined}
             className={`${styles.row} ${isSel ? styles.selected : ''} ${hidden ? styles.hidden : ''} ${over?.id === obj.id ? styles[over.side] : ''}`}
-            style={{ paddingLeft: 6 + depth * 18 }}
+            style={{ paddingLeft: `calc(var(--spectrum-spacing-85) + ${depth} * var(--spectrum-spacing-300))` }}
             draggable={top && !readOnly && renaming !== obj.id}
             onDragStart={(e) => {
               setDrag(obj.id)

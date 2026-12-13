@@ -1,6 +1,6 @@
 .menu {
   min-width: 12rem;
-  padding: var(--space-1);
+  padding: var(--spectrum-spacing-75);
   max-height: min(24rem, calc(100dvh - var(--space-8)));
   overflow-y: auto;
 }
@@ -8,9 +8,9 @@
 .item {
   display: flex;
   align-items: center;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   width: 100%;
-  padding: var(--space-2) var(--space-3);
+  padding: var(--spectrum-spacing-100) var(--spectrum-spacing-200);
   border-radius: var(--radius-sm);
   text-align: left;
   font-size: var(--text-base);
@@ -68,12 +68,12 @@
 }
 
 .separator {
-  margin: var(--space-1) calc(var(--space-1) * -1);
+  margin: var(--spectrum-spacing-75) calc(var(--spectrum-spacing-75) * -1);
 }
 
 .label {
-  padding: var(--space-2) var(--space-3) var(--space-1);
-  font-size: 12px;
+  padding: var(--spectrum-spacing-100) var(--spectrum-spacing-200) var(--spectrum-spacing-75);
+  font-size: var(--spectrum-font-size-75);
   font-weight: 700;
   color: var(--color-text-muted);
 }

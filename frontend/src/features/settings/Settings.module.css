@@ -1,7 +1,7 @@
 .card {
   display: grid;
-  gap: var(--space-5);
-  padding: var(--space-6);
+  gap: var(--spectrum-spacing-400);
+  padding: var(--spectrum-spacing-400);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-xl);
@@ -15,7 +15,7 @@
 .cardHeader {
   display: flex;
   flex-direction: column;
-  gap: var(--space-1);
+  gap: var(--spectrum-spacing-75);
 }
 
 .cardTitle {
@@ -29,33 +29,33 @@
 .cardBody {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
   max-width: 30rem;
 }
 
 .form {
   display: flex;
   flex-direction: column;
-  gap: var(--space-4);
+  gap: var(--spectrum-spacing-300);
 }
 
 .inline {
   display: flex;
   align-items: center;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   flex-wrap: wrap;
 }
 
 .avatarRow {
   display: flex;
   align-items: center;
-  gap: var(--space-5);
+  gap: var(--spectrum-spacing-400);
 }
 
 .avatarActions {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
 }
 
 .hiddenInput {
@@ -80,27 +80,27 @@
 .dialogFooter {
   display: flex;
   justify-content: flex-end;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
 }
 
 .fieldset {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
   border: 0;
   padding: 0;
   margin: 0;
 }
 
 .legend {
-  margin-bottom: var(--space-2);
+  margin-bottom: var(--spectrum-spacing-100);
   font-weight: 600;
 }
 
 .tokenList {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
   padding: 0;
   margin: 0;
   list-style: none;
@@ -110,15 +110,15 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-3);
-  padding: var(--space-3) 0;
+  gap: var(--spectrum-spacing-200);
+  padding: var(--spectrum-spacing-200) 0;
   border-top: 1px solid var(--color-border);
 }
 
 .tokenName {
   display: flex;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
   font-weight: 600;
 }
 
@@ -131,8 +131,8 @@
 .issued {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
-  padding: var(--space-4);
+  gap: var(--spectrum-spacing-200);
+  padding: var(--spectrum-spacing-300);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-lg);
   background: var(--color-bg-subtle);
@@ -141,7 +141,7 @@
 .secret {
   flex: 1 1 16rem;
   min-width: 0;
-  padding: var(--space-2) var(--space-3);
+  padding: var(--spectrum-spacing-100) var(--spectrum-spacing-200);
   overflow-wrap: anywhere;
   font-size: var(--text-sm);
   background: var(--color-surface);
@@ -158,8 +158,8 @@ textarea.code {
 .modelRow {
   display: flex;
   align-items: flex-end;
-  gap: var(--space-2);
-  padding: var(--space-2) 0;
+  gap: var(--spectrum-spacing-100);
+  padding: var(--spectrum-spacing-100) 0;
   border-top: 1px solid var(--color-border);
 }
 
@@ -179,13 +179,13 @@ textarea.code {
 .testResult {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
 }
 
 .testResult .error {
   display: flex;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
 }
 
 .providerName {
@@ -195,7 +195,7 @@ textarea.code {
 .rowActions {
   display: flex;
   flex: none;
-  gap: var(--space-1);
+  gap: var(--spectrum-spacing-75);
 }
 
 /* The result on a checkerboard, so its transparency shows. */

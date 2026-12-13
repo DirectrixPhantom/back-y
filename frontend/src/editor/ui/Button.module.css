@@ -3,10 +3,10 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
   height: var(--btn-h);
   min-width: var(--btn-h);
-  padding: 0 var(--space-3);
+  padding: 0 var(--spectrum-spacing-200);
   border: 1px solid transparent;
   border-radius: var(--radius-md);
   background: transparent;
@@ -38,7 +38,7 @@
 
 .sm {
   --btn-h: 30px;
-  padding: 0 var(--space-2);
+  padding: 0 var(--spectrum-spacing-100);
   font-size: var(--text-xs);
 }
 

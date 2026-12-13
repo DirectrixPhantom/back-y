@@ -9,9 +9,9 @@
 .list {
   display: flex;
   align-items: flex-start;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   margin: 0;
-  padding: var(--space-3) var(--space-4);
+  padding: var(--spectrum-spacing-200) var(--spectrum-spacing-300);
   list-style: none;
   width: max-content;
   min-width: 100%;

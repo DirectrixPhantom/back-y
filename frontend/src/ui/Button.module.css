@@ -3,10 +3,10 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
   flex: none;
   height: 2.5rem;
-  padding: 0 var(--space-4);
+  padding: 0 var(--spectrum-spacing-300);
   border: 1px solid transparent;
   border-radius: var(--radius-full);
   font-family: var(--font-sans);
@@ -42,14 +42,14 @@
 
 .button[data-size='sm'] {
   height: 2rem;
-  padding: 0 var(--space-3);
+  padding: 0 var(--spectrum-spacing-200);
   font-size: var(--text-sm);
-  gap: var(--space-1);
+  gap: var(--spectrum-spacing-75);
 }
 
 .button[data-size='lg'] {
   height: 3rem;
-  padding: 0 var(--space-6);
+  padding: 0 var(--spectrum-spacing-400);
   font-size: var(--text-lg);
 }
 
@@ -120,7 +120,7 @@
 }
 
 .spinner {
-  margin-inline: -2px;
+  margin-inline: calc(-1 * var(--spectrum-spacing-50));
 }
 
 .label {

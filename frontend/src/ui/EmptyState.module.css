@@ -2,21 +2,21 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   max-width: 28rem;
   margin: 0 auto;
-  padding: var(--space-12) var(--space-4);
+  padding: var(--spectrum-spacing-700) var(--spectrum-spacing-300);
   text-align: center;
 }
 
 .root[data-compact] {
-  padding: var(--space-8) var(--space-4);
+  padding: var(--spectrum-spacing-500) var(--spectrum-spacing-300);
 }
 
 .icon {
   display: grid;
   place-items: center;
-  margin-bottom: var(--space-1);
+  margin-bottom: var(--spectrum-spacing-75);
   color: var(--color-text-subtle);
 }
 
@@ -38,9 +38,9 @@
 }
 
 .action {
-  margin-top: var(--space-3);
+  margin-top: var(--spectrum-spacing-200);
   display: flex;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   flex-wrap: wrap;
   justify-content: center;
 }

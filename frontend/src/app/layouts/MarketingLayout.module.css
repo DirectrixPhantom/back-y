@@ -29,10 +29,10 @@
 .bar {
   display: flex;
   align-items: center;
-  gap: var(--space-6);
+  gap: var(--spectrum-spacing-400);
   max-width: 76rem;
   margin: 0 auto;
-  padding: var(--space-4);
+  padding: var(--spectrum-spacing-300);
 }
 
 .logo {
@@ -47,7 +47,7 @@
 .nav {
   display: flex;
   align-items: center;
-  gap: var(--space-1);
+  gap: var(--spectrum-spacing-75);
 }
 
 .navColumn {
@@ -59,8 +59,8 @@
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: var(--space-2);
-  padding: var(--space-2) var(--space-3);
+  gap: var(--spectrum-spacing-100);
+  padding: var(--spectrum-spacing-100) var(--spectrum-spacing-200);
   border-radius: var(--radius-md);
   color: var(--color-text-muted);
   font-weight: 700;
@@ -97,10 +97,10 @@
 }
 
 .signIn {
-  padding: 0 var(--space-2);
+  padding: 0 var(--spectrum-spacing-100);
   color: var(--color-text);
   font-family: var(--font-hand);
-  font-size: 1.5rem;
+  font-size: var(--spectrum-font-size-600);
   font-weight: 700;
   line-height: 1;
 }
@@ -113,7 +113,7 @@
 .actions {
   display: flex;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
   margin-left: auto;
 }
 
@@ -126,7 +126,7 @@
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
-  padding: var(--space-2);
+  padding: var(--spectrum-spacing-100);
 }
 
 .hideSmall {
@@ -140,8 +140,8 @@
 .mobilePanel {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
-  padding: var(--space-3) var(--space-4) var(--space-5);
+  gap: var(--spectrum-spacing-200);
+  padding: var(--spectrum-spacing-200) var(--spectrum-spacing-300) var(--spectrum-spacing-400);
   border-top: 1px solid var(--color-border);
   animation: drop var(--duration-base) var(--ease-out);
 }
@@ -170,8 +170,8 @@
 
 .footer {
   position: relative;
-  margin-top: var(--space-12);
-  padding: var(--space-10) var(--space-4) var(--space-8);
+  margin-top: var(--spectrum-spacing-700);
+  padding: var(--spectrum-spacing-600) var(--spectrum-spacing-300) var(--spectrum-spacing-500);
   background: var(--footer-bg);
   color: var(--spectrum-gray-100);
   --footer-bg: var(--ink);
@@ -203,7 +203,7 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: var(--space-10);
+  gap: var(--spectrum-spacing-600);
   max-width: 76rem;
   margin: 0 auto;
 }
@@ -211,7 +211,7 @@
 .footerBrand {
   display: flex;
   flex-direction: column;
-  gap: var(--space-3);
+  gap: var(--spectrum-spacing-200);
   max-width: 22rem;
   color: var(--paper);
 }
@@ -222,14 +222,14 @@
 
 .footerNav {
   display: flex;
-  gap: var(--space-16);
+  gap: var(--spectrum-spacing-800);
   flex-wrap: wrap;
 }
 
 .footerHeading {
-  margin-bottom: var(--space-3);
+  margin-bottom: var(--spectrum-spacing-200);
   font-family: var(--font-hand);
-  font-size: 1.65rem;
+  font-size: var(--spectrum-font-size-600);
   font-weight: 700;
   letter-spacing: 0;
   color: var(--violet-300);
@@ -238,7 +238,7 @@
 .footerNav ul {
   display: flex;
   flex-direction: column;
-  gap: var(--space-2);
+  gap: var(--spectrum-spacing-100);
 }
 
 .footerNav a {
@@ -253,8 +253,8 @@
 .legal {
   position: relative;
   max-width: 76rem;
-  margin: var(--space-10) auto 0;
-  padding-top: var(--space-6);
+  margin: var(--spectrum-spacing-600) auto 0;
+  padding-top: var(--spectrum-spacing-400);
   border-top: 1px dashed var(--spectrum-transparent-white-300);
   font-size: var(--text-sm);
   color: var(--spectrum-gray-500);

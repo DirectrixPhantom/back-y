@@ -2,7 +2,7 @@
   display: inline-flex;
   align-items: center;
   flex: none;
-  padding: 0 8px 0 10px;
+  padding: 0 var(--spectrum-spacing-100) 0 var(--spectrum-spacing-100);
 }
 
 .person {
@@ -10,7 +10,7 @@
   display: inline-grid;
   place-items: center;
   flex: none;
-  margin-left: -8px;
+  margin-left: calc(-1 * var(--spectrum-spacing-100));
   padding: 0;
   border: 2px solid var(--ed-surface);
   border-radius: 50%;
@@ -63,12 +63,12 @@
   height: 32px;
   background: var(--ed-surface-3);
   color: var(--ed-text-dim);
-  font: 700 11px / 1 var(--font-sans);
+  font: 700 var(--spectrum-font-size-50) / 1 var(--font-sans);
 }
 
 @media (max-width: 1099px) {
   .stack {
-    padding: 0 4px;
+    padding: 0 var(--spectrum-spacing-75);
   }
 }
 @media (max-width: 799px) {
