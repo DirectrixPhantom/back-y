@@ -927,7 +927,7 @@ const english = {
       tooLarge: 'The file is too large to upload. Fonts can be up to 10 MB.',
       rateLimited: (seconds: number | null) => (seconds ? `You are uploading too quickly. Try again in ${seconds} seconds.` : 'You are uploading too quickly. Try again in a moment.'),
       signedOut: 'You were signed out. Sign in again to upload fonts.',
-      offline: 'Could not reach Doory. Check your connection and try again.',
+      offline: 'Could not reach BACK-Y. Check your connection and try again.',
       invalid: 'The font was not accepted.',
       unknown: 'The upload failed. Try again.',
       unavailable: 'Uploading fonts is not available right now.',

@@ -36,6 +36,9 @@ MAP = dict(
  Tag='Tag', Timer='ClockPending', TriangleAlert='AlertTriangle', Trash2='Delete', Tv='DeviceDesktop', Type='Text', Underline='TextUnderline',
  Undo2='Undo', Ungroup='GroupNo', Unlink2='UnLink', Unlock='LockOpen', Upload='Upload', Users='UserGroup', Video='Video', Volume2='VolumeTwo',
  VolumeX='VolumeOff', WifiOff='SlowConnectionCircle', X='Close', Zap='SpeedFast', ZoomIn='ZoomIn', ZoomOut='ZoomOut',
+ # BACK-Y's own tools, under Spectrum's names
+ S2Select='Select', S2Draw='Draw', S2Brush='Brush', S2TextHighlight='TextHighlight', S2Erase='Erase', S2UserGroup='UserGroup',
+ S2Image='Image', S2Tools='Tools', S2Layers='Layers', S2Shapes='Shapes', S2Help='HelpCircle', S2Template='Template', S2Animation='Animation', S2MusicNote='MusicNote', S2Text='Text', S2ViewGrid='ViewGrid', S2ImageAdd='ImageAdd', S2Background='Background',
 )
 
 def shapes(name):

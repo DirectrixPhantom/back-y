@@ -98,7 +98,7 @@ async function pdfFile(ctx: ExportContext): Promise<ExportFile[]> {
     const renderedPages = sides.reduce((count, side) => count + Number(side.left !== null) + Number(side.right !== null), 0)
     const sheet = foldedSheet(first.width, first.height)
     const pdf = new jsPDF({ unit: 'mm', format: [mm(sheet.width), mm(sheet.height)], orientation: orientation(sheet.width, sheet.height), compress: true })
-    pdf.setProperties({ title: ctx.title, creator: 'Doory' })
+    pdf.setProperties({ title: ctx.title, creator: 'BACK-Y' })
     pdf.setLanguage(documentLanguage() as Parameters<typeof pdf.setLanguage>[0])
     let drawn = 0
     for (const [sideIndex, side] of sides.entries()) {
@@ -118,7 +118,7 @@ async function pdfFile(ctx: ExportContext): Promise<ExportFile[]> {
   const geometries = ctx.pages.map(({ page }) => printGeometry(pageSize(ctx.document, page), bleedMm, cropMarks))
   const first = geometries[0]
   const pdf = new jsPDF({ unit: 'mm', format: [mm(first.sheetWidth), mm(first.sheetHeight)], orientation: orientation(first.sheetWidth, first.sheetHeight), compress: true })
-  pdf.setProperties({ title: ctx.title, creator: 'Doory' })
+  pdf.setProperties({ title: ctx.title, creator: 'BACK-Y' })
   pdf.setLanguage(documentLanguage() as Parameters<typeof pdf.setLanguage>[0])
   const total = ctx.pages.length
   for (let i = 0; i < total; i++) {

@@ -33,7 +33,7 @@ export function DangerSection() {
 
   return (
     <>
-      <SettingsCard id="session" title={msg("Session")} description={msg("Sign out of Doory on this device.")}>
+      <SettingsCard id="session" title={msg("Session")} description={msg("Sign out of BACK-Y on this device.")}>
         <div>
           <Button variant="secondary" leftIcon={<LogOut size={16} />} loading={signingOut} onClick={() => void signOut()}>
             {msg("Sign out")}</Button>
@@ -45,7 +45,7 @@ export function DangerSection() {
             {msg("Delete my account…")}</Button>
         </div>
       </SettingsCard>
-      <Dialog open={open} onClose={() => setOpen(false)} title={msg("Delete your account?")} description={msg("Everything you’ve made in Doory will be erased for good.")} size="sm">
+      <Dialog open={open} onClose={() => setOpen(false)} title={msg("Delete your account?")} description={msg("Everything you’ve made in BACK-Y will be erased for good.")} size="sm">
         {open ? (
           <DeleteForm
             hasPassword={user.has_password}
@@ -54,7 +54,7 @@ export function DangerSection() {
             onDeleted={() => {
               navigate('/', { replace: true })
               clearSession()
-              toast({ title: msg("Your account was deleted"), description: msg("Thanks for trying Doory.") })
+              toast({ title: msg("Your account was deleted"), description: msg("Thanks for trying BACK-Y.") })
             }}
           />
         ) : null}

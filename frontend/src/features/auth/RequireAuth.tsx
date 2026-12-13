@@ -20,7 +20,7 @@ export function RequireAuth({ keepOpenWhenSessionEnds = false }: { keepOpenWhenS
     return (
       <EmptyState
         icon={<WifiOff size={28} />}
-        title={msg("We can’t reach Doory")}
+        title={msg("We can’t reach BACK-Y")}
         description={msg("Check your connection and try again. Your designs are safe.")}
         action={<Button onClick={retryBootstrap}>{msg("Try again")}</Button>}
         role="alert"

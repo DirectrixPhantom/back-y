@@ -1,4 +1,4 @@
-import { useCallback } from 'react'
+import { Fragment, useCallback } from 'react'
 import { useEditorState } from '../context'
 import { type PanelDefinition } from '../panels/registry'
 import { useVisiblePanels } from '../panels/useVisiblePanels'
@@ -46,7 +46,10 @@ export function ToolRail({ edge }: { edge: 'side' | 'bottom' }) {
   return (
     <nav className={styles.rail} data-orientation={edge === 'bottom' ? 'horizontal' : 'vertical'} aria-label={t.chrome.tools} data-testid="ed-tool-rail">
       {tools.map((p) => (
-        <RailEntry key={p.id} panel={p} open={openId === p.id} onToggle={() => toggle(p.id)} />
+        <Fragment key={p.id}>
+          {p.gapBefore ? <span className={styles.gap} aria-hidden="true" /> : null}
+          <RailEntry panel={p} open={openId === p.id} onToggle={() => toggle(p.id)} />
+        </Fragment>
       ))}
     </nav>
   )

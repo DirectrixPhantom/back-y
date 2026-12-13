@@ -23,7 +23,7 @@ export class ErrorBoundary extends Component<{ children: ReactNode }, State> {
     return (
       <div className={styles.page} role="alert">
         <h1 className={styles.title}>{msg("Something went wrong")}</h1>
-        <p className={styles.text}>{msg("Doory hit an unexpected problem. Reloading usually fixes it, and anything you saved is safe.")}</p>
+        <p className={styles.text}>{msg("BACK-Y hit an unexpected problem. Reloading usually fixes it, and anything you saved is safe.")}</p>
         <button type="button" className={styles.button} onClick={() => window.location.reload()}>
           {msg("Reload page")}</button>
       </div>

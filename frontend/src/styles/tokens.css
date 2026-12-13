@@ -112,7 +112,8 @@
   --radius-md: var(--spectrum-corner-radius-medium-default);
   --radius-lg: var(--spectrum-corner-radius-large-default);
   --radius-xl: var(--spectrum-corner-radius-extra-large-default);
-  --radius-full: var(--spectrum-corner-radius-full);
+  /* Spectrum's full radius is unitless (0.5 = half the control's height): scaled up here so any height becomes a pill. */
+  --radius-full: calc(var(--spectrum-corner-radius-full) * 9999px);
   --shadow-sm: var(--spectrum-drop-shadow-emphasized);
   --shadow-md: var(--spectrum-drop-shadow-elevated);
   --shadow-lg: var(--spectrum-drop-shadow-dragged);

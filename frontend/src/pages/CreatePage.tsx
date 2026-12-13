@@ -53,7 +53,7 @@ export default function CreatePage() {
       <EmptyState
         icon={<TriangleAlert size={28} />}
         title={msg("Your browser is out of space")}
-        description={msg("Doory couldn’t store a new design here. Free up some space, or sign up to keep designs in your account instead.")}
+        description={msg("BACK-Y couldn’t store a new design here. Free up some space, or sign up to keep designs in your account instead.")}
         role="alert"
         action={signupOpen(config)
           ? <Button onClick={() => navigate('/signup')}>{msg("Create a free account")}</Button>

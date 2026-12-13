@@ -18,7 +18,6 @@ import { MissingFontsNotice } from './fonts/MissingFontsNotice'
 import { ContextMenuHost } from './ContextMenuHost'
 import { DialogHost } from './dialogs/DialogHost'
 import { AudioSyncHost } from './panels/AudioSyncHost'
-import { BrandSync } from './panels/BrandSync'
 import { NotesHost } from './panels/NotesBar'
 import { useEditorState } from './context'
 import { EditorProvider } from './EditorProvider'
@@ -190,7 +189,6 @@ export const EditorApp = forwardRef<EditorHandle, EditorAppProps>(function Edito
           <DrawerHost />
         </ChromeProvider>
         <DialogHost onTitle={onTitle} />
-        <BrandSync />
         <AudioSyncHost />
         <ContextMenuHost />
         <Toaster />

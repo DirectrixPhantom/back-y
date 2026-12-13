@@ -12,7 +12,7 @@ export function AuthLayout() {
     <div className={styles.page}>
       <div className={styles.formSide}>
         <header className={styles.top}>
-          <Link to="/" aria-label={msg("Doory home")} className={styles.logo}>
+          <Link to="/" aria-label={msg("BACK-Y home")} className={styles.logo}>
             <Logo height={30} />
           </Link>
         </header>

@@ -37,7 +37,7 @@ export default function LoginPage() {
       <LoginForm onSuccess={() => navigate(next, { replace: true })} ssoNext={next} initialError={ssoError ? ssoErrorMessage(ssoError) : undefined} />
       {signupOpen(config) ? (
         <p className={styles.footer}>
-          {msg("New to Doory? ")}<Link to={`/signup${nextQuery}`}>{msg("Create a free account")}</Link>
+          {msg("New to BACK-Y? ")}<Link to={`/signup${nextQuery}`}>{msg("Create a free account")}</Link>
         </p>
       ) : null}
     </>

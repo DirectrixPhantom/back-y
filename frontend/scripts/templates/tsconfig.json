@@ -16,7 +16,7 @@
     "noUnusedParameters": true,
     "noFallthroughCasesInSwitch": true,
     "baseUrl": ".",
-    "paths": { "@/*": ["../../src/*"] },
+    "paths": { "@/*": ["../../src/*"], "lucide-react": ["../../src/icons/spectrumIcons.ts"] },
     "types": ["node", "vite/client", "vitest/globals"]
   },
   "include": ["."]

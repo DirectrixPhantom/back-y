@@ -44,8 +44,8 @@ export function usePageMeta({ title, description, canonical, image, noindex }: P
   useEffect(() => {
     const undo: Array<() => void> = []
     const previousTitle = document.title
-    if (title) document.title = `${title} · Doory`
-    const shownTitle = title ? `${title} · Doory` : null
+    if (title) document.title = `${title} · BACK-Y`
+    const shownTitle = title ? `${title} · BACK-Y` : null
     if (description) {
       undo.push(setTag({ tag: 'meta', attr: 'name', key: 'description' }, description))
       undo.push(setTag({ tag: 'meta', attr: 'property', key: 'og:description' }, description))

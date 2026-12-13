@@ -19,6 +19,7 @@ import { InsertApi } from './api/insert'
 import { ImageGridApi, type CanvasImageFrame } from './api/imageGrids'
 import { PagesApi } from './api/pages'
 import { StyleApi } from './api/style'
+import { DrawApi } from './api/draw'
 import { ViewApi, type ViewportController } from './api/view'
 import { AssetManager } from './assets'
 import { type PageSize, findPageIndex, pageSize, replacePage, usedFonts } from './docOps'
@@ -117,6 +118,7 @@ export class EditorEngine implements PageCanvasHost {
   readonly imageGrids: ImageGridApi
   readonly arrange: ArrangeApi
   readonly style: StyleApi
+  readonly draw: DrawApi
   readonly pages: PagesApi
   readonly animation: AnimationApi
   readonly audio: AudioApi
@@ -165,6 +167,7 @@ export class EditorEngine implements PageCanvasHost {
     this.imageGrids = new ImageGridApi(this)
     this.arrange = new ArrangeApi(this)
     this.style = new StyleApi(this)
+    this.draw = new DrawApi(this)
     this.pages = new PagesApi(this)
     this.animation = new AnimationApi(this)
     this.audio = new AudioApi(this)

@@ -29,6 +29,8 @@ export const EXTRA_PROPS: readonly string[] = [
   'id',
   /** User-editable layer name. */
   'name',
+  /** Drawings only: the eraser rubs these out (@erase2d/fabric). */
+  'erasable',
   /** Position lock. */
   'locked',
   /** Signed arc amount for curved text. */

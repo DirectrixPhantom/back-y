@@ -29,7 +29,6 @@ const DashboardLayout = lazy(() => import('@/features/dashboard/DashboardLayout'
 const DashboardHomePage = lazy(() => import('@/pages/dashboard/HomePage'))
 const DesignsPage = lazy(() => import('@/pages/dashboard/DesignsPage'))
 const DashboardTemplatesPage = lazy(() => import('@/pages/dashboard/TemplatesPage'))
-const BrandPage = lazy(() => import('@/pages/dashboard/BrandPage'))
 const UploadsPage = lazy(() => import('@/pages/dashboard/UploadsPage'))
 const TrashPage = lazy(() => import('@/pages/dashboard/TrashPage'))
 const SettingsPage = lazy(() => import('@/pages/dashboard/SettingsPage'))
@@ -94,7 +93,6 @@ export const routes: RouteObject[] = [
               { path: 'dashboard/designs/folder/:folderId', element: localizedView(() => <DesignsPage />) },
               { path: 'dashboard/starred', element: localizedView(() => <DesignsPage starred />) },
               { path: 'dashboard/templates', element: localizedView(() => <DashboardTemplatesPage />) },
-              { path: 'dashboard/brand', element: localizedView(() => <BrandPage />) },
               { path: 'dashboard/uploads', element: localizedView(() => <UploadsPage />) },
               { path: 'dashboard/trash', element: localizedView(() => <TrashPage />) },
               { path: 'settings', element: localizedView(() => <SettingsPage />) },

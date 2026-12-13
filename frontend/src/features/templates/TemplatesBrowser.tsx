@@ -120,7 +120,7 @@ export function TemplatesBrowser() {
           filtered ? (
             <EmptyState icon={<Search size={28} />} title={msg("No templates match")} description={msg("Try different words, or clear the filters to see everything.")} action={<Button variant="secondary" onClick={clearFilters}>{msg("Clear filters")}</Button>} />
           ) : (
-            <EmptyState icon={<LayoutTemplate size={28} />} title={msg("Templates are on their way")} description={msg("This Doory server has no templates yet. You can still start from a blank canvas.")} />
+            <EmptyState icon={<LayoutTemplate size={28} />} title={msg("Templates are on their way")} description={msg("This BACK-Y server has no templates yet. You can still start from a blank canvas.")} />
           )
         ) : (
           <>

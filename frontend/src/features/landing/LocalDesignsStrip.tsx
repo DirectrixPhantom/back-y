@@ -54,7 +54,7 @@ function RestoreProjectButton({ quiet = false }: { quiet?: boolean }) {
             toast({ title: msg("Project restored"), description: msg("A new local copy was saved in this browser."), variant: 'success' })
             navigate(`/local/${design.id}`)
           } catch (error) {
-            toast({ title: msg("Couldn’t restore this project"), description: error instanceof Error ? error.message : 'Choose a valid Doory project backup and try again.', variant: 'error', duration: 9000 })
+            toast({ title: msg("Couldn’t restore this project"), description: error instanceof Error ? error.message : 'Choose a valid BACK-Y project backup and try again.', variant: 'error', duration: 9000 })
           } finally {
             inputElement.value = ''
             setRestoring(false)

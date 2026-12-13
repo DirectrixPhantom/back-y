@@ -1,5 +1,5 @@
 import { msg } from '@/i18n/catalog'
-import { Folder, FolderClosed, Home, LayoutTemplate, Palette, Search, Settings, Star, Trash2, Upload } from 'lucide-react'
+import { Folder, FolderClosed, Home, LayoutTemplate, Search, Settings, Star, Trash2, Upload } from 'lucide-react'
 import { Suspense, useState, type FormEvent } from 'react'
 import { Link, NavLink, Outlet, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 import { PageLoader } from '@/app/PageLoader'
@@ -21,7 +21,6 @@ const MAIN: NavItem[] = [
   { to: '/dashboard/templates', label: "Templates", icon: LayoutTemplate, end: false },
 ]
 const LIBRARY: NavItem[] = [
-  { to: '/dashboard/brand', label: "Brand", icon: Palette, end: false },
   { to: '/dashboard/uploads', label: "Uploads", icon: Upload, end: false },
 ]
 const FOOT: NavItem[] = [
@@ -96,7 +95,7 @@ export default function DashboardLayout() {
   return (
     <div className={styles.shell}>
       <aside className={styles.sidebar}>
-        <Link to="/dashboard" className={styles.logo} aria-label={msg("Doory dashboard")}>
+        <Link to="/dashboard" className={styles.logo} aria-label={msg("BACK-Y dashboard")}>
           <Logo height={30} />
         </Link>
         <nav aria-label={msg("Dashboard")} className={styles.nav}>
@@ -118,7 +117,7 @@ export default function DashboardLayout() {
       </aside>
       <div className={styles.column}>
         <header className={styles.topbar}>
-          <Link to="/dashboard" className={styles.mobileLogo} aria-label={msg("Doory dashboard")}>
+          <Link to="/dashboard" className={styles.mobileLogo} aria-label={msg("BACK-Y dashboard")}>
             <Logo variant="mark" height={30} />
           </Link>
           <DashboardSearch key={searchValue} initial={searchValue} />

@@ -49,7 +49,7 @@ export function MarketingHeader() {
   return (
     <header className={styles.header}>
       <div className={styles.bar}>
-        <Link to="/" className={styles.logo} aria-label={msg("Doory home")}>
+        <Link to="/" className={styles.logo} aria-label={msg("BACK-Y home")}>
           <Logo height={30} />
         </Link>
         <div className={styles.desktopNav}>
@@ -158,7 +158,7 @@ export function MarketingFooter() {
               </li>
               <li>
                 <a href={`${REPO_URL}#quick-start`} target="_blank" rel="noopener noreferrer">
-                  {msg("Self-host Doory")}</a>
+                  {msg("BACK-Y on GitHub")}</a>
               </li>
             </ul>
           </div>
@@ -166,10 +166,10 @@ export function MarketingFooter() {
       </div>
       {/* The attribution the Attribution Assurance License (LICENSE) asks every copy of Doory to display. */}
       <p className={styles.legal}>
-        {msg("Doory by Siam, creator and maintainer of Doory ·")}{' '}
+        {msg("Built on Doory by Siam, Creator and maintainer of Doory,")}{' '}
         <a href={REPO_URL} target="_blank" rel="noopener noreferrer">
           github.com/shaongitbd/doory</a>{' '}
-        {msg("· Released under the Attribution Assurance License. No ads. No watermarks.")}</p>
+        {msg(", released under the Attribution Assurance License.")}</p>
     </footer>
   )
 }

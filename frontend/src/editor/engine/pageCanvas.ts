@@ -859,6 +859,7 @@ export class PageCanvas {
   }
 
   private onMouseDown(e: TPointerEventInfo<MouseEvent>): void {
+    if (this.canvas.isDrawingMode) return
     const host = this.host
     if (host.readOnly) return
     const ev = e.e
@@ -892,6 +893,7 @@ export class PageCanvas {
   private placeholderClick: { id: string; x: number; y: number } | null = null
 
   private onMouseMove(e: TPointerEventInfo<MouseEvent>): void {
+    if (this.canvas.isDrawingMode) return
     const press = this.gridCellPress
     if (!press) return
     const distance = Math.hypot(e.e.clientX - press.clientX, e.e.clientY - press.clientY)
@@ -909,6 +911,7 @@ export class PageCanvas {
   }
 
   private onMouseUp(e: TPointerEventInfo<MouseEvent>): void {
+    if (this.canvas.isDrawingMode) return
     const gridPress = this.gridCellPress
     if (gridPress) {
       this.gridCellPress = null
@@ -954,6 +957,7 @@ export class PageCanvas {
   }
 
   private onDoubleClick(e: TPointerEventInfo<MouseEvent>): void {
+    if (this.canvas.isDrawingMode) return
     if (this.host.readOnly) return
     const target = e.target
     if (!target) {

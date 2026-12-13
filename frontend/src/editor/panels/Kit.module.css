@@ -1,0 +1,99 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spectrum-spacing-300);
+  padding-block-end: var(--spectrum-spacing-400);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spectrum-spacing-100);
+}
+
+.heading {
+  margin: 0;
+  font-size: var(--spectrum-font-size-100);
+  font-weight: var(--spectrum-bold-font-weight);
+  color: var(--spectrum-neutral-content-color-default);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spectrum-spacing-75);
+}
+
+.chip {
+  min-height: var(--spectrum-component-height-75);
+  padding-inline: var(--spectrum-spacing-200);
+  border: var(--spectrum-border-width-100) solid var(--spectrum-gray-300);
+  border-radius: var(--radius-full);
+  background: var(--spectrum-background-layer-2-color);
+  color: var(--spectrum-neutral-content-color-default);
+  font: inherit;
+  font-size: var(--spectrum-font-size-75);
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-out), border-color var(--duration-fast) var(--ease-out);
+}
+
+.chip:hover {
+  background: var(--spectrum-gray-100);
+}
+
+.chip[aria-pressed='true'] {
+  border-color: var(--spectrum-neutral-background-color-selected-default);
+  background: var(--spectrum-neutral-background-color-selected-default);
+  color: var(--spectrum-gray-25);
+}
+
+.grid,
+.wide {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--spectrum-spacing-100);
+}
+
+.wide {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.cell {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  padding: var(--spectrum-spacing-75);
+  border: 0;
+  border-radius: var(--spectrum-corner-radius-medium-default);
+  background: var(--spectrum-gray-75);
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-out), transform var(--duration-fast) var(--ease-out);
+}
+
+.wide .cell {
+  aspect-ratio: 4 / 3;
+}
+
+.cell:hover {
+  background: var(--spectrum-gray-200);
+}
+
+.cell:active {
+  transform: scale(0.96);
+}
+
+.cell:focus-visible {
+  outline: var(--spectrum-focus-indicator-thickness) solid var(--spectrum-focus-indicator-color);
+  outline-offset: var(--spectrum-focus-indicator-gap);
+}
+
+.cell img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.state {
+  padding: var(--spectrum-spacing-300);
+  color: var(--spectrum-neutral-subdued-content-color-default);
+}

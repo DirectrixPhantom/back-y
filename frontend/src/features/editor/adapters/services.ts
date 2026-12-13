@@ -1,3 +1,4 @@
+import { STATIC_ELEMENTS, STATIC_SITE } from '@/lib/staticSite'
 import { aiApi, assetsApi, audioStockApi, authApi, brandApi, commentsApi, designsApi, elementsApi, foldersApi, fontsApi, isApiError, shareApi, stockApi, templatesApi, videoStockApi } from '@/lib/api'
 import { safeGetItem, safeSetItem } from '@/lib/storage'
 import type { AiConfig, AiTaskOptions, Asset, BrandKit, BrandKitInput, Page } from '@/types/api'
@@ -60,7 +61,7 @@ type PublicServices = Pick<EditorServices, 'fonts' | 'elements' | 'templates'>
 export function createPublicServices(): PublicServices {
   return {
     fonts: { list: (query) => fontsApi.list(query) },
-    elements: { packs: () => elementsApi.packs(), list: (query) => elementsApi.list(query) },
+    elements: STATIC_SITE ? STATIC_ELEMENTS : { packs: () => elementsApi.packs(), list: (query) => elementsApi.list(query) },
     templates: {
       categories: () => templatesApi.categories(),
       list: (query) => templatesApi.list(query),

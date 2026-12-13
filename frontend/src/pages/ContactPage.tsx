@@ -45,7 +45,7 @@ const WAYS = [
 export default function ContactPage() {
   usePageMeta({
     title: msg("Contact"),
-    description: msg("Get in touch with the Doory project: report a bug, suggest an idea or report a security problem privately."),
+    description: msg("Get in touch with the BACK-Y project: report a bug, suggest an idea or report a security problem privately."),
     canonical: '/contact',
   })
   return (
@@ -56,7 +56,7 @@ export default function ContactPage() {
           <>
             {msg("We’d ")}<Accent>{msg("love")}</Accent> {msg("to hear from you.")}</>
         }
-        lead="Doory is made in the open, so we talk in the open too: on GitHub, where everyone can follow along and chime in."
+        lead="BACK-Y is made in the open, so we talk in the open too: on GitHub, where everyone can follow along and chime in."
         bubble="hello friend!"
       />
 

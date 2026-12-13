@@ -241,6 +241,37 @@ export class InsertApi {
     return { width: box, height: box }
   }
 
+  /**
+   * A Yacermino kit part. Parts arrive at the size the artist drew them, so a head and a body cut from one sheet line up,
+   * and are only shrunk to fit the page. A setting (`background`) covers the page and goes behind the art.
+   */
+  async kitPart(part: { url: string; name: string; background?: boolean }): Promise<void> {
+    const pageId = this.engine.state.activePageId
+    const page = this.engine.pageSizeOf(pageId)
+    try {
+      const url = await this.engine.assets.resolve(part.url)
+      const probe = await createImage({ src: part.url, url }, { x: 0, y: 0 }, { width: 1e6, height: 1e6 })
+      const w = probe.width || 1
+      const h = probe.height || 1
+      const scale = part.background ? Math.max(page.width / w, page.height / h) : Math.min(1, page.width / w, page.height / h)
+      const at = part.background ? { x: page.width / 2, y: page.height / 2 } : this.center()
+      const img = await createImage({ src: part.url, url }, at, { width: w * scale, height: h * scale })
+      asDory(img).name = part.name
+      if (!part.background) {
+        await this.add([img], t.history.addImage, { pageId })
+        return
+      }
+      await this.add([img], t.history.addImage, { pageId, commit: false })
+      const view = await this.engine.whenView(pageId)
+      view.canvas.sendObjectToBack(img)
+      img.setCoords()
+      view.canvas.requestRenderAll()
+      this.engine.commit(pageId, { label: t.history.addImage })
+    } catch {
+      this.engine.toast(t.errors.imageLoad, 'error')
+    }
+  }
+
   async imageFromAsset(ref: AssetRef, at?: { x: number; y: number }, pageId?: string): Promise<void> {
     const target = pageId ?? this.engine.state.activePageId
     try {
