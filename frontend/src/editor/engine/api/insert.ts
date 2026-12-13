@@ -14,6 +14,7 @@ import { applyMask } from '../objects/masks'
 import { applySlotClip } from '../objects/masks'
 import { coverSlotTransform, shiftSlot, slotOf } from '../objects/slot'
 import { applyLock, asDory, ensureId } from '../objects/dory'
+import type { KitRig, Rigged } from '../objects/rig'
 import { DEFAULT_QR } from '../objects/qr'
 import {
   TEXT_PRESETS,
@@ -245,7 +246,7 @@ export class InsertApi {
    * A Yacermino kit part. Parts arrive at the size the artist drew them, so a head and a body cut from one sheet line up,
    * and are only shrunk to fit the page. A setting (`background`) covers the page and goes behind the art.
    */
-  async kitPart(part: { url: string; name: string; background?: boolean; assetId?: string }): Promise<void> {
+  async kitPart(part: { url: string; name: string; background?: boolean; assetId?: string; rig?: KitRig }): Promise<void> {
     const pageId = this.engine.state.activePageId
     const page = this.engine.pageSizeOf(pageId)
     // A setting picked while a comic panel is selected fills that panel instead of the page.
@@ -264,6 +265,8 @@ export class InsertApi {
       const at = part.background ? { x: page.width / 2, y: page.height / 2 } : this.center()
       const img = await createImage({ src: part.url, url, assetId: part.assetId }, at, { width: w * scale, height: h * scale })
       asDory(img).name = part.name
+      const rig = part.rig && Object.fromEntries(Object.entries(part.rig).filter(([, v]) => v !== undefined))
+      if (rig && Object.keys(rig).length) (img as Rigged).kit = rig as KitRig
       if (!part.background) {
         await this.add([img], t.history.addImage, { pageId })
         return

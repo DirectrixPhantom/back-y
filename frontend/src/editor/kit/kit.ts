@@ -7,6 +7,10 @@ export interface KitPart {
   tags: string[]
   joint?: [number, number]
   fits?: string
+  /** Bodies: slot name -> point where a head, arm or legs join. */
+  snaps?: Record<string, [number, number]>
+  /** Sheet scale (Livia's sheets are drawn at different sizes). */
+  scale?: number
   /** File name in public/kit when it is not `<id>.png` (Yacermino's background pictures keep their own format). */
   file?: string
   /** A small preview in public/kit for the pickers (the page gets `file`). */

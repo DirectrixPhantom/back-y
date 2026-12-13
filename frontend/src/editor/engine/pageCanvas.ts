@@ -48,6 +48,7 @@ import { type ResizeDrag, type SnapGuide, type SpacingHint, computeResizeSnap, c
 import { continueList, renumber } from './text/lists'
 import { t as strings } from '../strings'
 import type { CanvasImageFrame } from './api/imageGrids'
+import { rigMoving, rigRotating, rigScaling } from './objects/rig'
 
 export type ToolId = 'select' | 'hand' | 'text'
 
@@ -691,6 +692,7 @@ export class PageCanvas {
     on('object:moving', (e) => {
       this.dragCache.ensure()
       this.snapMoving(e.target, e.e)
+      if (!(e.target instanceof ActiveSelection)) rigMoving(this.canvas, e.target, Math.max(40, this.pageSize.width * 0.06))
       clampSlotImage(e.target)
       followFrames(this.frames)
       this.updateGridImageDrop(e.target, e.e)
@@ -699,12 +701,14 @@ export class PageCanvas {
     on('object:scaling', (e) => {
       this.dragCache.ensure()
       this.snapScaling(e.target, e.transform?.corner ?? '', e.e)
+      if (!(e.target instanceof ActiveSelection)) rigScaling(this.canvas, e.target)
       clampSlotImage(e.target)
       followFrames(this.frames)
       host.onSelectionLive(pid)
     })
     on('object:rotating', (e) => {
       this.dragCache.ensure()
+      if (!(e.target instanceof ActiveSelection)) rigRotating(this.canvas, e.target)
       clampSlotImage(e.target)
       followFrames(this.frames)
       host.onSelectionLive(pid)

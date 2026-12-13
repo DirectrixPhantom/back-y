@@ -20,6 +20,7 @@ import { type ZMode, moveId, reorderIds } from '../zorder'
 import { objectRect } from '../pageCanvas'
 import { newId } from '@/lib/document'
 import { t } from '../../strings'
+import { follow, isBody } from '../objects/rig'
 
 export type AlignTarget = 'page' | 'selection'
 
@@ -101,6 +102,9 @@ export class ArrangeApi {
   }
 
   private done(label: string, coalesceKey?: string): void {
+    const canvas = this.view?.canvas
+    const active = canvas?.getActiveObject()
+    if (canvas && active && isBody(active)) follow(canvas, active)
     this.engine.commitActive({ label, coalesceKey })
   }
 

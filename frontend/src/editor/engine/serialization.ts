@@ -32,6 +32,11 @@ export const EXTRA_PROPS: readonly string[] = [
   /** Drawings only: the eraser rubs these out (@erase2d/fabric). */
   'erasable',
   'perPixelTargetFind',
+  /** Kit rig (objects/rig.ts): the part's joint data, and the body slot it sits in. */
+  'kit',
+  'attachedTo',
+  'rigSlot',
+  'slotTurn',
   /** Position lock. */
   'locked',
   /** Signed arc amount for curved text. */

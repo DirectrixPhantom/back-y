@@ -29,7 +29,7 @@ function PartGrid({ kit, ids, background }: { kit: Kit; ids: string[]; backgroun
       {ids.map((id) => {
         const part = kit.parts[id]
         return (
-          <button key={id} type="button" className={styles.cell} title={part.name} aria-label={part.name} onClick={() => void editor.insert.kitPart({ url: partUrl(id, part), name: part.name, background })}>
+          <button key={id} type="button" className={styles.cell} title={part.name} aria-label={part.name} onClick={() => void editor.insert.kitPart({ url: partUrl(id, part), name: part.name, background, rig: { fits: part.fits, joint: part.joint, snaps: part.snaps, scale: part.scale } })}>
             <img src={thumbUrl(id, part)} alt="" loading="lazy" draggable={false} />
           </button>
         )
