@@ -25,7 +25,8 @@ export interface Kit {
 let loading: Promise<Kit> | null = null
 
 export function loadKit(): Promise<Kit> {
-  loading ??= fetch(`${import.meta.env.BASE_URL}kit/kit.json`).then((r) => {
+  // no-cache: GitHub Pages lets browsers keep files 10 minutes; this asks again (cheap when unchanged) so a new kit shows at once.
+  loading ??= fetch(`${import.meta.env.BASE_URL}kit/kit.json`, { cache: 'no-cache' }).then((r) => {
     if (!r.ok) throw new Error(`kit.json ${r.status}`)
     return r.json() as Promise<Kit>
   })
