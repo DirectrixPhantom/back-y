@@ -20,9 +20,19 @@ export interface KitGroup {
   name: string
   parts: string[]
 }
+export interface KitExample {
+  name: string
+  file: string
+  thumb: string
+  w: number
+  h: number
+}
 export interface Kit {
-  characters: { slug: string; name: string; groups: KitGroup[] }[]
+  /** `cover` is the piece shown on the character's card; groups are body parts in order (heads, bodies, arms, legs...). */
+  characters: { slug: string; name: string; cover: string; groups: KitGroup[] }[]
   themes: { slug: string; name: string; parts: string[] }[]
+  /** Yacermino's own pages made with the kit. */
+  examples: KitExample[]
   parts: Record<string, KitPart>
 }
 
@@ -42,3 +52,5 @@ export function loadKit(): Promise<Kit> {
 
 export const partUrl = (id: string, part?: KitPart): string => `${import.meta.env.BASE_URL}kit/${part?.file ?? `${id}.png`}`
 export const thumbUrl = (id: string, part?: KitPart): string => (part?.thumb ? `${import.meta.env.BASE_URL}kit/${part.thumb}` : partUrl(id, part))
+
+export const kitFileUrl = (file: string): string => `${import.meta.env.BASE_URL}kit/${file}`

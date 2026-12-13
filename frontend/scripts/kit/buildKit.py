@@ -15,7 +15,23 @@ FOLDERS = [('Livia', 'Livia'), ('Other Characters', 'Other Characters')]  # (pan
 # ComicApp's cutter fused these: several heads in one piece, two bodices, a boot stuck to a sword (checked on a
 # contact sheet 12-13). Left out rather than recut.
 FUSED = {'livia-barlow-05-006', 'livia-bust-000', 'asian-head-023', 'ninja-girl-kit-030', 'ninja-girl-kit-058',
-         'villainess-head-000', 'villainess-head-003', 'villainess-head-004', 'villainess-head-007', 'villainess-head-008'}
+         'villainess-head-000', 'ninja-girl-kit-032', 'villainess-head-003', 'villainess-head-004', 'villainess-head-007', 'villainess-head-008'}
+# Each folder's pieces in body-part order (heads, bodies, arms, legs, then clothes and props), sorted by eye on numbered
+# contact sheets 12-13 and kept by piece id in order.json, so leaving a piece out never shifts the others.
+ORDER = json.load(io.open(os.path.join(os.path.dirname(__file__), 'order.json'), encoding='utf-8'))
+# Yacermino drew each sheet at its own size: sheet 05's legs and arms are about 2.5 times the heads on sheet 04. Each
+# factor brings a sheet to sheet 04's scale, measured 12-13 on head height, crown to chin, at full size: sheet 04 138 px,
+# sheet 05 230 (its upside-down head), figure 01-001 189, figure 01-000 92, sheet 02 heads 1.47 times sheet 04's.
+# Bodices (bust) meet sheet 04's necks as drawn. Other Characters factors are by eye against Livia (not measured).
+SHEET_SCALE = {'Livia Barlow 04': 1.0, 'livia bust': 1.0, "Livia's cape": 1.0, 'Livia Barlow 05': 0.6, 'Livia Barlow 02': 0.68,
+               'asian head': 0.77, 'Ninja girl kit': 0.77, 'Vixen 01': 1.5, 'Waitress': 1.5, 'Clients And Waitress': 1.5}
+PIECE_SCALE = {'livia-barlow-01-000': 1.5, 'livia-barlow-01-001': 0.73, 'livia-barlow-01-002': 1.5}
+SINGULAR = {'Heads': 'Head', 'Bodies': 'Body', 'Arms': 'Arm', 'Sleeves': 'Sleeve', 'Legs': 'Legs', 'Capes': 'Cape', 'Whole Figures': 'Figure',
+            'Boots': 'Boot', 'Clothes': 'Clothing', 'Weapons': 'Weapon', 'Blood': 'Blood', 'Props': 'Prop'}
+COVERS = {'Livia': 'livia-barlow-01-000', 'Other Characters': 'waitress-000'}
+# Yacermino's own pages made with the kit (deviantArt ids in the names); 'my first' and 'TRY2' have no author, so they stay out.
+EXAMPLES = [('Livia Barlow and Team', 'Examplelivia Barlow And Team - examplelivia-barlow-and-team [213842673].jpg'),
+            ('Test Page', 'Test Page - test-page [213845961].jpg'), ('Stavos Try 1', 'Stavos/Stavos Try 1 - stavos-try-1 [331561264].png')]
 THEMES = [('Castle', ['Castle', 'Castle corridor']), ('Inn', ['Inn']), ('Lake Placid', ['Lake Placid']), ('Remote Ruins', ['Remote Ruins'])]
 
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
@@ -38,11 +54,22 @@ for name, folder in FOLDERS:
         for i, p in enumerate(cut, 1):
             pid = p['id']
             parts[pid] = {'name': f'{title(sheet)} {i}', 'w': p['w'], 'h': p['h'], 'cat': p['category'], 'tags': [slug(name), slug(sheet)], 'thumb': f'thumbs/{pid}.png'}
+            k = PIECE_SCALE.get(pid, SHEET_SCALE.get(sheet, 1.0))
+            if k != 1.0: parts[pid]['scale'] = k
             for src, dst in ((os.path.join(APP, 'parts', pid + '.png'), os.path.join(OUT, pid + '.png')), (os.path.join(APP, 'thumbs', pid + '.png'), os.path.join(OUT, 'thumbs', pid + '.png'))):
                 if not os.path.exists(dst): shutil.copyfile(src, dst)
             ids.append(pid)
         groups.append({'name': title(sheet), 'parts': ids})
-    characters.append({'slug': slug(name), 'name': name, 'groups': groups})
+    flat = {pid for g in groups for pid in g['parts']}
+    groups = [{'name': kind, 'parts': [pid for pid in ids if pid in flat]} for kind, ids in ORDER[name]]
+    missing = flat - {pid for g in groups for pid in g['parts']}
+    assert not missing, f'{name}: pieces missing from order.json: {sorted(missing)}'
+    # Names say what a piece is, for Layers: "Livia Head 12", "Boot 3" (Other Characters mixes several people).
+    for g in groups:
+        kind = SINGULAR[g['name']]
+        for i, pid in enumerate(g['parts'], 1):
+            parts[pid]['name'] = f'Livia {kind} {i}' if name == 'Livia' else f'{kind} {i}'
+    characters.append({'slug': slug(name), 'name': name, 'cover': COVERS[name], 'groups': groups})
 
 from PIL import Image
 files = sorted(os.listdir(SCENES))
@@ -64,10 +91,21 @@ for name, sheets in THEMES:
         ids.append(pid)
     themes.append({'slug': slug(name), 'name': name, 'parts': ids})
 
-kit = {'characters': characters, 'themes': themes, 'parts': parts}
+examples = []
+os.makedirs(os.path.join(OUT, 'examples'), exist_ok=True)
+for name, f in EXAMPLES:
+    ext = os.path.splitext(f)[1].lower(); eid = 'examples/' + slug(name)
+    if not os.path.exists(os.path.join(OUT, eid + ext)): shutil.copyfile(os.path.join(MAKER, f), os.path.join(OUT, eid + ext))
+    im = Image.open(os.path.join(MAKER, f)); w, h = im.size
+    if not os.path.exists(os.path.join(OUT, eid + '-thumb' + ext)):
+        t = im.convert('RGB') if ext == '.jpg' else im.copy(); t.thumbnail((480, 480))
+        t.save(os.path.join(OUT, eid + '-thumb' + ext), **({'quality': 90} if ext == '.jpg' else {'optimize': True}))
+    examples.append({'name': name, 'file': eid + ext, 'thumb': eid + '-thumb' + ext, 'w': w, 'h': h})
+
+kit = {'characters': characters, 'themes': themes, 'examples': examples, 'parts': parts}
 io.open(os.path.join(OUT, 'kit.json'), 'w', encoding='utf-8', newline='\n').write(json.dumps(kit, ensure_ascii=False, separators=(',', ':')))
 # Files from an earlier kit that this one no longer uses, for the caller to send to the Recycle Bin.
-keep = {'kit.json'} | {p.get('file', k + '.png') for k, p in parts.items()} | {p['thumb'] for p in parts.values()}
+keep = {'kit.json'} | {e['file'] for e in examples} | {e['thumb'] for e in examples} | {p.get('file', k + '.png') for k, p in parts.items()} | {p['thumb'] for p in parts.values()}
 stale = [os.path.join('thumbs', f) if d else f for d in (0, 1) for f in os.listdir(os.path.join(OUT, 'thumbs') if d else OUT)
          if os.path.isfile(os.path.join(OUT, 'thumbs', f) if d else os.path.join(OUT, f)) and (('thumbs/' + f) if d else f) not in keep]
 io.open(os.path.join(OUT, '..', '..', 'scripts', 'kit', 'stale.txt'), 'w', encoding='utf-8').write('\n'.join(stale))

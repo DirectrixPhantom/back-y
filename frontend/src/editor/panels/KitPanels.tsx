@@ -1,8 +1,9 @@
-import { S2ImageAdd } from 'lucide-react'
-import { useEffect, useMemo, useState } from 'react'
+import { ChevronLeft, S2ImageAdd, X } from 'lucide-react'
+import { useEffect, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { useEditor } from '../context'
 import { COMIC_PAGES } from '../kit/comicPages'
-import { type Kit, loadKit, partUrl, thumbUrl } from '../kit/kit'
+import { type Kit, type KitExample, kitFileUrl, loadKit, partUrl, thumbUrl } from '../kit/kit'
 import { LibrarySearch } from './library'
 import styles from './Kit.module.css'
 
@@ -29,7 +30,7 @@ function PartGrid({ kit, ids, background }: { kit: Kit; ids: string[]; backgroun
       {ids.map((id) => {
         const part = kit.parts[id]
         return (
-          <button key={id} type="button" className={styles.cell} title={part.name} aria-label={part.name} onClick={() => void editor.insert.kitPart({ url: partUrl(id, part), name: part.name, background, rig: { fits: part.fits, joint: part.joint, snaps: part.snaps, scale: part.scale } })}>
+          <button key={id} type="button" className={styles.cell} title={part.name} aria-label={part.name} onClick={() => void editor.insert.kitPart({ url: partUrl(id, part), name: part.name, background, scale: part.scale })}>
             <img src={thumbUrl(id, part)} alt="" loading="lazy" draggable={false} />
           </button>
         )
@@ -38,36 +39,87 @@ function PartGrid({ kit, ids, background }: { kit: Kit; ids: string[]; backgroun
   )
 }
 
-function Chips({ items, active, onPick, label }: { items: { id: string; name: string }[]; active: string; onPick: (id: string) => void; label: string }) {
-  return (
-    <div className={styles.chips} role="group" aria-label={label}>
-      {items.map((c) => (
-        <button key={c.id} type="button" className={styles.chip} aria-pressed={active === c.id} onClick={() => onPick(c.id)}>
-          {c.name}
-        </button>
-      ))}
-    </div>
-  )
-}
-
 function State({ failed }: { failed: boolean }) {
   return <div className={styles.state} role={failed ? 'alert' : undefined} aria-busy={!failed}>{failed ? 'The kit could not be loaded.' : null}</div>
 }
 
+/** A character's pieces in body-part order (heads, bodies, arms, legs...), the groups set apart by space alone. */
+function Pieces({ kit, groups }: { kit: Kit; groups: { name: string; parts: string[] }[] }) {
+  return (
+    <div className={styles.groups}>
+      {groups.map((g) =>
+        g.parts.length ? (
+          <section key={g.name} aria-label={g.name}>
+            <PartGrid kit={kit} ids={g.parts} />
+          </section>
+        ) : null,
+      )}
+    </div>
+  )
+}
+
+/** One of Yacermino's example pages, large, over everything (fixed, so nothing behind it moves). */
+function ExampleView({ example, onClose }: { example: KitExample; onClose: () => void }) {
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent): void => {
+      if (e.key === 'Escape') onClose()
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [onClose])
+  return createPortal(
+    <div className={styles.viewer} role="dialog" aria-modal="true" aria-label={example.name} onClick={onClose}>
+      <img src={kitFileUrl(example.file)} alt={example.name} width={example.w} height={example.h} onClick={(e) => e.stopPropagation()} />
+      <button type="button" className={styles.viewerClose} aria-label="Close" onClick={onClose} autoFocus>
+        <X size={20} aria-hidden="true" />
+      </button>
+    </div>,
+    document.body,
+  )
+}
+
 export function CharactersPanel() {
   const { kit, failed } = useKit()
-  const [who, setWho] = useState('')
+  const [who, setWho] = useState<string | null>(null)
+  const [example, setExample] = useState<KitExample | null>(null)
   if (!kit) return <State failed={failed} />
-  const character = kit.characters.find((c) => c.slug === who) ?? kit.characters[0]
+  const character = kit.characters.find((c) => c.slug === who)
+  if (character) {
+    return (
+      <div className={styles.panel}>
+        <button type="button" className={styles.back} onClick={() => setWho(null)}>
+          <ChevronLeft size={20} aria-hidden="true" />
+          {character.name}
+        </button>
+        <Pieces kit={kit} groups={character.groups} />
+      </div>
+    )
+  }
   return (
     <div className={styles.panel}>
-      <Chips label="Characters" items={kit.characters.map((c) => ({ id: c.slug, name: c.name }))} active={character.slug} onPick={setWho} />
-      {character.groups.map((g) => (
-        <section key={g.name} className={styles.section}>
-          <h3 className={styles.heading}>{g.name}</h3>
-          <PartGrid kit={kit} ids={g.parts} />
+      <div className={styles.cards}>
+        {kit.characters.map((c) => (
+          <button key={c.slug} type="button" className={styles.card} onClick={() => setWho(c.slug)}>
+            <span className={styles.cardArt}>
+              <img src={thumbUrl(c.cover, kit.parts[c.cover])} alt="" draggable={false} />
+            </span>
+            <span className={styles.cardName}>{c.name}</span>
+          </button>
+        ))}
+      </div>
+      {kit.examples.length ? (
+        <section className={styles.section}>
+          <h3 className={styles.heading}>Yacermino's Examples</h3>
+          <div className={styles.wide}>
+            {kit.examples.map((e) => (
+              <button key={e.file} type="button" className={styles.cell} title={e.name} aria-label={e.name} onClick={() => setExample(e)}>
+                <img src={kitFileUrl(e.thumb)} alt="" loading="lazy" draggable={false} />
+              </button>
+            ))}
+          </div>
         </section>
-      ))}
+      ) : null}
+      {example ? <ExampleView example={example} onClose={() => setExample(null)} /> : null}
     </div>
   )
 }
@@ -107,23 +159,22 @@ export function ThemesPanel() {
   )
 }
 
+/** Every piece, in each character's body-part order; search by name. */
 export function AllPartsPanel() {
   const { kit, failed } = useKit()
   const [query, setQuery] = useState('')
-  const [cat, setCat] = useState('all')
-  const cats = useMemo(() => (kit ? [...new Set(Object.values(kit.parts).filter((p) => p.cat !== 'Backgrounds').map((p) => p.cat))] : []), [kit])
   if (!kit) return <State failed={failed} />
   const q = query.trim().toLowerCase()
-  const ids = Object.keys(kit.parts).filter((id) => {
-    const p = kit.parts[id]
-    if (p.cat === 'Backgrounds' || (cat !== 'all' && p.cat !== cat)) return false
-    return !q || p.name.toLowerCase().includes(q) || p.tags.some((tag) => tag.includes(q))
-  })
+  const groups = kit.characters.flatMap((c) =>
+    c.groups.map((g) => ({
+      name: `${c.name} ${g.name}`,
+      parts: g.parts.filter((id) => !q || kit.parts[id].name.toLowerCase().includes(q) || g.name.toLowerCase().includes(q) || c.name.toLowerCase().includes(q)),
+    })),
+  )
   return (
     <div className={styles.panel}>
       <LibrarySearch value={query} onChange={setQuery} placeholder="Search Parts" clearLabel="Clear" testId="kit-search" />
-      <Chips label="Part Types" items={[{ id: 'all', name: 'All' }, ...cats.map((c) => ({ id: c, name: c }))]} active={cat} onPick={setCat} />
-      <PartGrid kit={kit} ids={ids} />
+      <Pieces kit={kit} groups={groups} />
     </div>
   )
 }

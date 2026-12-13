@@ -38,7 +38,7 @@ import {
   normalizeImageGridTransform,
 } from './objects/imageGrid'
 import { anchorFrames, carriedPictures, clampSlotImage, followFrames, type FrameAnchor, slotOf, strokeSlotOutline } from './objects/slot'
-import { applyLock, asDory, ensureId } from './objects/dory'
+import { applyLock, asDory, ensureId, isLocked } from './objects/dory'
 import { kindOfLive } from './objects/kinds'
 import { reapplyCase, refitTextbox, syncDirection } from './objects/textStyle'
 import { type CanvasTheme, applyThemeToCanvas, selectionStyle } from './objects/theme'
@@ -906,10 +906,38 @@ export class PageCanvas {
   private installSelectBehind(): void {
     const canvas = this.canvas
     const base = canvas.findTarget.bind(canvas)
+    // Like Canva: a drag that starts inside the selected piece's box moves that piece, even where another piece lies on
+    // top of it (so a piece picked in Layers can be dragged out from under others). A click that does not move still
+    // picks the piece on top, on mouse up.
+    let under: { target: FabricObject; x: number; y: number } | null = null
+    canvas.on('mouse:up', (opt) => {
+      const u = under
+      under = null
+      if (!u || !opt.e) return
+      const p = canvas.getViewportPoint(opt.e)
+      if (Math.hypot(p.x - u.x, p.y - u.y) < 4 && canvas.getObjects().includes(u.target)) {
+        canvas.setActiveObject(u.target)
+        canvas.requestRenderAll()
+      }
+    })
     canvas.findTarget = ((e: TPointerEvent) => {
       const info = base(e)
       const ev = e as Partial<MouseEvent>
-      if (!(ev.ctrlKey || ev.metaKey) || canvas.isDrawingMode) return info
+      if (!(ev.ctrlKey || ev.metaKey) || canvas.isDrawingMode) {
+        const active = canvas.getActiveObject()
+        const top = info.target
+        if (!active || !top || top === active || canvas.isDrawingMode || (active as { isEditing?: boolean }).isEditing || isLocked(active)) return info
+        if (active instanceof ActiveSelection && active.contains(top)) return info
+        if (!active.containsPoint(canvas.getScenePoint(e))) return info
+        // A picture covering the page (a Theme background) would otherwise swallow every drag on the page.
+        const page = this.pageSize
+        if (active.getScaledWidth() * active.getScaledHeight() > page.width * page.height * 0.8) return info
+        if (e.type === 'mousedown' || e.type === 'pointerdown' || e.type === 'touchstart') {
+          const p = canvas.getViewportPoint(e)
+          under = { target: top, x: p.x, y: p.y }
+        }
+        return { ...info, target: active, currentTarget: active, subTargets: [], currentSubTargets: [] }
+      }
       const active = canvas.getActiveObject()
       if (active?.findControl(canvas.getViewportPoint(e), false)) return info
       const point = canvas.getScenePoint(e)

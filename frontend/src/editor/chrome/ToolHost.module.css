@@ -14,16 +14,21 @@
 .sidebarHead {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   margin: 0 calc(-1 * var(--spectrum-spacing-200));
-  padding: var(--spectrum-spacing-50) var(--spectrum-spacing-100) var(--spectrum-spacing-100) var(--spectrum-spacing-200);
-  border-bottom: 1px solid var(--ed-border-light);
+  padding: var(--spectrum-spacing-50) var(--spectrum-spacing-100) 0;
 }
+/* The rail already names the open panel, so its title is for screen readers only (Jet 12-13: "that kind of heading is
+   not useful"). */
 .sidebarTitle {
-  margin: 0;
-  color: var(--ed-text);
-  font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-400) / var(--spectrum-line-height-100) var(--font-display);
-  
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 .close {
   display: flex;
@@ -107,9 +112,8 @@
 .sheetHead {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding: var(--spectrum-spacing-75) var(--spectrum-spacing-100) var(--spectrum-spacing-100) var(--spectrum-spacing-300);
-  border-bottom: 1px solid var(--ed-border-light);
+  justify-content: flex-end;
+  padding: var(--spectrum-spacing-75) var(--spectrum-spacing-100) 0;
 }
 .sheetBody {
   display: flex;

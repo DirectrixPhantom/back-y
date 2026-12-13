@@ -55,6 +55,9 @@ import { t } from '../../strings'
 import { reidTree } from './arrange'
 import { clipPropsFromAsset, isClip } from '../../clips/model'
 
+/** A whole Livia at sheet 04's scale (legs, bodice and head together), in the sheets' pixels. */
+const KIT_FIGURE_PX = 1150
+
 export type ShapeKind = 'rect' | 'rounded' | 'ellipse' | 'triangle' | 'polygon' | 'star' | 'diamond' | 'line' | 'arrow' | 'divider' | 'frame'
 
 const MAX_SVG_BYTES = 2 * 1024 * 1024
@@ -246,7 +249,7 @@ export class InsertApi {
    * A Yacermino kit part. Parts arrive at the size the artist drew them, so a head and a body cut from one sheet line up,
    * and are only shrunk to fit the page. A setting (`background`) covers the page and goes behind the art.
    */
-  async kitPart(part: { url: string; name: string; background?: boolean; assetId?: string; rig?: KitRig }): Promise<void> {
+  async kitPart(part: { url: string; name: string; background?: boolean; assetId?: string; rig?: KitRig; scale?: number }): Promise<void> {
     const pageId = this.engine.state.activePageId
     const page = this.engine.pageSizeOf(pageId)
     // A setting picked while a comic panel is selected fills that panel instead of the page.
@@ -261,8 +264,11 @@ export class InsertApi {
       const probe = await createImage({ src: part.url, url }, { x: 0, y: 0 }, { width: 1e6, height: 1e6 })
       const w = probe.width || 1
       const h = probe.height || 1
-      const scale = part.background ? Math.max(page.width / w, page.height / h) : Math.min(1, page.width / w, page.height / h)
-      const at = part.background ? { x: page.width / 2, y: page.height / 2 } : this.center()
+      // Every kit piece on a page gets one scale, set so a whole figure fits the page height, times its sheet's factor
+      // (part.scale: Yacermino drew each sheet at its own size, see buildKit.py). Fitting each piece to the page on its
+      // own (the old way) shrank only the big ones, so legs came out too small for the body.
+      const scale = part.background ? Math.max(page.width / w, page.height / h) : Math.min(1, (page.height * 0.92) / KIT_FIGURE_PX) * (part.scale ?? 1)
+      const at = part.background ? { x: page.width / 2, y: page.height / 2 } : this.freeSpot(pageId)
       const img = await createImage({ src: part.url, url, assetId: part.assetId }, at, { width: w * scale, height: h * scale })
       asDory(img).name = part.name
       const rig = part.rig && Object.fromEntries(Object.entries(part.rig).filter(([, v]) => v !== undefined))
@@ -382,6 +388,30 @@ export class InsertApi {
   async qr(spec = DEFAULT_QR): Promise<void> {
     const page = this.engine.pageSizeOf(this.engine.state.activePageId)
     await this.add([await createQrCode(spec, this.center(), Math.round(defaultShapeSize(page) * 0.8))], t.history.addQrCode)
+  }
+
+  /**
+   * Where a new kit piece goes: the middle of the view, stepped down and right past any piece already sitting there, so
+   * pieces added one after another stay in sight instead of hiding under each other.
+   */
+  private freeSpot(pageId: string): { x: number; y: number } {
+    const c = this.center()
+    const canvas = this.engine.viewOf(pageId)?.canvas
+    if (!canvas) return c
+    const page = this.engine.pageSizeOf(pageId)
+    const step = page.width * 0.12
+    const taken = (x: number, y: number): boolean =>
+      canvas.getObjects().some((o) => {
+        if (asDory(o).isUi) return false
+        const p = o.getCenterPoint()
+        return Math.abs(p.x - x) < step / 2 && Math.abs(p.y - y) < step / 2
+      })
+    for (let i = 0; i < 12; i++) {
+      const x = c.x + i * step
+      const y = c.y + i * step * 0.5
+      if (!taken(x, y)) return { x, y }
+    }
+    return c
   }
 
   /**

@@ -1,21 +1,17 @@
 .pill {
   display: inline-flex;
-  /* In a tight top bar the pill gives way (its text is cut with an ellipsis) instead of running over the tools. */
+  /* In a tight top bar the pill's words wrap onto a second line; they are never cut off (Jet's never-truncate rule). */
   flex: 0 1 auto;
   min-width: 30px;
   align-items: center;
   gap: var(--spectrum-spacing-85);
-  height: 30px;
+  min-height: 30px;
   padding: 0 var(--spectrum-spacing-200);
   border-radius: var(--radius-full);
   font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
-  white-space: nowrap;
-  overflow: hidden;
 }
 .text {
   min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 .neutral,
