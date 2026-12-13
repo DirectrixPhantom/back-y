@@ -11,7 +11,7 @@ export interface KitPart {
   snaps?: Record<string, [number, number]>
   /** Sheet scale (Livia's sheets are drawn at different sizes). */
   scale?: number
-  /** File name in public/kit when it is not `<id>.png` (Yacermino's background pictures keep their own format). */
+  /** File name in public/kit when it is not `<id>.png` (background pictures keep their own format; Barbarian Lord is WebP). */
   file?: string
   /** A small preview in public/kit for the pickers (the page gets `file`). */
   thumb?: string
@@ -64,7 +64,8 @@ export function kitPieceId(src: unknown): string | null {
   const at = src.indexOf(base)
   if (at === -1) return null
   const rest = src.slice(at + base.length)
-  return /^[a-z0-9-]+\.png$/.test(rest) ? rest.slice(0, -4) : null
+  const m = /^([a-z0-9-]+)\.(png|webp)$/.exec(rest)
+  return m ? m[1] : null
 }
 
 /** The character group (Heads, Legs...) a piece sits in. */

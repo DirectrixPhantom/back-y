@@ -78,12 +78,15 @@ for name, folder in FOLDERS:
         for i, p in enumerate(cut, 1):
             pid = p['id']
             parts[pid] = {'name': f'{title(sheet)} {i}', 'w': p['w'], 'h': p['h'], 'cat': p['category'], 'tags': [slug(name), slug(sheet)], 'thumb': f'thumbs/{pid}.png'}
+            # Barbarian Lord's pieces are WebP at quality 95 (Jet's standard), full resolution: as PNGs the site grew to 110 MB
+            # and GitHub Pages refused it four times running (12-13); the smaller build went through.
+            if p.get('file'): parts[pid]['file'] = p['file']
             k = PIECE_SCALE.get(pid, SHEET_SCALE.get(sheet, 1.0))
             if k != 1.0: parts[pid]['scale'] = k
             if p.get('split'):
                 for src, dst in ((os.path.join(SPLITS, pid + '.png'), os.path.join(OUT, pid + '.png')), (os.path.join(SPLITS, 'thumbs', pid + '.png'), os.path.join(OUT, 'thumbs', pid + '.png'))):
                     if not os.path.exists(dst): shutil.copyfile(src, dst)
-            assert os.path.exists(os.path.join(OUT, pid + '.png')) and os.path.exists(os.path.join(OUT, 'thumbs', pid + '.png')), f'{pid}: picture missing from public/kit'
+            assert os.path.exists(os.path.join(OUT, p.get('file') or pid + '.png')) and os.path.exists(os.path.join(OUT, 'thumbs', pid + '.png')), f'{pid}: picture missing from public/kit'
             ids.append(pid)
         groups.append({'name': title(sheet), 'parts': ids})
     flat = {pid for g in groups for pid in g['parts']}
