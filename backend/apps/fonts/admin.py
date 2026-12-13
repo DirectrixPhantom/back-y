@@ -56,11 +56,11 @@ class FontVariantInline(TabularInline):
 
     @display(description=_("Format"))
     def file_format(self, obj: FontVariant) -> str:
-        return obj.get_format_display() if obj.pk else "—"
+        return obj.get_format_display() if obj.pk else "-"
 
     @display(description=_("Size"))
     def file_size(self, obj: FontVariant) -> str:
-        return f"{obj.size / 1024:.1f} KB" if obj.pk else "—"
+        return f"{obj.size / 1024:.1f} KB" if obj.pk else "-"
 
 
 def preview_variant(family: FontFamily) -> FontVariant | None:
@@ -114,7 +114,7 @@ class FontFamilyAdmin(ModelAdmin):
     def sample(self, obj: FontFamily):
         variant = preview_variant(obj)
         if variant is None or not _SAFE_URL.match(variant.file.url):
-            return "—"
+            return "-"
         face = f"doory-preview-{obj.pk.hex}"
         return format_html(
             '<style>@font-face{{font-family:"{face}";font-weight:{weight};font-style:{style};'

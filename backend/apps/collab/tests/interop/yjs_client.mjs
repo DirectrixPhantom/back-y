@@ -9,7 +9,7 @@
 //          {"cmd": "moveObject", "page": 0, "from": 1, "to": 0}
 //          {"cmd": "awareness", "state": {...}}
 //          {"cmd": "snapshot"}                                        print the document as JSON
-//          {"cmd": "awarenessStates"} · {"cmd": "clientId"}
+//          {"cmd": "awarenessStates"}, {"cmd": "clientId"}
 // Every input line is answered with {"done": true} after any output it caused.
 //   stdout {"out": "<base64 binary frame for the server>"}
 //          {"snapshot": {...}}

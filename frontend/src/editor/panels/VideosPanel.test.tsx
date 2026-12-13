@@ -172,7 +172,7 @@ describe('Videos tool', () => {
     fireEvent.click(await screen.findByTestId('video-tab-stock'))
     await screen.findAllByTestId('stock-video')
     expect(service.search).toHaveBeenLastCalledWith('nature', 1, expect.objectContaining({ provider: 'all' }))
-    expect(screen.getByTestId('stock-video-attribution')).toHaveTextContent('Videos provided by Pexels · Videos from Pixabay')
+    expect(screen.getByTestId('stock-video-attribution')).toHaveTextContent('Videos provided by Pexels, Videos from Pixabay')
 
     fireEvent.click(screen.getByRole('radio', { name: t.clips.stock.orientations.portrait }))
     await waitFor(() => expect(service.search).toHaveBeenLastCalledWith('nature', 1, expect.objectContaining({ orientation: 'portrait' })))

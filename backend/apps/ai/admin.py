@@ -215,7 +215,7 @@ class ProviderAdmin(ModelAdmin):
 
     @display(description=_("Tasks"))
     def task_list(self, obj: Provider) -> str:
-        return ", ".join(obj.tasks or []) or "—"
+        return ", ".join(obj.tasks or []) or "-"
 
     @display(description=_("Stored secret"))
     def secret_state(self, obj: Provider) -> str:
@@ -361,11 +361,11 @@ class UserProviderAdmin(ModelAdmin):
 
     @display(description=_("Tasks"))
     def task_list(self, obj: Provider) -> str:
-        return ", ".join(obj.tasks or []) or "—"
+        return ", ".join(obj.tasks or []) or "-"
 
     @display(description=_("Models"))
     def model_list(self, obj: Provider) -> str:
-        return ", ".join(str(m) for m in obj.models.all()) or "—"
+        return ", ".join(str(m) for m in obj.models.all()) or "-"
 
     @display(description=_("Stored secret"))
     def secret_state(self, obj: Provider) -> str:

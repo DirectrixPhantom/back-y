@@ -138,7 +138,7 @@ class ElementPackAdmin(ModelAdmin):
     @display(description=_("Preview"))
     def preview_grid(self, obj: ElementPack):
         if not obj.pk:
-            return "—"
+            return "-"
         elements = list(obj.elements.order_by("sort_order", "name", "id")[:PREVIEW_GRID_LIMIT])
         if not elements:
             return _("No elements yet. Use “Upload SVGs” to add some.")
@@ -295,7 +295,7 @@ class ElementAdmin(ModelAdmin):
 
     @display(description=_("Artwork"))
     def preview_large(self, obj: Element):
-        return svg_preview(obj, 160) if obj.svg else "—"
+        return svg_preview(obj, 160) if obj.svg else "-"
 
     @display(description=_("Tags"))
     def tag_list(self, obj: Element) -> str:
@@ -303,7 +303,7 @@ class ElementAdmin(ModelAdmin):
 
     @display(description=_("Size"))
     def size(self, obj: Element) -> str:
-        return f"{obj.width:g} x {obj.height:g}" if obj.width else "—"
+        return f"{obj.width:g} x {obj.height:g}" if obj.width else "-"
 
     @display(description=_("Colours"))
     def palette(self, obj: Element):

@@ -57,7 +57,7 @@ export default function TrashPage() {
                   <div className={trashStyles.info}>
                     <p className={trashStyles.title}>{title}</p>
                     <p className={trashStyles.meta}>
-                      {msg("Deleted ")}{design.trashed_at ? formatRelative(design.trashed_at) : msg('recently')} · {days === 0 ? msg('removed today') : days === 1 ? msg('{count} day left', { count: days }) : msg('{count} days left', { count: days })}
+                      {msg("Deleted ")}{design.trashed_at ? formatRelative(design.trashed_at) : msg('recently')}, {days === 0 ? msg('removed today') : days === 1 ? msg('{count} day left', { count: days }) : msg('{count} days left', { count: days })}
                     </p>
                   </div>
                   <div className={trashStyles.actions}>

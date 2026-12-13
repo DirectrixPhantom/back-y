@@ -26,7 +26,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button
 })
 
 interface IconButtonProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'aria-label'> {
-  /** Accessible name — required, since the button shows only an icon. */
+  /** Accessible name, required, since the button shows only an icon. */
   label: string
   shortcut?: string
   pressed?: boolean

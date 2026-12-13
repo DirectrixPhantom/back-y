@@ -50,7 +50,7 @@ export function boxMean(source: Float32Array, width: number, height: number, rad
 export interface GuidedCoefficients {
   width: number
   height: number
-  /** Window-averaged linear coefficients: matte ≈ a.r·R + a.g·G + a.b·B + b. */
+  /** Window-averaged linear coefficients: matte ≈ a.r*R + a.g*G + a.b*B + b. */
   a: readonly [Float32Array, Float32Array, Float32Array]
   b: Float32Array
 }

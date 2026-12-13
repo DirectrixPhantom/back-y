@@ -16,8 +16,8 @@ export const print = {
     sideChoices: { both: 'Front and back', front: 'Front only', back: 'Back only' },
     sides: { front: 'front', back: 'back' },
     manualDuplex: "For manual duplex printing, export the other side separately. Check your printer's paper order before refeeding sheets.",
-    summary: (pages: number, sheets: number, blanks: number) => `${pages} ${plural(pages, 'page', 'pages')} · ${sheets} ${plural(sheets, 'sheet', 'sheets')} · ${blanks} ${plural(blanks, 'blank', 'blanks')}`,
-    selectedSides: (side: string) => ` · ${side} sides selected`,
+    summary: (pages: number, sheets: number, blanks: number) => `${pages} ${plural(pages, 'page', 'pages')}, ${sheets} ${plural(sheets, 'sheet', 'sheets')}, ${blanks} ${plural(blanks, 'blank', 'blanks')}`,
+    selectedSides: (side: string) => `, ${side} sides selected`,
     sheetSide: (sheet: number, side: string, left: string, right: string) => `Sheet ${sheet}, ${side}: ${left} | ${right}`,
     noMarks: 'Bleed and crop marks need a larger sheet and are unavailable for folded pages at this size.',
     errors: {
@@ -52,7 +52,7 @@ export const print = {
   cropMarks: 'Crop marks',
   cropMarksHint: 'Thin lines in the margin that show where to cut.',
   summary: (pages: number, sizes: readonly string[], more: number) =>
-    `${pages} ${plural(pages, 'page', 'pages')} · ${sizes.length + more} ${plural(sizes.length + more, 'size', 'sizes')}: ${sizes.join(', ')}${more > 0 ? ` and ${more} more` : ''}`,
+    `${pages} ${plural(pages, 'page', 'pages')}, ${sizes.length + more} ${plural(sizes.length + more, 'size', 'sizes')}: ${sizes.join(', ')}${more > 0 ? ` and ${more} more` : ''}`,
   noPages: 'No pages selected',
   /** Short names of the print sizes, by size preset id. */
   paper: { a4: 'A4', a5: 'A5', a3: 'A3', letter: 'US Letter' } as Readonly<Record<string, string>>,

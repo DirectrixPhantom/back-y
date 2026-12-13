@@ -4,8 +4,8 @@ const people = (n: number): string => (n === 1 ? '1 person' : `${n} people`)
 export const collab = {
   titleNotSaved: 'The new title could not be saved.',
   status: {
-    live: (n: number): string => (n > 1 ? `Live · ${people(n)}` : 'Live'),
-    viewing: (n: number): string => (n > 1 ? `Watching live · ${people(n)}` : 'Watching live'),
+    live: (n: number): string => (n > 1 ? `Live, ${people(n)}` : 'Live'),
+    viewing: (n: number): string => (n > 1 ? `Watching live, ${people(n)}` : 'Watching live'),
     connecting: 'Connecting…',
     reconnecting: 'Reconnecting…',
     offline: 'Offline. Changes will sync',

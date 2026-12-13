@@ -1,6 +1,6 @@
 /**
  * Numeric guards for engine commands. Callers (toolbars, shortcuts, extensions, tests) can pass anything a
- * number input produces — NaN from an empty field, Infinity, a negative size — and none of it may reach a
+ * number input produces, NaN from an empty field, Infinity, a negative size, and none of it may reach a
  * Fabric object or the saved document, so every command that takes a number runs it through these first.
  */
 export function isFiniteNumber(n: unknown): n is number {

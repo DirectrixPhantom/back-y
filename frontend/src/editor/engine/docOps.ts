@@ -1,6 +1,6 @@
 /**
  * Pure operations on `DoryDocument`. Every function returns a new document and keeps untouched pages
- * and objects referentially identical (structural sharing — this is what keeps history cheap).
+ * and objects referentially identical (structural sharing, this is what keeps history cheap).
  */
 import { newId } from '@/lib/document'
 import {

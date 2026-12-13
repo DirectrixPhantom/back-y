@@ -24,7 +24,7 @@ export function GuestBanner({ signedIn, memoryOnly, busy, onSave }: GuestBannerP
         <p className={styles.warning} role="status" title={`This browser blocks storage, so closing the tab loses this design. ${signedIn ? 'Save it to your account.' : 'Sign up to keep it.'}`}>
           <TriangleAlert size={16} aria-hidden="true" />
           <span className={styles.label}>{msg("Won’t be kept")}</span>
-          <span className={styles.srOnly}> {msg("· This browser blocks storage, so closing the tab loses this design.")}</span>
+          <span className={styles.srOnly}> {msg("This browser blocks storage, so closing the tab loses this design.")}</span>
         </p>
       ) : null}
       {STATIC_SITE ? null : (

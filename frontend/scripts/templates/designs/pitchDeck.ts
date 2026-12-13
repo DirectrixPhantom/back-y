@@ -15,7 +15,7 @@ const BLUE = '#2f5bff'
 function header(p: PageBuilder, section: string, index: string): void {
   p.rect({ name: 'Logo mark', x: 96, y: 72, w: 36, h: 36, fill: INK, radius: 10 })
   p.text({ name: 'Company name', x: 146, y: 74, w: 400, text: 'Fieldnote', font: 'inter', bold: true, size: 26, color: INK, on: WHITE, lines: 1 })
-  p.text({ name: 'Section', x: 1424, y: 78, w: 400, text: `${section}  ·  ${index}`, font: 'inter', size: 22, color: MUTED, on: WHITE, align: 'right', lines: 1 })
+  p.text({ name: 'Section', x: 1424, y: 78, w: 400, text: `${section}, ${index}`, font: 'inter', size: 22, color: MUTED, on: WHITE, align: 'right', lines: 1 })
 }
 
 export const pitchDeck: TemplateDesign = {

@@ -2,7 +2,7 @@
  * Linear undo/redo stack over immutable snapshots.
  *
  * Snapshots are whole `DoryDocument`s, but the editor builds each one with structural sharing (only the
- * edited page — and within it only the edited objects — are new references), so a long stack costs
+ * edited page, and within it only the edited objects, are new references), so a long stack costs
  * roughly "one changed object per step", not "one document per step".
  *
  * Continuous edits (dragging, slider scrubbing, typing bursts) pass a `coalesceKey`: while the same

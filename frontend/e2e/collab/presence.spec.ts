@@ -32,7 +32,7 @@ test('shows who is here: avatar stack, live status, pointer, selection', async (
   // The stack lists the other person, and the status pill counts both.
   await expect(bo.page.locator('[data-testid="presence-avatar"][data-user="Ada"]')).toBeVisible()
   await expect(ada.page.locator('[data-testid="presence-avatar"][data-user="Bo"]')).toBeVisible()
-  await expect(bo.page.getByTestId('collab-status')).toContainText('Live · 2 people')
+  await expect(bo.page.getByTestId('collab-status')).toContainText('Live, 2 people')
 
   // Ada's pointer is drawn on Bo's page where she holds it.
   const at = await toClient(ada.page, 300, 250)

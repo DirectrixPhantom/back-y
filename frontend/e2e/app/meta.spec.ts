@@ -61,9 +61,9 @@ test('every route has its own title, and the public ones the tags a search engin
   expect(landing.robots).toBeNull()
 
   await guest.page.goto('/templates')
-  const gallery = await record(guest.page, '/templates', /^Free design templates · Doory$/, { canonical: true })
+  const gallery = await record(guest.page, '/templates', /^Free design templates, Doory$/, { canonical: true })
   expect(gallery.canonical).toBe(`${origin}/templates`)
-  expect(gallery.ogTitle).toBe('Free design templates · Doory')
+  expect(gallery.ogTitle).toBe('Free design templates, Doory')
   expect(gallery.description).toMatch(/templates/)
   expect(gallery.robots).toBeNull()
 
@@ -84,13 +84,13 @@ test('every route has its own title, and the public ones the tags a search engin
   expect(landing.ogImage).toBe(`${origin}/og-image.png`)
 
   for (const [route, title, indexable] of [
-    ['/login', /^Log in · Doory$/, false],
-    ['/signup', /^Sign up · Doory$/, false],
-    ['/forgot-password', /^Reset your password · Doory$/, false],
-    ['/reset-password', /^Choose a new password · Doory$/, false],
-    ['/verify-email', /^Verify your email · Doory$/, false],
-    ['/no/such/page', /^Page not found · Doory$/, false],
-    [`/s/${share.token}`, /^Meta design 1 · Doory$/, false],
+    ['/login', /^Log in, Doory$/, false],
+    ['/signup', /^Sign up, Doory$/, false],
+    ['/forgot-password', /^Reset your password, Doory$/, false],
+    ['/reset-password', /^Choose a new password, Doory$/, false],
+    ['/verify-email', /^Verify your email, Doory$/, false],
+    ['/no/such/page', /^Page not found, Doory$/, false],
+    [`/s/${share.token}`, /^Meta design 1, Doory$/, false],
   ] as const) {
     await guest.page.goto(route)
     const tags = await record(guest.page, route, title, { noindex: true })
@@ -99,14 +99,14 @@ test('every route has its own title, and the public ones the tags a search engin
 
   const signedIn = await openContext(browser, owner)
   for (const [route, title] of [
-    ['/dashboard', /^Home · Doory$/],
-    ['/dashboard/designs', /^Designs · Doory$/],
-    ['/dashboard/templates', /^Start from a template · Doory$/],
-    ['/dashboard/brand', /^Brand · Doory$/],
-    ['/dashboard/uploads', /^Uploads · Doory$/],
-    ['/dashboard/trash', /^Trash · Doory$/],
-    ['/settings', /^Settings · Doory$/],
-    [`/design/${design!.id}`, /^Meta design 1 · Doory$/],
+    ['/dashboard', /^Home, Doory$/],
+    ['/dashboard/designs', /^Designs, Doory$/],
+    ['/dashboard/templates', /^Start from a template, Doory$/],
+    ['/dashboard/brand', /^Brand, Doory$/],
+    ['/dashboard/uploads', /^Uploads, Doory$/],
+    ['/dashboard/trash', /^Trash, Doory$/],
+    ['/settings', /^Settings, Doory$/],
+    [`/design/${design!.id}`, /^Meta design 1, Doory$/],
   ] as const) {
     await signedIn.page.goto(route)
     const tags = await record(signedIn.page, route, title, { noindex: true })

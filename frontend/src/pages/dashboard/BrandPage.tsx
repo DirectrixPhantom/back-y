@@ -99,8 +99,8 @@ export default function BrandPage() {
                     ))}
                   </ul>
                   <p className={brandStyles.meta}>
-                    {kit.fonts.length > 0 ? kit.fonts.map((font) => font.family).filter((family, index, all) => all.indexOf(family) === index).join(' · ') : msg('Default fonts')}
-                    {' · '}
+                    {kit.fonts.length > 0 ? kit.fonts.map((font) => font.family).filter((family, index, all) => all.indexOf(family) === index).join(', ') : msg('Default fonts')}
+                    {', '}
                     {kit.logos.length} {kit.logos.length === 1 ? msg('Logo') : msg('Logos')}
                   </p>
                   <div className={brandStyles.actions}>

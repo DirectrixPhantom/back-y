@@ -1,5 +1,5 @@
 /**
- * Autosave and save state. The engine never knows *where* a design goes — it calls `adapter.save`:
+ * Autosave and save state. The engine never knows *where* a design goes, it calls `adapter.save`:
  *
  *  - debounced ~1.5 s after the last change;
  *  - immediately when the page is hidden or about to unload while dirty;

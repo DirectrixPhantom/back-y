@@ -187,7 +187,7 @@ export function PresenterView({ session, createChannel }: PresenterViewProps) {
                   : clock.kind === 'paused'
                     ? t.presenterView.pausedNote
                     : t.presenterView.off}
-              {state.blackout ? ` · ${t.presenterView.blackoutNote}` : ''}
+              {state.blackout ? `, ${t.presenterView.blackoutNote}` : ''}
             </span>
           </div>
         </section>

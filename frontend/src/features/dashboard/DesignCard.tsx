@@ -67,10 +67,10 @@ export function DesignCard({ design, layout, selected, selectionActive, dragIds,
           </Link>
         )}
         <p className={styles.meta}>
-          {designKind(design, catalogue)} · {formatRelative(design.updated_at)}
+          {designKind(design, catalogue)}, {formatRelative(design.updated_at)}
           <span className={styles.extra}>
-            {getPreset(design.preset, catalogue) ? ` · ${design.width} × ${design.height}` : ''}
-            {design.page_count > 1 ? ` · ${msg('{count} pages', { count: design.page_count })}` : ''}
+            {getPreset(design.preset, catalogue) ? `, ${design.width} × ${design.height}` : ''}
+            {design.page_count > 1 ? `, ${msg('{count} pages', { count: design.page_count })}` : ''}
           </span>
         </p>
       </div>

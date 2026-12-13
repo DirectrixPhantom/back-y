@@ -2,7 +2,7 @@
 
 Django never deletes the files behind a `FileField`/`ImageField`. Register
 `delete_files_on_delete(Model, "field", …)` (for example from `AppConfig.ready`) and the files are
-removed from storage once the row's deletion has been committed — including rows removed by a
+removed from storage once the row's deletion has been committed, including rows removed by a
 cascade. Use `delete_file_after_commit` to drop a file that has just been replaced.
 """
 

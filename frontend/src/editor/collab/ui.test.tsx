@@ -168,7 +168,7 @@ describe('the save pill and the banner while live', () => {
   it('counts people, not connections', async () => {
     const { me, bo, cy } = await room()
     mount(me, <SaveStatus />)
-    expect(await screen.findByText('Live · 3 people')).toBeInTheDocument()
+    expect(await screen.findByText('Live, 3 people')).toBeInTheDocument()
     for (const peer of [me, bo, cy]) {
       peer.session.destroy()
       peer.engine.dispose()

@@ -93,8 +93,8 @@ it.each([['zh-CN', simplifiedSource], ['zh-TW', traditionalSource]])('%s preserv
 const call = (key: string, ...args: unknown[]) => functions[key](...args as never[])
 
 it('uses German plurals, number formatting and conditional messages', () => {
-  expect(call('print.fold.summary', 1, 1, 1)).toBe('1 Seite · 1 Druckbogen · 1 Leerseite')
-  expect(call('print.fold.summary', 5, 2, 3)).toBe('5 Seiten · 2 Druckbögen · 3 Leerseiten')
+  expect(call('print.fold.summary', 1, 1, 1)).toBe('1 Seite, 1 Druckbogen, 1 Leerseite')
+  expect(call('print.fold.summary', 5, 2, 3)).toBe('5 Seiten, 2 Druckbögen, 3 Leerseiten')
   expect(call('audio.freesound.count', 1000)).toBe('1.000 Audiodateien')
   expect(call('bgRemoval.wait', 1)).toBe('in 1 Sekunde')
   expect(call('bgRemoval.wait', 120)).toBe('in 2 Minuten')
@@ -103,7 +103,7 @@ it('uses German plurals, number formatting and conditional messages', () => {
   expect(call('comments.pin.label', 3, 'Ada', 'Mein Text {x}', false, 0)).toBe('Kommentar 3 von Ada: Mein Text {x}')
   expect(call('comments.pin.replies', 0)).toBe('0 Antworten')
   expect(call('audio.tracks.pageOption', 2)).toBe('Seite 2')
-  expect(call('audio.tracks.pageOption', 2, 'User title')).toBe('Seite 2 · User title')
+  expect(call('audio.tracks.pageOption', 2, 'User title')).toBe('Seite 2, User title')
   expect(call('ctx.fieldType', 'text')).toBe('Textfeld')
   expect(call('ctx.fieldType', 'machine_key')).toBe('machine_key')
   expect(call('imageDrawer.listNames', [])).toBe('')
@@ -128,7 +128,7 @@ it.each([false, true])('preserves sentinel content across optional branches (ena
   const name = 'USER {name} – \'quoted\' 😀'
   const filename = 'Original {title}.png'
   expect(call('audio.uploads.remove', filename)).toBe(`${filename} aus Deinen Uploads löschen`)
-  expect(call('audio.tracks.pageOption', 2, enabled ? name : undefined)).toBe(enabled ? `Seite 2 · ${name}` : 'Seite 2')
+  expect(call('audio.tracks.pageOption', 2, enabled ? name : undefined)).toBe(enabled ? `Seite 2, ${name}` : 'Seite 2')
   expect(call('comments.pin.label', 7, name, filename, enabled, enabled ? 2 : 0)).toBe(`Kommentar 7 von ${name}${enabled ? ', erledigt, 2 Antworten' : ''}: ${filename}`)
   expect(call('userFonts.missing.body', name, enabled, enabled)).toBe(`${name}: Text in ${enabled ? 'diesen Schriften' : 'dieser Schrift'} wird in einer Ersatzschrift angezeigt.${enabled ? ' Lade die Schrift erneut hoch oder wähle eine andere.' : ''}`)
   expect(call('video.engine.webcodecs', 'H.264', enabled ? 'AAC' : null)).toBe(enabled ? 'In Deinem Browser mit H.264 und AAC erstellt.' : 'In Deinem Browser mit H.264 erstellt.')

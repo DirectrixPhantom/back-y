@@ -32,7 +32,7 @@ test('after a lost connection the editor keeps working, shows it, and merges wit
   expect((await objectById(bo.page, second.id))?.left).toBe(500)
 
   await network.up(bo.page)
-  await expect(bo.page.getByTestId('collab-status')).toContainText('Live · 2 people', { timeout: 30_000 })
+  await expect(bo.page.getByTestId('collab-status')).toContainText('Live, 2 people', { timeout: 30_000 })
   for (const client of [owner, bo]) {
     await expect.poll(async () => (await objectById(client.page, first.id))?.left).toBe(225)
     await expect.poll(async () => (await objectById(client.page, second.id))?.left).toBe(465)

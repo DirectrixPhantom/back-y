@@ -1,5 +1,5 @@
 /**
- * Editor state (Zustand, one store per editor instance — never a module singleton, so several editors
+ * Editor state (Zustand, one store per editor instance, never a module singleton, so several editors
  * and unit tests can coexist). The *document* lives here as an immutable `DoryDocument`; Fabric canvases
  * are views that commit back into it (see engine/editor.ts).
  */

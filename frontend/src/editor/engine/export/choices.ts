@@ -46,14 +46,14 @@ export function suggestionFor(engine: EditorEngine, preset: SizePreset): ExportC
   }
 }
 
-/** "JPG · 2x · optimized" */
+/** "JPG, 2x, optimized" */
 export function describeChoice(choice: ExportChoice): string {
   const format = exportFormats.get(choice.formatId)
   const { options } = choice
   const parts = [format?.label ?? choice.formatId.toUpperCase()]
   if (format?.controls.scale) parts.push(options.size?.trim() || `${options.scale}x`)
   if (format?.controls.optimize && options.optimize) parts.push(t.topbar.optimized)
-  return parts.join(' · ')
+  return parts.join(', ')
 }
 
 const LAST_KEY = 'doory-export-last'

@@ -73,11 +73,11 @@ describe('settings: AI providers', () => {
     expect(rows[0]).toHaveTextContent('My model server')
     expect(rows[0]).toHaveTextContent('Doory-compatible')
     expect(rows[0]).toHaveTextContent('Key stored')
-    expect(rows[0]).toHaveTextContent('ai.example.com · Fast')
+    expect(rows[0]).toHaveTextContent('ai.example.com, Fast')
     expect(rows[1]).toHaveTextContent('JSON → base64')
     expect(rows[1]).not.toHaveTextContent('Key stored')
     expect(rows[1]).toHaveTextContent('Off')
-    expect(rows[1]).toHaveTextContent('api.example.com · the server’s default model')
+    expect(rows[1]).toHaveTextContent('api.example.com, the server’s default model')
   })
 
   it('adds a server with its style settings and key, then offers models and a test', async () => {

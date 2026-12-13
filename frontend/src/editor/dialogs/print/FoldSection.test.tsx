@@ -28,7 +28,7 @@ it('keeps folded layout, binding, side and signature choices while translating t
   expect(screen.getByLabelText('Seiten pro Falzlage')).toHaveValue('8')
   expect(screen.getByLabelText('Druckbogenseiten im PDF')).toHaveValue('back')
   const preview = screen.getByTestId('fold-preview')
-  expect(preview).toHaveTextContent('5 Seiten · 2 Druckbögen · 3 Leerseiten · Ausgewählt: Rückseite')
+  expect(preview).toHaveTextContent('5 Seiten, 2 Druckbögen, 3 Leerseiten, Ausgewählt: Rückseite')
   expect(within(preview).getAllByRole('listitem').map(item => item.textContent)).toEqual([
     'Druckbogen 1, Rückseite: Leerseite | Seite 2',
     'Druckbogen 2, Rückseite: Seite 5 | Seite 4',

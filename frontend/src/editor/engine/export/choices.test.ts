@@ -27,7 +27,7 @@ describe('export choices', () => {
     expect(preset?.id).toBe('instagram-story')
     const choice = suggestionFor(e, preset!)
     expect(choice).toMatchObject({ formatId: 'jpg', options: { size: '1x', quality: 0.82, qualityPreset: 'balanced', optimize: true } })
-    expect(describeChoice(choice)).toBe('JPG · 1x · optimized')
+    expect(describeChoice(choice)).toBe('JPG, 1x, optimized')
   })
 
   it('suggests a PDF for a print size, and nothing once the page was resized', () => {

@@ -45,7 +45,7 @@ export interface RunExportInput {
 
 /**
  * Renders the chosen pages in the chosen format. A format that makes one file per page (PNG, JPG, SVG) answers with a
- * single ZIP when more than one page is chosen; a PDF is always one file. Does not download — see `downloadFiles`.
+ * single ZIP when more than one page is chosen; a PDF is always one file. Does not download, see `downloadFiles`.
  */
 export async function runExport(engine: EditorEngine, input: RunExportInput): Promise<ExportFile[]> {
   const format = exportFormats.get(input.formatId)

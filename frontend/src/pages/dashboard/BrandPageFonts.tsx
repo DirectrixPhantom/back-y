@@ -88,7 +88,7 @@ export function BrandFonts() {
                   <p className={styles.sample} style={{ fontFamily: `"${family.family}", sans-serif` }} aria-hidden="true">
                     {msg("The quick brown fox jumps over the lazy dog")}</p>
                   <p className={styles.meta}>
-                    {t.userFonts.styles(family.variants.length)}: {family.variants.map((v) => variantLabel(v.weight, v.style)).join(' · ')}
+                    {t.userFonts.styles(family.variants.length)}: {family.variants.map((v) => variantLabel(v.weight, v.style)).join(', ')}
                   </p>
                   <div className={styles.actions}>
                     <Button size="sm" variant="ghost" leftIcon={<Trash2 size={14} />} onClick={() => setDeleting(family)} aria-label={t.userFonts.deleteFont(family.family)}>

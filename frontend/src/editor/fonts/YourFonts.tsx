@@ -70,7 +70,7 @@ function FamilyCard({ family, canDelete }: { family: FontFamily; canDelete: bool
         <div className={styles.name} style={{ fontFamily: fontStack(family.family, family.category) }}>
           {family.family}
         </div>
-        <div className={styles.styles}>{family.variants.map((v) => variantLabel(v.weight, v.style)).join(' · ')}</div>
+        <div className={styles.styles}>{family.variants.map((v) => variantLabel(v.weight, v.style)).join(', ')}</div>
       </div>
       {canDelete ? (
         <IconButton label={t.userFonts.deleteFont(family.family)} size="sm" tooltip={false} onClick={() => setConfirming(true)} data-testid="font-delete">

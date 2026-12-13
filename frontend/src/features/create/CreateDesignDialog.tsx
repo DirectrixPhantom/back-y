@@ -55,7 +55,7 @@ export function CreateDesignDialog({ open, onClose, initialTab = 'sizes' }: Crea
                 <span>
                   <strong>{chosen.label}</strong>
                   <small>
-                    {chosen.path.at(-1)?.label} · {presetSizeText(chosen)}
+                    {chosen.path.at(-1)?.label}, {presetSizeText(chosen)}
                   </small>
                 </span>
               </>

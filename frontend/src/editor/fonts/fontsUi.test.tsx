@@ -429,7 +429,7 @@ describe('your fonts (Brand panel)', () => {
     render(wrap(<YourFonts />))
     const cards = await screen.findAllByTestId('your-font')
     expect(cards.map((c) => c.getAttribute('data-family'))).toEqual(['Brand Sans', 'Zine Serif'])
-    expect(cards[0]).toHaveTextContent('Regular · Bold')
+    expect(cards[0]).toHaveTextContent('Regular, Bold')
     engine.dispose()
   })
 

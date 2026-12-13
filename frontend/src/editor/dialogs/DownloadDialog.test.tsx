@@ -175,13 +175,13 @@ describe('Download dialog: print options', () => {
     const ctx = setup()
     engine = ctx.engine
     await pick(/^PDF/)
-    expect(screen.getByTestId('print-summary')).toHaveTextContent('4 pages · 3 sizes: 1080×1080, A4, 400×300')
+    expect(screen.getByTestId('print-summary')).toHaveTextContent('4 pages, 3 sizes: 1080×1080, A4, 400×300')
     await more()
     await pick(new RegExp(t.dialog.downloadCurrentPage))
-    expect(screen.getByTestId('print-summary')).toHaveTextContent('1 page · 1 size: 1080×1080')
+    expect(screen.getByTestId('print-summary')).toHaveTextContent('1 page, 1 size: 1080×1080')
     await pick(t.dialog.downloadRange)
     await userEvent.type(screen.getByRole('textbox', { name: t.dialog.downloadRange }), '2-3')
-    expect(screen.getByTestId('print-summary')).toHaveTextContent('2 pages · 1 size: A4')
+    expect(screen.getByTestId('print-summary')).toHaveTextContent('2 pages, 1 size: A4')
   })
 
   it('an invalid range blocks the download and says so', async () => {
@@ -777,7 +777,7 @@ describe('Download dialog: pictures', () => {
     expect(screen.getByTestId('download-summary')).toHaveTextContent(`${t.dialog.downloadFiles(4, 'PNG')} ${t.dialog.downloadInZip}`)
     expect(within(dialog()).getByRole('button', { name: t.dialog.downloadNFiles(4) })).toBeInTheDocument()
     await pick(/^PDF/)
-    expect(screen.getByTestId('download-summary')).toHaveTextContent('1 PDF · 4 pages · screen')
+    expect(screen.getByTestId('download-summary')).toHaveTextContent('1 PDF, 4 pages, screen')
   })
 })
 
@@ -799,7 +799,7 @@ describe('Download dialog: the compare preview', () => {
     engine = new EditorEngine({ adapter: createMemoryAdapter().adapter, document: createBlankDocument(400, 500), meta: { id: 'd', title: 'Menu', mode: 'account' }, ephemeral: true })
     return render(
       <EditorProvider engine={engine} portalRoot={document.body}>
-        <ComparePreview before="blob:before" after="blob:after" size={{ width: 400, height: 500 }} zoom={zoom} tag="JPG 82 · 65 KB" />
+        <ComparePreview before="blob:before" after="blob:after" size={{ width: 400, height: 500 }} zoom={zoom} tag="JPG 82, 65 KB" />
       </EditorProvider>,
     )
   }
@@ -813,7 +813,7 @@ describe('Download dialog: the compare preview', () => {
     expect(slider).toHaveAttribute('aria-valuenow', '60')
     await userEvent.keyboard('{Home}')
     expect(slider).toHaveAttribute('aria-valuenow', '0')
-    expect(screen.getByTestId('download-compare-tag')).toHaveTextContent('JPG 82 · 65 KB')
+    expect(screen.getByTestId('download-compare-tag')).toHaveTextContent('JPG 82, 65 KB')
   })
 
   it('in Detail the arrow keys pan the 3× picture, and the line stays', async () => {

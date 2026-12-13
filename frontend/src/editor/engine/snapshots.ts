@@ -1,7 +1,7 @@
 /**
  * Page bitmaps for pages that have no live canvas (virtualised workspace) and for the page strip.
  * Snapshots are rendered lazily, one at a time, off the critical path, and cached by the immutable
- * `DocPage` reference — editing a page naturally invalidates its snapshot.
+ * `DocPage` reference, editing a page naturally invalidates its snapshot.
  *
  * Rendering a page costs as much as loading it, so the queue only does work somebody still waits for: a request
  * that every consumer has given up on (the page scrolled away, the strip closed) is skipped, and the newest request

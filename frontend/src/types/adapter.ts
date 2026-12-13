@@ -1,6 +1,6 @@
 /**
  * The only seam between the app shell and the editor.
- * The editor never touches routing, auth or HTTP directly — everything goes through an EditorAdapter.
+ * The editor never touches routing, auth or HTTP directly, everything goes through an EditorAdapter.
  */
 import type { ReactNode } from 'react'
 import type {

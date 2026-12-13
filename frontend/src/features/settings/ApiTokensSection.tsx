@@ -95,7 +95,7 @@ export function ApiTokensSection() {
                   <KeyRound size={14} aria-hidden /> {token.name} <code className={styles.tokenPrefix}>doory_{token.prefix}_…</code>
                 </p>
                 <p className={styles.hint}>
-                  {token.scopes.join(', ')} {msg("· last used ")}{when(token.last_used_at, msg('never'))} {token.expires_at ? <>{msg("· expires ")}{when(token.expires_at, '')}</> : <>· {msg('Never expires')}</>}
+                  {token.scopes.join(', ')}{msg(", last used ")}{when(token.last_used_at, msg('never'))}{token.expires_at ? <>{msg(", expires ")}{when(token.expires_at, '')}</> : <>, {msg('Never expires')}</>}
                 </p>
               </div>
               <Button variant="ghost" size="sm" leftIcon={<Trash2 size={14} />} onClick={() => setRevoking(token)} aria-label={msg('Revoke {name}', { name: token.name })}>

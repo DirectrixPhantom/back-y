@@ -258,7 +258,7 @@ export function DownloadDialog({ props }: { props?: Record<string, unknown> } = 
     return format.description ? note(format.description, '', 'download-format-note') : null
   }
 
-  const tag = raster && format ? `${format.label}${isLossy(raster) ? ` ${quality}` : options.pngColors === 256 ? ' 256' : ''}${perPage !== undefined ? ` · ${formatBytes(perPage)}` : ''}` : null
+  const tag = raster && format ? `${format.label}${isLossy(raster) ? ` ${quality}` : options.pngColors === 256 ? ' 256' : ''}${perPage !== undefined ? `, ${formatBytes(perPage)}` : ''}` : null
   const optimizeOffered = !!raster && serverConverts(editor.adapter, raster) && optimizers.length > 0
   const summaryLabel = (label: string): string => getLocale() === 'de' ? label : label.toLowerCase()
   const moreSummary = [scope === 'all' ? summaryLabel(t.dialog.downloadAllPages) : scope === 'current' ? summaryLabel(t.dialog.downloadCurrentPage) : range || summaryLabel(t.dialog.downloadRange), nameStyle === 'simple' ? summaryLabel(t.dialog.downloadNamesSimple) : summaryLabel(t.dialog.downloadNamesStructured)]
@@ -271,21 +271,21 @@ export function DownloadDialog({ props }: { props?: Record<string, unknown> } = 
         <>
           <b>{t.dialog.downloadFiles(files, format.label)}</b>
           {zipped ? ` ${t.dialog.downloadInZip}` : ''}
-          {pixels && !mixed ? ` · ${pixels.width} × ${pixels.height}` : ''}
+          {pixels && !mixed ? `, ${pixels.width} × ${pixels.height}` : ''}
           {totalBytes !== undefined ? (
             <>
-              {' · '}
+              {', '}
               <b>≈ {formatBytes(totalBytes)}</b>
             </>
           ) : null}
-          {saved > 1024 ? <span className={dl.saved}> · {t.dialog.downloadSaved(formatBytes(saved))}</span> : null}
+          {saved > 1024 ? <span className={dl.saved}>, {t.dialog.downloadSaved(formatBytes(saved))}</span> : null}
         </>
       )
     }
     if (format.mime === 'application/pdf') {
       return (
         <>
-          <b>1 PDF</b> · {t.dialog.downloadPdfSummary(files, printing && !folded && (print.bleedMm > 0 || print.cropMarks))}
+          <b>1 PDF</b>, {t.dialog.downloadPdfSummary(files, printing && !folded && (print.bleedMm > 0 || print.cropMarks))}
         </>
       )
     }

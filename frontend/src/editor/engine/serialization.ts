@@ -8,7 +8,7 @@
  *
  * Document object types (lower-case Fabric class names plus Doory's own):
  *
- *   textbox · itext · rect · ellipse · circle · triangle · polygon · polyline · path · image · group
+ *   textbox, itext, rect, ellipse, circle, triangle, polygon, polyline, path, image, group
  *   doryline (line / arrow with optional arrow heads)
  *
  * Doory-specific props (all optional) are listed in EXTRA_PROPS below and typed in

@@ -219,7 +219,7 @@ export function VideoStockTab({ close, service, info }: PanelProps & { service: 
         <p className={drawer.attribution} data-testid="stock-video-attribution">
           {credited.map((p, index) => (
             <span key={p.name}>
-              {index > 0 ? ' · ' : null}
+              {index > 0 ? ', ' : null}
               <a href={p.url} target="_blank" rel="noopener noreferrer">
                 {p.attribution}
               </a>

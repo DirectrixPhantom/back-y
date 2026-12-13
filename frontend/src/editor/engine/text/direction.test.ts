@@ -6,7 +6,7 @@ describe('text direction', () => {
     expect(detectDirection('مرحبا Doory')).toBe('rtl')
     expect(detectDirection('Doory مرحبا')).toBe('ltr')
     expect(detectDirection('שלום')).toBe('rtl')
-    expect(detectDirection('2027 — مرحبا')).toBe('rtl')
+    expect(detectDirection('2027, مرحبا')).toBe('rtl')
     expect(detectDirection('বাংলা')).toBe('ltr')
     expect(detectDirection('2027 !')).toBeNull()
     expect(detectDirection('')).toBeNull()

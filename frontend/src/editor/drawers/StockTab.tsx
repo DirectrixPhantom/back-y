@@ -206,7 +206,7 @@ export function StockTab({ close, onPick }: PanelProps & { onPick?: (ref: AssetR
         <p className={styles.attribution} data-testid="stock-attribution">
           {credited.map((p, index) => (
             <span key={p.name}>
-              {index > 0 ? ' · ' : null}
+              {index > 0 ? ', ' : null}
               <a href={p.url} target="_blank" rel="noopener noreferrer">
                 {p.attribution}
               </a>

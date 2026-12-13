@@ -20,9 +20,9 @@ export function AssetCard({ asset, onEdit, onDelete }: AssetCardProps) {
           {asset.name}
         </p>
         <p className={styles.meta}>
-          {asset.width && asset.height ? `${asset.width} × ${asset.height} · ` : ''}
+          {asset.width && asset.height ? `${asset.width} × ${asset.height}, ` : ''}
           {formatBytes(asset.size)}
-          {asset.kind === 'svg' ? ' · SVG' : ''}
+          {asset.kind === 'svg' ? ', SVG' : ''}
         </p>
         {asset.tags.length > 0 ? (
           <ul className={styles.tags} aria-label={msg("Tags")}>

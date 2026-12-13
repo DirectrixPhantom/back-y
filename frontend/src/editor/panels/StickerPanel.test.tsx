@@ -129,7 +129,7 @@ describe('StickerPanel packs', () => {
     await chooseKind('icon')
     const cells = await screen.findAllByTestId('sticker-cell')
     expect(cells[0]).toHaveAccessibleName(t.stickers.addOfPack('Heart', 'Tabler Outline'))
-    expect(cells[0]).toHaveAttribute('title', 'Heart · Tabler Outline')
+    expect(cells[0]).toHaveAttribute('title', 'Heart, Tabler Outline')
     expect(cells[1].textContent).toBe('Bootstrap Icons Fill')
     await userEvent.click(screen.getByTestId('sticker-pack-tabler-outline'))
     await waitFor(() => expect(screen.getAllByTestId('sticker-cell')).toHaveLength(1))

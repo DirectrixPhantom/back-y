@@ -19,7 +19,7 @@ export function MoreSettings({ open, onToggle, summary, children }: MoreSettings
       <button type="button" className={styles.disclosure} aria-expanded={open} aria-controls={id} onClick={onToggle}>
         <ChevronRight size={16} aria-hidden="true" className={styles.chevron} />
         <span className={styles.disclosureTitle}>{t.dialog.downloadMoreSettings}</span>
-        <span className={styles.disclosureSummary}>· {summary}</span>
+        <span className={styles.disclosureSummary}>{summary}</span>
       </button>
       {open ? (
         <div id={id} className={styles.settings}>

@@ -50,10 +50,10 @@ function TrackCard({ track, pages, open, readOnly, onToggle }: { track: AudioTra
         <button type="button" className={styles.cardTitle} aria-expanded={open} aria-controls={bodyId} title={open ? t.audio.tracks.collapse(name) : t.audio.tracks.expand(name)} onClick={onToggle} data-testid="audio-track-toggle">
           <span className={styles.cardName}>{name}</span>
           <span className={styles.cardMeta}>
-            {t.audio.tracks.kinds[track.kind]} · <span data-gone={gone || undefined}>{scopeLabel(track, pages.map((p) => p.id))}</span> · {formatSeconds(trimmedLengthMs(track))}
+            {t.audio.tracks.kinds[track.kind]}, <span data-gone={gone || undefined}>{scopeLabel(track, pages.map((p) => p.id))}</span>, {formatSeconds(trimmedLengthMs(track))}
             {track.credit?.required ? (
               <>
-                {' · '}
+                {', '}
                 <span className={styles.creditFlag} title={t.audio.credits.neededHint(track.credit.license)} data-testid="audio-track-credit">
                   {t.audio.credits.needed}
                 </span>

@@ -205,7 +205,7 @@ test('a design of three sizes prints with bleed and crop marks: every page has i
   const dialog = await openDialog(page)
   await dialog.getByRole('radio', { name: /Print-quality PDF/ }).check()
   await dialog.getByRole('radio', { name: /Standard print/ }).check()
-  await expect(dialog.getByTestId('print-summary')).toHaveText('3 pages · 3 sizes: 1080×1080, A4, 400×300')
+  await expect(dialog.getByTestId('print-summary')).toHaveText('3 pages, 3 sizes: 1080×1080, A4, 400×300')
 
   const pending = page.waitForEvent('download', { timeout: 120_000 })
   await dialog.getByRole('button', { name: 'Download', exact: true }).click()
@@ -336,7 +336,7 @@ test('a range of pages prints only those pages, each at its own size', async ({ 
   await dialog.getByRole('button', { name: /More settings/ }).click()
   await dialog.getByRole('radio', { name: 'Select pages' }).check()
   await dialog.getByRole('textbox', { name: 'Select pages' }).fill('2-3')
-  await expect(dialog.getByTestId('print-summary')).toHaveText('2 pages · 2 sizes: A4, 400×300')
+  await expect(dialog.getByTestId('print-summary')).toHaveText('2 pages, 2 sizes: A4, 400×300')
   const pending = page.waitForEvent('download', { timeout: 120_000 })
   await dialog.getByRole('button', { name: 'Download', exact: true }).click()
   const pdf = readPdf(readFileSync(((await (await pending).path()) as string)))

@@ -2,7 +2,7 @@
 
 After `AUTH_LOCKOUT_MAX_ATTEMPTS` failed password checks for one account inside
 `AUTH_LOCKOUT_WINDOW_SECONDS`, further attempts are refused with HTTP 429 until the window passes.
-State lives in the cache under a keyed hash of the email — the address itself is never stored.
+State lives in the cache under a keyed hash of the email, the address itself is never stored.
 Run a cache shared by all workers (see `CACHE_URL`) so the counter is global.
 """
 

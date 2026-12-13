@@ -92,7 +92,7 @@ test('the production policy allows what the engine needs and nothing more', asyn
 })
 
 test.describe('background removal under the production CSP', () => {
-  test.skip(!model.installed, `Install the model first: (cd backend && python manage.py sync_models) — expected ${model.file}`)
+  test.skip(!model.installed, `Install the model first: (cd backend && python manage.py sync_models), expected ${model.file}`)
 
   for (const scene of ['product', 'portrait', 'animal'] as const) {
     test(`removes the background of a synthetic ${scene} photo`, async ({ page }) => {

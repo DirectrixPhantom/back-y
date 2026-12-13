@@ -34,8 +34,8 @@ export function UploadItemRow({ item, action }: { item: UploadItem; action: Reac
           {title}
         </div>
         <div className={styles.itemMeta}>
-          {item.file.name} · {formatBytes(item.file.size)}
-          {item.status !== 'error' ? ` · ${describeStyle(item)}` : ''}
+          {item.file.name}, {formatBytes(item.file.size)}
+          {item.status !== 'error' ? `, ${describeStyle(item)}` : ''}
         </div>
         {item.status === 'uploading' ? (
           <div className={styles.progress} role="progressbar" aria-label={item.file.name} aria-valuemin={0} aria-valuemax={100} aria-valuenow={percent}>

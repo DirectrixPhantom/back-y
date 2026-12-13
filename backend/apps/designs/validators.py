@@ -232,7 +232,7 @@ def _check_structure(doc: object) -> DocumentInfo:
         if not isinstance(page.get("id"), str) or not page["id"]:
             raise InvalidDocument(f"Page {index + 1} needs a string `id`.")
         # Pages are looked up by id (first match wins), so a repeated id would make
-        # page references — including audio scope.pageId — ambiguous. Tracked like the
+        # page references, including audio scope.pageId, ambiguous. Tracked like the
         # unique audio track ids in _check_audio_track.
         if page["id"] in seen_page_ids:
             raise InvalidDocument(f"Page {index + 1} `id` must be unique.")

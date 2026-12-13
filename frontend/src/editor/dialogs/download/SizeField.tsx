@@ -25,7 +25,7 @@ export function SizeField({ value, onChange, pixels, mixed, clamped, extra }: Si
     <section className={styles.section}>
       <h3 className={styles.label}>
         {t.dialog.downloadScale}
-        <small data-testid="download-size">{pixels ? `${mixed ? t.dialog.downloadEachSize : t.dialog.downloadPixels(pixels.width, pixels.height)}${clamped ? ` · ${t.dialog.downloadClamped}` : ''}` : ''}</small>
+        <small data-testid="download-size">{pixels ? `${mixed ? t.dialog.downloadEachSize : t.dialog.downloadPixels(pixels.width, pixels.height)}${clamped ? `, ${t.dialog.downloadClamped}` : ''}` : ''}</small>
       </h3>
       <div className={styles.sizeRow}>
         <input className={styles.sizeInput} value={value} aria-label={t.dialog.downloadSize} aria-invalid={!pixels} aria-describedby={!pixels ? errorId : undefined} spellCheck={false} onChange={(e) => onChange(e.target.value)} />

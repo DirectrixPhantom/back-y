@@ -114,17 +114,17 @@ describe('the sizes of the chosen pages', () => {
       { width: 1080, height: 1080 },
     ]
     expect(summarizeSizes(sizes, 'px')).toEqual({ pages: 3, sizes: ['1080×1080', 'A4'], more: 0 })
-    expect(describeSizes(sizes, 'px')).toBe('3 pages · 2 sizes: 1080×1080, A4')
+    expect(describeSizes(sizes, 'px')).toBe('3 pages, 2 sizes: 1080×1080, A4')
   })
 
   it('uses the singular', () => {
-    expect(describeSizes([{ width: 1080, height: 1080 }], 'px')).toBe('1 page · 1 size: 1080×1080')
+    expect(describeSizes([{ width: 1080, height: 1080 }], 'px')).toBe('1 page, 1 size: 1080×1080')
   })
 
   it('does not list more than four sizes', () => {
     const sizes = [100, 200, 300, 400, 500, 600].map((width) => ({ width, height: 100 }))
     expect(summarizeSizes(sizes, 'px')).toMatchObject({ pages: 6, more: 2 })
-    expect(describeSizes(sizes, 'px')).toBe('6 pages · 6 sizes: 100×100, 200×100, 300×100, 400×100 and 2 more')
+    expect(describeSizes(sizes, 'px')).toBe('6 pages, 6 sizes: 100×100, 200×100, 300×100, 400×100 and 2 more')
   })
 
   it('says so when no page is chosen', () => {

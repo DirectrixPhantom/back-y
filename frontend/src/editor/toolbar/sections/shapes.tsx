@@ -132,7 +132,7 @@ export function ShapeSection() {
 }
 
 const HEADS: { id: ArrowHead; label: string; glyph: string }[] = [
-  { id: 'none', label: t.tools.headNone, glyph: '—' },
+  { id: 'none', label: t.tools.headNone, glyph: '─' },
   { id: 'triangle', label: t.tools.headTriangle, glyph: '▶' },
   { id: 'open', label: t.tools.headOpen, glyph: '›' },
   { id: 'circle', label: t.tools.headCircle, glyph: '●' },

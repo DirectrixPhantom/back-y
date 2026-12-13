@@ -1,4 +1,4 @@
-"""`/stock/` — search and import photos from the configured providers (Unsplash, Pexels, Pixabay).
+"""`/stock/`, search and import photos from the configured providers (Unsplash, Pexels, Pixabay).
 
 Searches are cached per provider (its own cache time), with a stale copy kept twice as long that is served,
 marked `stale`, when the provider fails or is over its limit. A short lock makes a burst of identical

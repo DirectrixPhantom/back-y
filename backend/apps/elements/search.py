@@ -48,7 +48,7 @@ def search_name(name: str) -> str:
 
 
 def search_tags(tags: Iterable[object]) -> str:
-    """` tag one  tag two ` — every tag folded, the whole string padded so ` tag ` matches whole tags."""
+    """` tag one  tag two `, every tag folded, the whole string padded so ` tag ` matches whole tags."""
     folded = [fold(str(tag)) for tag in tags]
     folded = [tag for tag in dict.fromkeys(folded) if tag]
     return f" {' '.join(folded)} " if folded else ""

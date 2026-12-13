@@ -1,4 +1,4 @@
-"""`/stock/audio/` — search Freesound, listen to a preview and copy a sound into the user's uploads.
+"""`/stock/audio/`, search Freesound, listen to a preview and copy a sound into the user's uploads.
 
 Searches are cached like stock photos (fresh, then a stale copy served when Freesound fails). A preview is
 fetched by the server, so the page never talks to Freesound and its media policy stays `'self'`.

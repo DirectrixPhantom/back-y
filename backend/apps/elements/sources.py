@@ -82,7 +82,7 @@ class PackSource(Protocol):
 
 
 def glob_regex(pattern: str) -> re.Pattern[str]:
-    """`*` (not across `/`), `**` (across `/`) and `?` — anchored at both ends."""
+    """`*` (not across `/`), `**` (across `/`) and `?`, anchored at both ends."""
     out, i = [], 0
     while i < len(pattern):
         if pattern.startswith("**/", i):

@@ -69,7 +69,7 @@ describe('brand page: your fonts', () => {
     renderApp('/dashboard/brand', { user: makeUser(), handlers: [mine([family('Brand Sans', 'f1', [[400, 'normal'], [700, 'italic']]), family('Zine Serif', 'f2')])] })
     const cards = await screen.findAllByTestId('your-font')
     expect(cards.map((c) => c.getAttribute('data-family'))).toEqual(['Brand Sans', 'Zine Serif'])
-    expect(cards[0]).toHaveTextContent('2 styles: Regular · Bold Italic')
+    expect(cards[0]).toHaveTextContent('2 styles: Regular, Bold Italic')
     expect(screen.getByRole('heading', { name: 'Your fonts' })).toBeInTheDocument()
   })
 

@@ -49,7 +49,7 @@ for (const element of ['shortcuts', 'context menu', 'edit menu', 'download'] as 
         if (locale === 'de') await expect(surface.getByRole('button', { name: /Weitere Einstellungen/ })).toContainText('Alle Seiten')
         const graphic = surface.locator('[data-purpose="graphic"]')
         await expect(graphic).toContainText(locale === 'de' ? 'Grafik mit Transparenz' : 'Graphic with transparency')
-        await expect(graphic).toContainText(locale === 'de' ? 'PNG · ohne Hintergrund' : 'PNG · no background')
+        await expect(graphic).toContainText(locale === 'de' ? 'PNG, ohne Hintergrund' : 'PNG, no background')
         await expect(graphic).toHaveAttribute('aria-pressed', 'true')
       }
       expect(await mounted!.evaluate(element => element.isConnected)).toBe(true)
@@ -156,7 +156,7 @@ test('keeps folded-PDF choices across languages and downloads a German right-bou
     await expect(dialog.getByLabel(german ? 'Seiten pro Falzlage' : 'Pages per signature')).toHaveValue('8')
     await expect(dialog.getByLabel(german ? 'Druckbogenseiten im PDF' : 'PDF sheet sides')).toHaveValue('back')
     await expect(dialog.getByTestId('fold-preview')).toContainText(german ? 'Druckbogen 1, Rückseite: Leerseite | Seite 2' : 'Sheet 1, back: Blank | Page 2')
-    await expect(dialog.getByTestId('fold-preview')).toContainText(german ? '5 Seiten · 2 Druckbögen · 3 Leerseiten' : '5 pages · 2 sheets · 3 blanks')
+    await expect(dialog.getByTestId('fold-preview')).toContainText(german ? '5 Seiten, 2 Druckbögen, 3 Leerseiten' : '5 pages, 2 sheets, 3 blanks')
     expect(await mounted!.evaluate(element => element.isConnected)).toBe(true)
     expect(await getDoc(page)).toEqual(before)
   }

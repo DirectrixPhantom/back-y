@@ -86,8 +86,8 @@ export function VersionsDialog() {
                 <span className={styles.versionText}>
                   <strong>{v.label}</strong>
                   <small>
-                    {when(v.created_at)} · {t.versions.pages(v.page_count)}
-                    {v.is_auto ? ` · ${t.versions.auto}` : ''}
+                    {when(v.created_at)}, {t.versions.pages(v.page_count)}
+                    {v.is_auto ? `, ${t.versions.auto}` : ''}
                   </small>
                 </span>
                 {confirm === v.id ? (

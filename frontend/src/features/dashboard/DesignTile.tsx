@@ -20,7 +20,7 @@ export function DesignTile({ design }: { design: DesignSummary }) {
         {design.starred ? <Star size={14} fill="currentColor" className={styles.star} aria-label={msg("Starred")} /> : null}
       </span>
       <span className={styles.meta}>
-        {designKind(design, catalogue)} · {formatRelative(design.updated_at)}
+        {designKind(design, catalogue)}, {formatRelative(design.updated_at)}
       </span>
     </Link>
   )

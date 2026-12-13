@@ -297,7 +297,7 @@ export function AudioList({ pageId, readOnly }: { pageId: string; readOnly: bool
           <li key={track.id} className={styles.listItem} data-muted={track.muted || undefined}>
             <span className={styles.listName}>{name}</span>
             <span className={styles.listMeta}>
-              {scopeLabel(track, pages)} · {formatTime(Math.max(0, startMs), true)} {msg('to')} {formatTime(Math.min(endMs, scopeEndMs), true)}
+              {scopeLabel(track, pages)}, {formatTime(Math.max(0, startMs), true)} {msg('to')} {formatTime(Math.min(endMs, scopeEndMs), true)}
             </span>
             {readOnly ? null : (
               <button type="button" className={styles.switch} aria-pressed={track.muted} aria-label={track.muted ? t.audio.tracks.unmute(name) : t.audio.tracks.mute(name)} onClick={() => editor.audio.setMuted(track.id, !track.muted)}>

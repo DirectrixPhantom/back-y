@@ -48,13 +48,13 @@ export function PresenceStack() {
   const shown = list.slice(0, VISIBLE)
   const rest = list.slice(VISIBLE)
   const toggle = (peer: Peer): void => session.presence.follow(peer.clientId)
-  const items: MenuItem[] = rest.map((peer) => ({ id: String(peer.clientId), label: `${peer.name} · ${roleLabel(peer)}`, checked: following === peer.clientId || undefined, onSelect: () => toggle(peer) }))
+  const items: MenuItem[] = rest.map((peer) => ({ id: String(peer.clientId), label: `${peer.name}, ${roleLabel(peer)}`, checked: following === peer.clientId || undefined, onSelect: () => toggle(peer) }))
 
   return (
     <div className={styles.stack} role="group" aria-label={t.collab.presence.stackLabel(list.map((p) => p.name).join(', '))} data-testid="presence-stack">
       {shown.map((peer) => {
         const on = following === peer.clientId
-        const label = `${peer.name} · ${roleLabel(peer)}${peer.idle ? ` · ${t.collab.presence.idle}` : ''}`
+        const label = `${peer.name}, ${roleLabel(peer)}${peer.idle ? `, ${t.collab.presence.idle}` : ''}`
         return (
           <Tooltip key={peer.userId} label={label}>
             <button

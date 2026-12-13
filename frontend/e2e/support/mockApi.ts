@@ -111,7 +111,7 @@ export function makeUser(overrides: Partial<MockUser> = {}): MockUser {
 }
 
 export function seedDesigns(): MockDesign[] {
-  const titles = ['Summer launch post', 'Team offsite slides', 'Spring sale poster', 'Podcast cover', 'Birthday invitation', 'Quarterly report', 'Logo concepts', 'Newsletter header', 'Conference badge', 'Menu — brunch']
+  const titles = ['Summer launch post', 'Team offsite slides', 'Spring sale poster', 'Podcast cover', 'Birthday invitation', 'Quarterly report', 'Logo concepts', 'Newsletter header', 'Conference badge', 'Menu, brunch']
   const sizes: Array<[number, number, string]> = [[1080, 1080, 'instagram-post'], [1920, 1080, 'presentation'], [1728, 2304, 'poster'], [1080, 1080, 'instagram-post'], [480, 672, 'invitation'], [794, 1123, 'a4'], [500, 500, 'logo'], [1500, 500, 'x-header'], [336, 192, 'business-card'], [816, 1056, 'letter']]
   return titles.map((title, index) => {
     const [width, height, preset] = sizes[index]
@@ -147,7 +147,7 @@ export function seedTemplates(): MockTemplate[] {
     ['Quarterly review', 1, 1920, 1080, 'landscape'],
     ['Event poster', 2, 1728, 2304, 'portrait'],
     ['Wedding invitation', 2, 480, 672, 'portrait'],
-    ['Story — new arrival', 0, 1080, 1920, 'portrait'],
+    ['Story, new arrival', 0, 1080, 1920, 'portrait'],
     ['Podcast episode', 0, 1080, 1080, 'square'],
   ]
   return entries.map(([title, cat, width, height, orientation], index) => ({

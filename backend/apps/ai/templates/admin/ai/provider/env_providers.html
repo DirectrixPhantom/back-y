@@ -26,7 +26,7 @@
         <td class="py-2 pr-4">{{ row.provider.style }}</td>
         <td class="py-2 pr-4">{{ row.tasks }}</td>
         <td class="py-2 pr-4">{{ row.models }}</td>
-        <td class="py-2 pr-4">{{ row.provider.daily_quota|default:"—" }}</td>
+        <td class="py-2 pr-4">{{ row.provider.daily_quota|default:"-" }}</td>
         <td class="py-2 text-right">
           <form method="post" action="{{ row.test_url }}" class="inline">
             {% csrf_token %}

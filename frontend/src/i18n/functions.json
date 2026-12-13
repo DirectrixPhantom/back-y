@@ -32,7 +32,7 @@
     "file": "editor/animation/strings.ts"
   },
   "animation.timeline.chip": {
-    "source": "(slot: string, preset: string, start: string, end: string): string => `${slot} · ${preset} · ${start} to ${end}`",
+    "source": "(slot: string, preset: string, start: string, end: string): string => `${slot}, ${preset}, ${start} to ${end}`",
     "file": "editor/animation/strings.ts"
   },
   "animation.timeline.lane": {
@@ -132,7 +132,7 @@
     "file": "editor/audio/strings.ts"
   },
   "audio.freesound.creditHint": {
-    "source": "(license: string) => `${license} · credit needed when you publish`",
+    "source": "(license: string) => `${license}, credit needed when you publish`",
     "file": "editor/audio/strings.ts"
   },
   "audio.freesound.open": {
@@ -152,7 +152,7 @@
     "file": "editor/audio/strings.ts"
   },
   "audio.library.details": {
-    "source": "(bpm: number | undefined, seconds: string, loop: boolean) => [bpm ? `${bpm} BPM` : '', seconds, loop ? 'loops' : ''].filter(Boolean).join(' · ')",
+    "source": "(bpm: number | undefined, seconds: string, loop: boolean) => [bpm ? `${bpm} BPM` : '', seconds, loop ? 'loops' : ''].filter(Boolean).join(', ')",
     "file": "editor/audio/strings.ts"
   },
   "audio.library.pause": {
@@ -220,7 +220,7 @@
     "file": "editor/audio/strings.ts"
   },
   "audio.tracks.pageOption": {
-    "source": "(n: number, name?: string) => (name ? `Page ${n} · ${name}` : `Page ${n}`)",
+    "source": "(n: number, name?: string) => (name ? `Page ${n}, ${name}` : `Page ${n}`)",
     "file": "editor/audio/strings.ts"
   },
   "audio.tracks.pause": {
@@ -332,7 +332,7 @@
     "file": "editor/strings.ts"
   },
   "brand.palette": {
-    "source": "(name: string) => `Brand colors · ${name}`",
+    "source": "(name: string) => `Brand colors, ${name}`",
     "file": "editor/strings.ts"
   },
   "brand.removeColor": {
@@ -516,11 +516,11 @@
     "file": "editor/collab/strings.ts"
   },
   "collab.status.live": {
-    "source": "(n: number): string => (n > 1 ? `Live · ${people(n)}` : 'Live')",
+    "source": "(n: number): string => (n > 1 ? `Live, ${people(n)}` : 'Live')",
     "file": "editor/collab/strings.ts"
   },
   "collab.status.viewing": {
-    "source": "(n: number): string => (n > 1 ? `Watching live · ${people(n)}` : 'Watching live')",
+    "source": "(n: number): string => (n > 1 ? `Watching live, ${people(n)}` : 'Watching live')",
     "file": "editor/collab/strings.ts"
   },
   "comments.announce.opened": {
@@ -632,7 +632,7 @@
     "file": "editor/strings.ts"
   },
   "dialog.downloadPdfSummary": {
-    "source": "(pages: number, print: boolean) => `${pages} ${pages === 1 ? 'page' : 'pages'} · ${print ? 'print' : 'screen'}`",
+    "source": "(pages: number, print: boolean) => `${pages} ${pages === 1 ? 'page' : 'pages'}, ${print ? 'print' : 'screen'}`",
     "file": "editor/strings.ts"
   },
   "dialog.downloadPerPageSize": {
@@ -644,7 +644,7 @@
     "file": "editor/strings.ts"
   },
   "dialog.downloadPresetHint": {
-    "source": "(format: string, width: number, height: number) => `${format} · ${width} × ${height}`",
+    "source": "(format: string, width: number, height: number) => `${format}, ${width} × ${height}`",
     "file": "editor/strings.ts"
   },
   "dialog.downloadPreviewWith": {
@@ -652,7 +652,7 @@
     "file": "editor/strings.ts"
   },
   "dialog.downloadPurposes.webHint": {
-    "source": "(format: string) => `${format} · 2× for sharp screens`",
+    "source": "(format: string) => `${format}, 2× for sharp screens`",
     "file": "editor/strings.ts"
   },
   "dialog.downloadSaved": {
@@ -896,7 +896,7 @@
     "file": "editor/dialogs/print/strings.ts"
   },
   "print.fold.selectedSides": {
-    "source": "(side: string) => ` · ${side} sides selected`",
+    "source": "(side: string) => `, ${side} sides selected`",
     "file": "editor/dialogs/print/strings.ts"
   },
   "print.fold.sheetNote": {
@@ -908,7 +908,7 @@
     "file": "editor/dialogs/print/strings.ts"
   },
   "print.fold.summary": {
-    "source": "(pages: number, sheets: number, blanks: number) => `${pages} ${plural(pages, 'page', 'pages')} · ${sheets} ${plural(sheets, 'sheet', 'sheets')} · ${blanks} ${plural(blanks, 'blank', 'blanks')}`",
+    "source": "(pages: number, sheets: number, blanks: number) => `${pages} ${plural(pages, 'page', 'pages')}, ${sheets} ${plural(sheets, 'sheet', 'sheets')}, ${blanks} ${plural(blanks, 'blank', 'blanks')}`",
     "file": "editor/dialogs/print/strings.ts"
   },
   "print.previewAlt": {
@@ -936,7 +936,7 @@
     "file": "editor/dialogs/print/strings.ts"
   },
   "print.summary": {
-    "source": "(pages: number, sizes: readonly string[], more: number) =>\n    `${pages} ${plural(pages, 'page', 'pages')} · ${sizes.length + more} ${plural(sizes.length + more, 'size', 'sizes')}: ${sizes.join(', ')}${more > 0 ? ` and ${more} more` : ''}`",
+    "source": "(pages: number, sizes: readonly string[], more: number) =>\n    `${pages} ${plural(pages, 'page', 'pages')}, ${sizes.length + more} ${plural(sizes.length + more, 'size', 'sizes')}: ${sizes.join(', ')}${more > 0 ? ` and ${more} more` : ''}`",
     "file": "editor/dialogs/print/strings.ts"
   },
   "share.expires": {
@@ -948,7 +948,7 @@
     "file": "editor/strings.ts"
   },
   "stickers.itemOf": {
-    "source": "(name: string, pack: string) => `${name} · ${pack}`",
+    "source": "(name: string, pack: string) => `${name}, ${pack}`",
     "file": "editor/strings.ts"
   },
   "stickers.items": {
@@ -1120,7 +1120,7 @@
     "file": "editor/dialogs/video/strings.ts"
   },
   "video.facts": {
-    "source": "(width: number, height: number, length: string, size: string) => `${width} × ${height} px · ${length} · ${size}`",
+    "source": "(width: number, height: number, length: string, size: string) => `${width} × ${height} px, ${length}, ${size}`",
     "file": "editor/dialogs/video/strings.ts"
   },
   "video.fpsOption": {
@@ -1160,7 +1160,7 @@
     "file": "editor/dialogs/video/strings.ts"
   },
   "video.summary": {
-    "source": "(length: string, frames: number, size: string) => `${length} · ${frames} ${plural(frames, 'frame', 'frames')} · about ${size}`",
+    "source": "(length: string, frames: number, size: string) => `${length}, ${frames} ${plural(frames, 'frame', 'frames')}, about ${size}`",
     "file": "editor/dialogs/video/strings.ts"
   },
   "video.tookSeconds": {

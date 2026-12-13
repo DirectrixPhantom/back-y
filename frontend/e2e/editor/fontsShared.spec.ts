@@ -96,7 +96,7 @@ test.describe('[layout] uploaded fonts in shared designs and on the dashboard', 
     await expect(dialog.getByText('2 fonts uploaded')).toBeVisible()
     await dialog.getByRole('button', { name: 'Done' }).click()
     const blocks = page.locator('[data-testid="your-font"][data-family="Doory Blocks"]')
-    await expect(blocks).toContainText('2 styles: Regular · Bold')
+    await expect(blocks).toContainText('2 styles: Regular, Bold')
 
     await page.getByRole('button', { name: 'Delete Doory Diamonds' }).click()
     await page.getByRole('alertdialog').getByRole('button', { name: 'Delete font' }).click()

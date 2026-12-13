@@ -14,7 +14,7 @@ export interface SystemFont {
   category: FontCategory
 }
 
-/** Fonts that exist on (nearly) every device — usable with no server and no download. */
+/** Fonts that exist on (nearly) every device, usable with no server and no download. */
 export const SYSTEM_FONTS: readonly SystemFont[] = [
   { family: 'Arial', category: 'sans-serif' },
   { family: 'Helvetica', category: 'sans-serif' },

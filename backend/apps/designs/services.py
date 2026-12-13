@@ -74,7 +74,7 @@ def _lock(design_id, owner, *, defer_document: bool = True) -> Design:
 
 def _check_design_limit(owner) -> None:
     """Must be called inside ``transaction.atomic()``. Locks the owner row so concurrent requests
-    serialise their count-then-insert sequence — same pattern used by ``assets.services.create_asset``.
+    serialise their count-then-insert sequence, same pattern used by ``assets.services.create_asset``.
     """
     get_user_model().objects.select_for_update().filter(pk=owner.pk).first()
     if Design.objects.filter(owner=owner).count() >= settings.MAX_DESIGNS_PER_USER:

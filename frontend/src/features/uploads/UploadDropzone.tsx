@@ -45,7 +45,7 @@ export function UploadDropzone({ queue, items, maxBytes }: UploadDropzoneProps) 
           <ImagePlus size={26} />
         </span>
         <p className={styles.title}>{msg("Drag and drop images here")}</p>
-        <p className={styles.hint}>{msg("PNG, JPG, WebP, GIF, AVIF or SVG · up to ")}{formatBytes(maxBytes)} {msg("each")}</p>
+        <p className={styles.hint}>{msg("PNG, JPG, WebP, GIF, AVIF or SVG, up to ")}{formatBytes(maxBytes)} {msg("each")}</p>
         <Button variant="secondary" onClick={() => input.current?.click()}>
           {msg("Choose files")}</Button>
         <input ref={input} type="file" multiple accept={ACCEPT_ATTRIBUTE} className={styles.input} onChange={onChange} aria-label={msg("Choose images to upload")} tabIndex={-1} />
@@ -66,7 +66,7 @@ export function UploadDropzone({ queue, items, maxBytes }: UploadDropzoneProps) 
                       {item.error}
                     </p>
                   ) : item.status === 'done' ? (
-                    <p className={styles.meta}>{msg("Uploaded · ")}{formatBytes(item.size)}</p>
+                    <p className={styles.meta}>{msg("Uploaded, ")}{formatBytes(item.size)}</p>
                   ) : (
                     <progress className={styles.progress} max={100} value={Math.round(item.progress * 100)} aria-label={`Uploading ${item.name}`} />
                   )}

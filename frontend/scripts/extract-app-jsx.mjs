@@ -20,7 +20,7 @@ for (const file of files) {
   const source = ts.createSourceFile(file, text, ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX)
   const edits = []
   function add(start, end, value, replacement) {
-    if (!/[a-zA-Z]/.test(value) || !value.trim() || /^[A-Z0-9 .·×/-]{1,8}$/.test(value.trim())) return
+    if (!/[a-zA-Z]/.test(value) || !value.trim() || /^[A-Z0-9 .×/-]{1,8}$/.test(value.trim())) return
     english[`app.${value}`] = value
     edits.push({ start, end, replacement })
   }

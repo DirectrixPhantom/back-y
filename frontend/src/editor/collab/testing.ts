@@ -50,7 +50,7 @@ export class Random {
       case 3:
         return Math.round(this.next() * 1e6) / 1e3
       case 4:
-        return this.pick(['', 'a', 'Grüße — 你好 🎨', 'x'.repeat(40), '#e11d48', 'Inter, sans-serif'])
+        return this.pick(['', 'a', 'Grüße, 你好 🎨', 'x'.repeat(40), '#e11d48', 'Inter, sans-serif'])
       case 5:
         return Array.from({ length: this.int(4) }, () => this.json(depth - 1))
       default: {

@@ -1,4 +1,4 @@
-"""Raster upload validation and thumbnailing. Content decides the type — never the filename."""
+"""Raster upload validation and thumbnailing. Content decides the type, never the filename."""
 
 from __future__ import annotations
 
@@ -92,7 +92,7 @@ def process_image_upload(file_obj, *, max_bytes: int, max_pixels: int = MAX_PIXE
         with decode_slot(width * height):
             probe.verify()  # structural check; the instance is unusable afterwards
             img = Image.open(BytesIO(data), formats=list(_FORMATS))
-            img.load()  # full decode — surfaces truncated / corrupt files
+            img.load()  # full decode, surfaces truncated / corrupt files
             return _normalise(img, fmt, data, width, height)
     except ImageError:
         raise

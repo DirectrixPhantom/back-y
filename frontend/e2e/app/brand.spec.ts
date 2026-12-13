@@ -45,7 +45,7 @@ test.describe('brand kits', () => {
     const card = page.locator('li').filter({ has: page.getByRole('heading', { name: 'Doory identity' }) })
     await expect(card.getByText('Default', { exact: true })).toBeVisible()
     await expect(card.getByRole('img')).toHaveCount(3)
-    await expect(card).toContainText('Plus Jakarta Sans · Inter · 1 logo')
+    await expect(card).toContainText('Plus Jakarta Sans, Inter, 1 logo')
     const [stored] = await api.list<Kit>('/brand-kits/')
     expect(stored!.colors.map((color) => color.hex)).toEqual(['#e11d48', '#1c1517', '#fecdd3'])
     expect(stored!.fonts).toEqual(expect.arrayContaining([{ role: 'heading', family: 'Plus Jakarta Sans' }, { role: 'body', family: 'Inter' }]))

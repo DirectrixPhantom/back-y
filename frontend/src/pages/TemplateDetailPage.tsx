@@ -87,7 +87,7 @@ export default function TemplateDetailPage() {
           {template.category ? <Badge tone="brand">{template.category.name}</Badge> : null}
           <h1 className={styles.title}>{template.title}</h1>
           <p className={styles.facts}>
-            {template.width} × {template.height} {msg("px · ")}{template.page_count} {template.page_count === 1 ? 'page' : 'pages'}
+            {template.width} × {template.height} {msg("px, ")}{template.page_count} {template.page_count === 1 ? 'page' : 'pages'}
           </p>
           {template.description ? <p className={styles.description}>{template.description}</p> : null}
           {template.tags.length > 0 ? (

@@ -10,7 +10,7 @@ export interface GoogleButtonProps {
   text?: GoogleButtonOptions['text']
 }
 
-/** Official Google button, rendered by Google's script — and only when the server has a client id. */
+/** Official Google button, rendered by Google's script, and only when the server has a client id. */
 export function GoogleButton({ onCredential, text = 'continue_with' }: GoogleButtonProps) {
   const { config } = useAuth()
   const clientId = config.google_client_id

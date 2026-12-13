@@ -35,7 +35,7 @@ export const videoStrings = {
   dither: 'Smooth gradients',
   ditherHint: 'Mixes colours so gradients have no bands. Makes the file larger.',
 
-  summary: (length: string, frames: number, size: string) => `${length} · ${frames} ${plural(frames, 'frame', 'frames')} · about ${size}`,
+  summary: (length: string, frames: number, size: string) => `${length}, ${frames} ${plural(frames, 'frame', 'frames')}, about ${size}`,
   summaryLength: 'Length',
   estimate: 'The size is an estimate.',
 
@@ -67,7 +67,7 @@ export const videoStrings = {
 
   readyVideo: 'Your video is ready',
   readyGif: 'Your GIF is ready',
-  facts: (width: number, height: number, length: string, size: string) => `${width} × ${height} px · ${length} · ${size}`,
+  facts: (width: number, height: number, length: string, size: string) => `${width} × ${height} px, ${length}, ${size}`,
   madeWith: (video: string, audio: string | null) => (video === 'GIF' ? 'GIF' : audio ? `${video} video, ${audio} sound` : `${video} video, no sound`),
   preview: 'Preview',
   previewVideo: 'Preview of the video',

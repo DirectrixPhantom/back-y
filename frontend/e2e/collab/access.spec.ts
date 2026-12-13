@@ -51,7 +51,7 @@ test('a signed-in visitor of a view link watches the design live and cannot chan
   await Promise.all([whenLive(owner.page), whenLive(cy.page)])
   expect(await status(cy.page)).toBe('read-only')
   expect(await readOnly(cy.page)).toBe(true)
-  await expect(cy.page.getByTestId('collab-status')).toContainText('Watching live · 2 people')
+  await expect(cy.page.getByTestId('collab-status')).toContainText('Watching live, 2 people')
 
   // Watching: the owner's edit and pointer arrive.
   await select(owner.page, [shape.id])

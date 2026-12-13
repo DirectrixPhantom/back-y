@@ -85,7 +85,7 @@ test('the room stores the design, and nothing is saved over REST while it is liv
   await saveNow(ada.page)
   const stored = (await call(ada.context, 'get', `/designs/${designId}/`)) as { document: { pages: { objects: { id: string; left: number }[] }[] } }
   expect(stored.document.pages[0].objects.find((o) => o.id === ids[0])?.left).toBe(215)
-  await expect(ada.page.getByTestId('collab-status')).toContainText('Live · 2 people')
+  await expect(ada.page.getByTestId('collab-status')).toContainText('Live, 2 people')
   await ada.context.close()
   await bo.context.close()
 })

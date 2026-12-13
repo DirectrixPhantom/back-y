@@ -1,4 +1,4 @@
-"""Every unsafe auth endpoint must reject requests without a valid CSRF token — anonymous ones included."""
+"""Every unsafe auth endpoint must reject requests without a valid CSRF token, anonymous ones included."""
 
 from __future__ import annotations
 

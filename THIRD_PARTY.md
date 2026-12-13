@@ -242,11 +242,11 @@ anyway.
 
 | Font | Source | Licence |
 |------|--------|---------|
-| Nunito (variable, upright and italic), the interface's body font, served to every visitor: woff2 files in the app bundle — `@fontsource-variable/nunito` | https://fontsource.org/fonts/nunito, Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito) | OFL-1.1 |
-| Fraunces (variable, weight and optical size, upright and italic), the interface's display font, the same way — `@fontsource-variable/fraunces` | https://fontsource.org/fonts/fraunces, Copyright 2020 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces) | OFL-1.1 |
-| Caveat (variable), the interface's handwriting font, the same way — `@fontsource-variable/caveat` | https://fontsource.org/fonts/caveat, Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat) | OFL-1.1 |
-| Inter (variable), the default body font of text in designs, the same way — `@fontsource-variable/inter` | https://fontsource.org/fonts/inter, Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter) | OFL-1.1 |
-| Plus Jakarta Sans (variable), the default heading font of text in designs, the same way — `@fontsource-variable/plus-jakarta-sans` | https://fontsource.org/fonts/plus-jakarta-sans, Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans) | OFL-1.1 |
+| Nunito (variable, upright and italic), the interface's body font, served to every visitor: woff2 files in the app bundle: `@fontsource-variable/nunito` | https://fontsource.org/fonts/nunito, Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito) | OFL-1.1 |
+| Fraunces (variable, weight and optical size, upright and italic), the interface's display font, the same way: `@fontsource-variable/fraunces` | https://fontsource.org/fonts/fraunces, Copyright 2020 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces) | OFL-1.1 |
+| Caveat (variable), the interface's handwriting font, the same way: `@fontsource-variable/caveat` | https://fontsource.org/fonts/caveat, Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat) | OFL-1.1 |
+| Inter (variable), the default body font of text in designs, the same way: `@fontsource-variable/inter` | https://fontsource.org/fonts/inter, Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter) | OFL-1.1 |
+| Plus Jakarta Sans (variable), the default heading font of text in designs, the same way: `@fontsource-variable/plus-jakarta-sans` | https://fontsource.org/fonts/plus-jakarta-sans, Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans) | OFL-1.1 |
 | The editor's font catalogue: fonts fetched at run time by `manage.py sync_fonts` (never committed; stored under `MEDIA_ROOT/fonts/system/`; served unmodified to the browsers that open a design) | Fontsource npm packages `@fontsource/<id>` via jsDelivr, the 253 families of `backend/data/popular_fonts.json` | Each family keeps its own licence. Checked against the Fontsource API on 2026-10-09: 239 families OFL-1.1, 12 Apache-2.0 (Permanent Marker, Satisfy, Yellowtail, Rock Salt, Schoolbell, Roboto Slab, Chewy, Luckiest Guy, Special Elite, Just Another Hand, Homemade Apple, Walter Turncoat), 2 UFL-1.0 (see the decisions). `sync_fonts` accepts only OFL, SIL, Apache, UFL and Ubuntu families and records the licence on `FontFamily.license` |
 | Fonts the starter templates use (Anton, Archivo, Lora, Oswald, Pinyon Script, Playfair Display): fetched at build time by `npm run templates:build` into `frontend/node_modules/.cache/` (never committed) to measure and photograph the text; installed for users by `manage.py sync_fonts` | Fontsource npm packages `@fontsource/<id>` via jsDelivr | OFL-1.1 |
 | Fonts that users upload | The users | Their own; they are stored with the licence `user-supplied` (`apps/fonts/uploads.py`), never committed and not part of the catalogue |
@@ -349,20 +349,20 @@ The MIT, ISC and Apache-2.0 licences ask that the copyright notice travel with t
 package (npm), or the repository files listed above. The notices for the code and fonts
 served to browsers are in [NOTICE](NOTICE) and [licenses/bundled-licenses.txt](licenses/bundled-licenses.txt).
 
-- **Lucide** — Copyright (c) 2026 Lucide Icons and Contributors (ISC License). The icons derived from the Feather
+- **Lucide**: Copyright (c) 2026 Lucide Icons and Contributors (ISC License). The icons derived from the Feather
   project are Copyright (c) 2013-present Cole Bemis (The MIT License).
-- **Tabler Icons** — Copyright (c) 2020-2026 Paweł Kuna (MIT License).
-- **Phosphor Icons** — Copyright (c) 2023 Phosphor Icons (MIT License).
-- **Bootstrap Icons** — Copyright (c) 2019-2024 The Bootstrap Authors (MIT License).
-- **Sign-in button logos** (`frontend/src/assets/sso-icons/`) — dashboard-icons, Copyright the homarr-labs
+- **Tabler Icons**: Copyright (c) 2020-2026 Paweł Kuna (MIT License).
+- **Phosphor Icons**: Copyright (c) 2023 Phosphor Icons (MIT License).
+- **Bootstrap Icons**: Copyright (c) 2019-2024 The Bootstrap Authors (MIT License).
+- **Sign-in button logos** (`frontend/src/assets/sso-icons/`): dashboard-icons, Copyright the homarr-labs
   dashboard-icons contributors (Apache License, Version 2.0); Keycloak, Authelia, Dex and Rauthy logos, Copyright
   their authors (Apache License, Version 2.0); Gitea logo, Copyright (c) 2016 The Gitea Authors (MIT License);
   GitLab logo, Copyright (c) 2011-present GitLab Inc. (MIT License). The logos are trademarks of their owners.
-- **Heroicons** — Copyright (c) Tailwind Labs, Inc. (MIT License).
-- **Material Symbols** — Copyright Google LLC, licensed under the Apache License, Version 2.0.
-- **Noto Emoji** — Copyright 2013 Google, Inc., licensed under the Apache License, Version 2.0.
-- **Fluent Emoji** — Copyright (c) Microsoft Corporation (MIT License).
-- **U²-Net** (background-removal weights) — by Xuebin Qin, Zichen Zhang, Chenyang Huang, Masood Dehghan, Osmar R.
+- **Heroicons**: Copyright (c) Tailwind Labs, Inc. (MIT License).
+- **Material Symbols**: Copyright Google LLC, licensed under the Apache License, Version 2.0.
+- **Noto Emoji**: Copyright 2013 Google, Inc., licensed under the Apache License, Version 2.0.
+- **Fluent Emoji**: Copyright (c) Microsoft Corporation (MIT License).
+- **U²-Net** (background-removal weights): by Xuebin Qin, Zichen Zhang, Chenyang Huang, Masood Dehghan, Osmar R.
   Zaiane and Martin Jagersand, "U²-Net: Going Deeper with Nested U-Structure for Salient Object Detection", Pattern
   Recognition 106 (2020); licensed under the Apache License, Version 2.0
   (https://www.apache.org/licenses/LICENSE-2.0). The weights are not modified.

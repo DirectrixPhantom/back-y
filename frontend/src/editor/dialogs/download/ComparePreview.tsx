@@ -13,7 +13,7 @@ interface ComparePreviewProps {
   after: string | null
   size: { width: number; height: number }
   zoom: Zoom
-  /** The label over the file's side ("JPG 82 · 65 KB"). */
+  /** The label over the file's side ("JPG 82, 65 KB"). */
   tag: string | null
 }
 

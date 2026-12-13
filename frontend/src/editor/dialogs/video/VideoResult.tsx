@@ -28,7 +28,7 @@ export function VideoResult({ result, url }: VideoResultProps) {
         <h3>{gif ? p.readyGif : p.readyVideo}</h3>
       </div>
       <p className={styles.facts} data-testid="video-facts">
-        {p.facts(result.width, result.height, formatLength(result.durationMs), formatBytes(result.blob.size))} · {p.madeWith(result.video, result.audio)}
+        {p.facts(result.width, result.height, formatLength(result.durationMs), formatBytes(result.blob.size))}, {p.madeWith(result.video, result.audio)}
       </p>
       <div className={styles.stage}>
         {unplayable ? (

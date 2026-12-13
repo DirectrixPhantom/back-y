@@ -103,7 +103,7 @@ export interface Step {
 
 export const COLORS = ['#e11d48', '#2563eb', '#059669', '#d97706', '#7c3aed', '#0891b2', '#1c1517', '#ffffff'] as const
 const FONTS = ['Inter, sans-serif', 'Georgia, serif', 'Courier New, monospace', 'Arial Black, sans-serif'] as const
-const WORDS = ['Summer', 'sale', 'Grüße', '你好', '🎨', 'Doory', 'new', 'été', 'ünï', 'line\nbreak', '—', '50%'] as const
+const WORDS = ['Summer', 'sale', 'Grüße', '你好', '🎨', 'Doory', 'new', 'été', 'ünï', 'line\nbreak', '─', '50%'] as const
 const SHAPES = ['rect', 'ellipse', 'triangle', 'circle'] as const
 const MASKS = ['circle', 'rounded', 'triangle', 'diamond', 'hexagon', 'star', 'heart', 'blob', 'arch', 'cross'] as const
 const FILTER_TYPES = ['brightness', 'contrast', 'saturation', 'hue', 'blur', 'vignette', 'grayscale', 'sepia'] as const
@@ -226,7 +226,7 @@ export function makeSeedDoc(seed: number, prefix = 's'): DoryDocument {
       page.height = ph
     }
     if (r.int(3) === 0) page.name = `Page ${i + 1}`
-    if (r.int(4) === 0) page.notes = 'Speaker notes — grüße'
+    if (r.int(4) === 0) page.notes = 'Speaker notes, grüße'
     if (r.int(4) === 0) page.durationSec = 3 + r.int(10)
     pages.push(page)
   }
@@ -616,7 +616,7 @@ const catalogue: Record<OpKind, OpFn> = {
   },
   notes: (doc, s) => {
     const { page } = pageOf(doc, s.a)
-    const next = setPageNotes(doc, page.id, s.b % 4 === 0 ? '' : `Notes ${s.b} — ünï 🎨`)
+    const next = setPageNotes(doc, page.id, s.b % 4 === 0 ? '' : `Notes ${s.b}, ünï 🎨`)
     return next === doc ? null : { doc: next, label: 'Notes', key: `notes:${page.id}` }
   },
   duration: (doc, s) => {

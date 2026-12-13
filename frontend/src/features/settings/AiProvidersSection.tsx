@@ -131,7 +131,7 @@ export function AiProvidersSection() {
                   {provider.enabled ? null : <Badge tone="warning">{msg("Off")}</Badge>}
                 </p>
                 <p className={styles.hint}>
-                  {host(provider.base_url)} · {modelSummary(provider)}
+                  {host(provider.base_url)}, {modelSummary(provider)}
                 </p>
               </div>
               <div className={styles.rowActions}>

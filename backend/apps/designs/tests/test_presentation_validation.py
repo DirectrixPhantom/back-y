@@ -28,7 +28,7 @@ class TestNotes:
             "",
             "Say hello",
             "Line one\nLine two",
-            "Grüße 🎨 — notes with emoji and accents",
+            "Grüße 🎨, notes with emoji and accents",
             "x" * MAX_NOTES_LENGTH,
             "🎨" * MAX_NOTES_LENGTH,
             None,

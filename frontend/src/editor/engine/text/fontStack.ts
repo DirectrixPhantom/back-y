@@ -21,7 +21,7 @@ export function isGenericFamily(name: string): boolean {
   return GENERIC_NAMES.has(name.trim().toLowerCase())
 }
 
-/** `"Name", generic` — keeps text legible with a sensible fallback while the web font loads or fails. */
+/** `"Name", generic`, keeps text legible with a sensible fallback while the web font loads or fails. */
 export function fontStack(family: string, category: FontCategory | undefined): string {
   const name = primaryFamily(family)
   return `"${name.replace(/"/g, '')}", ${GENERIC[category ?? 'sans-serif']}`

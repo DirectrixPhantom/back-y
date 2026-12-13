@@ -1,5 +1,5 @@
 /**
- * Export format registry — the extension point for output formats (GIF, WebP, PPTX…).
+ * Export format registry, the extension point for output formats (GIF, WebP, PPTX…).
  *
  * A format receives the pages to export plus the user's options and returns files. Rendering helpers
  * (`renderPageToCanvas`, `renderPageToSvg`) always render from document JSON, never from the live

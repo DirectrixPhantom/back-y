@@ -53,7 +53,7 @@ function UploadRow({ item, used, canWrite, onAdd, onRemove }: { item: Item; used
         <div className={styles.rowTitle}>
           <span className={styles.rowName}>{item.ref.name}</span>
           <span className={styles.rowMeta}>
-            {[item.durationMs ? formatSeconds(item.durationMs) : '', formatBytes(item.size), used ? t.audio.uploads.inUse : ''].filter(Boolean).join(' · ')}
+            {[item.durationMs ? formatSeconds(item.durationMs) : '', formatBytes(item.size), used ? t.audio.uploads.inUse : ''].filter(Boolean).join(', ')}
           </span>
         </div>
         {preview.key === key && preview.error ? (

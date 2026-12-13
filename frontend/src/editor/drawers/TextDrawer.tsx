@@ -101,7 +101,7 @@ export function TextDrawer({ close }: PanelProps) {
         <button type="button" className={ed.presetBtn} data-testid="text-list-bullet" onClick={() => list('bullet')}>
           <span className={ed.presetLabel}>{t.drawers.bulleted}</span>
           <span className={styles.listGlyph} aria-hidden="true">
-            • — • — • —
+            • ─ • ─ • ─
           </span>
         </button>
         <button type="button" className={ed.presetBtn} data-testid="text-list-number" onClick={() => list('number')}>

@@ -229,7 +229,7 @@ class TemplateAdmin(ModelAdmin):
     @display(description=_("Current thumbnail"))
     def preview_large(self, obj: Template):
         if not obj.thumbnail:
-            return "—"
+            return "-"
         return format_html(
             '<img src="{}" alt="" style="max-width:20rem;max-height:20rem;border-radius:0.5rem">',
             obj.thumbnail.url,
@@ -237,19 +237,19 @@ class TemplateAdmin(ModelAdmin):
 
     @display(description=_("Size (px)"), ordering="width")
     def size(self, obj: Template) -> str:
-        return f"{obj.width} x {obj.height} · {obj.orientation}" if obj.width else "—"
+        return f"{obj.width} x {obj.height}, {obj.orientation}" if obj.width else "-"
 
     @display(description=_("Document (read-only)"))
     def document_json(self, obj: Template):
         if not obj.pk:
-            return "—"
+            return "-"
         text = json.dumps(
             Template.objects.only("document").get(pk=obj.pk).document, indent=2, ensure_ascii=False
         )
         note = ""
         if len(text) > DOCUMENT_PREVIEW_CHARS:
             text = text[:DOCUMENT_PREVIEW_CHARS]
-            note = format_html("<p><em>{}</em></p>", _("Preview truncated — the stored document is longer."))
+            note = format_html("<p><em>{}</em></p>", _("Preview truncated, the stored document is longer."))
         return format_html(
             '<pre style="max-height:28rem;overflow:auto;font-size:0.75rem;white-space:pre-wrap">{}</pre>{}',
             text,

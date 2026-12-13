@@ -12,7 +12,7 @@ async function violations(page: Page, scope?: string): Promise<string[]> {
   const { violations: found } = await builder.analyze()
   return found
     .filter((violation) => violation.impact === 'serious' || violation.impact === 'critical')
-    .map((violation) => `${violation.id} (${violation.impact}): ${violation.nodes.map((node) => node.target.join(' ')).slice(0, 4).join(' | ')} — ${violation.help}`)
+    .map((violation) => `${violation.id} (${violation.impact}): ${violation.nodes.map((node) => node.target.join(' ')).slice(0, 4).join(' | ')}, ${violation.help}`)
 }
 
 let owner: Account

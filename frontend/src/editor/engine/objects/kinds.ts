@@ -1,5 +1,5 @@
 /**
- * Object kind registry — the extension point for new object types (QR code, chart, table, …).
+ * Object kind registry, the extension point for new object types (QR code, chart, table, …).
  *
  * A kind classifies serialised/live objects (`matches`), declares the extra props it needs persisted
  * and may hook the (de)serialisation pipeline:
