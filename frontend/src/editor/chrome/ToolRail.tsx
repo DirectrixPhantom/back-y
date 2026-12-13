@@ -18,6 +18,7 @@ function RailEntry({ panel, open, onToggle }: { panel: PanelDefinition; open: bo
       title={panel.shortcut ? `${panel.label} (${panel.shortcut})` : panel.label}
       data-testid={`ed-add-entry-${panel.id}`}
       data-tool={panel.id}
+      data-big={panel.big || undefined}
       onPointerEnter={panel.preload}
       onFocus={panel.preload}
       onClick={(e) => {

@@ -105,3 +105,31 @@
   block-size: auto;
   inline-size: var(--spectrum-spacing-300);
 }
+
+/* Something Looks Bad: big, in the accent colour, pinned to the end of the rail. */
+.entry[data-big] {
+  width: 76px;
+  padding: var(--spectrum-spacing-200) 0;
+  border-radius: var(--spectrum-corner-radius-large-default);
+  background: var(--spectrum-accent-background-color-default);
+  color: var(--spectrum-white);
+  font-weight: var(--spectrum-bold-font-weight);
+  transition: background-color var(--duration-fast) var(--ease-out), transform var(--duration-fast) var(--ease-out);
+}
+.rail[data-orientation='vertical'] .entry[data-big] {
+  margin-top: auto;
+}
+.entry[data-big]:hover,
+.entry[data-big][aria-pressed='true'] {
+  background: var(--spectrum-accent-background-color-hover);
+  color: var(--spectrum-white);
+}
+.entry[data-big] .icon,
+.entry[data-big]:hover .icon,
+.entry[data-big][aria-pressed='true'] .icon {
+  background: none;
+  color: var(--spectrum-white);
+}
+.entry[data-big]:active {
+  transform: scale(0.96);
+}

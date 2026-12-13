@@ -1,5 +1,5 @@
 import { writableMetadata } from '@/i18n/metadata'
-import { S2Animation, S2Background, S2Image, S2Layers, S2MusicNote, S2Shapes, S2Text, S2Tools, S2UserGroup, S2ViewGrid } from 'lucide-react'
+import { S2Animation, S2Background, S2Help, S2Image, S2Layers, S2MusicNote, S2Shapes, S2Text, S2Tools, S2UserGroup, S2ViewGrid } from 'lucide-react'
 import { ImageDrawer } from '../drawers/ImageDrawer'
 import { TextDrawer } from '../drawers/TextDrawer'
 import { CommentsButtonIcon } from '../panels/CommentsButtonIcon'
@@ -14,10 +14,11 @@ import { LazyCommentPins } from '../workspace/CommentPinsLoader'
 
 const AnimatePanel = loadable(() => import('../panels/AnimatePanel').then((m) => m.AnimatePanel))
 const AudioPanel = loadable(() => import('../panels/AudioPanel').then((m) => m.AudioPanel))
+const CoachPanel = loadable(() => import('../panels/CoachPanel').then((m) => m.CoachPanel))
 const CommentsPanel = loadable(() => import('../panels/CommentsPanel').then((m) => m.CommentsPanel))
 
 /** Rail icons: Spectrum 2 workflow icons at 20 px. */
-const icon = (Glyph: typeof S2Text) => <Glyph size={20} aria-hidden="true" />
+const icon = (Glyph: typeof S2Text, size = 20) => <Glyph size={size} aria-hidden="true" />
 
 /**
  * BACK-Y's rail, in Jet's order: the Yacermino kit (Characters, Themes, All Parts), Layers and Tools, then a gap, then
@@ -35,6 +36,7 @@ export function registerBuiltinPanels(): void {
   registerPanel({ id: 'image', label: 'Custom Photos', icon: icon(S2Image), order: 12, placement: 'drawer', component: ImageDrawer, requires: editable })
   registerPanel(writableMetadata({ id: 'animate', get label() { return t.rail.animate }, get title() { return t.animation.panel.title }, icon: icon(S2Animation), order: 13, placement: 'sidebar', component: AnimatePanel, preload: AnimatePanel.preload, requires: editable }))
   registerPanel(writableMetadata({ id: 'audio', get label() { return t.rail.audio }, get title() { return t.audio.title }, icon: icon(S2MusicNote), order: 14, placement: 'sidebar', component: AudioPanel, preload: AudioPanel.preload, readOnly: true }))
+  registerPanel({ id: 'coach', label: 'Something Looks Bad', icon: icon(S2Help, 24), order: 80, placement: 'sidebar', component: CoachPanel, requires: editable, big: true })
   registerPanel(writableMetadata({
     id: 'comments',
     get label() { return t.rail.comments },

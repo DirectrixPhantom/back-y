@@ -41,6 +41,8 @@ export interface PanelDefinition {
   slot?: 'tools' | 'end'
   /** Space before this entry in the rail, to start a new group. */
   gapBefore?: boolean
+  /** A big accent entry pinned to the end of the rail (Something Looks Bad). */
+  big?: boolean
   /** Starts downloading the panel's code (lazy panels); its button calls it when it is hovered or focused. */
   preload?(): void
   /** Also offered while the design is open view-only or comment-only (a shared link), e.g. Comments. */
