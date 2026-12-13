@@ -3,6 +3,7 @@ import { useQueryClient } from '@tanstack/react-query'
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { configureBackgroundRemoval } from '@/editor/engine/bgRemoval/install'
 import { ApiError, authApi, configApi, DEFAULT_CONFIG, isApiError, setUnauthorizedHandler } from '@/lib/api'
+import { STATIC_CONFIG, STATIC_SITE } from '@/lib/staticSite'
 import { setSizeChoicesUser } from '@/lib/sizePresets/choices'
 import type { ApiUser, AppConfig, RegisterInput } from '@/types/api'
 
@@ -69,6 +70,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const controller = new AbortController()
+    if (STATIC_SITE) {
+      setConfig(STATIC_CONFIG)
+      configureBackgroundRemoval(STATIC_CONFIG)
+      setStatus('anonymous')
+      return () => controller.abort()
+    }
     void (async () => {
       const [me, cfg] = await Promise.allSettled([authApi.me(controller.signal), configApi.get(controller.signal)])
       if (controller.signal.aborted) return

@@ -119,6 +119,7 @@ let csrfRequest: Promise<void> | null = null
 
 /** Fetches the CSRF cookie once when it is missing (or when `force` is set). */
 export async function ensureCsrf(force = false): Promise<void> {
+  if (import.meta.env.VITE_STATIC === '1') return
   if (!force && readCookie('csrftoken')) return
   csrfRequest ??= fetch(`${API_BASE}/auth/csrf/`, { credentials: 'include' })
     .then(() => undefined)
@@ -201,6 +202,7 @@ async function send(method: Method, path: string, options: RequestOptions, retri
     const token = readCookie('csrftoken')
     if (token) headers.set('X-CSRFToken', token)
   }
+  if (import.meta.env.VITE_STATIC === '1') throw new ApiError({ status: 0, code: 'network_error', message: NETWORK_MESSAGE })
   const url = `${API_BASE}${path}${buildQuery(options.query)}`
   let response: Response
   try {

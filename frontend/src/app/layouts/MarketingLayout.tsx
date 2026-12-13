@@ -12,6 +12,7 @@ import bunny from '@/assets/bunny-sticker.webp'
 import { REPO_URL } from '@/lib/links'
 import { IconButton, LinkButton, Logo } from '@/ui'
 import { cx } from '@/lib/cx'
+import { STATIC_SITE } from '@/lib/staticSite'
 import styles from './MarketingLayout.module.css'
 
 const NAV = [
@@ -69,8 +70,10 @@ export function MarketingHeader() {
             </>
           ) : (
             <>
-              <Link to="/login" className={cx(styles.hideSmall, styles.signIn)}>
-                {msg("Sign in")}</Link>
+              {STATIC_SITE ? null : (
+                <Link to="/login" className={cx(styles.hideSmall, styles.signIn)}>
+                  {msg("Sign in")}</Link>
+              )}
               <LinkButton to="/create" size="sm">
                 {msg("Start designing")}</LinkButton>
             </>
@@ -88,7 +91,7 @@ export function MarketingHeader() {
       {open ? (
         <div id="mobile-nav" className={styles.mobilePanel}>
           <HeaderNav orientation="column" onNavigate={() => setOpen(false)} />
-          {status !== 'authenticated' ? (
+          {status !== 'authenticated' && !STATIC_SITE ? (
             <LinkButton to="/login" variant="secondary" fullWidth>
               {msg("Sign in")}</LinkButton>
           ) : null}

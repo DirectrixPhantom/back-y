@@ -1,6 +1,7 @@
 import { msg } from '@/i18n/catalog'
 import { CloudUpload, TriangleAlert } from 'lucide-react'
 import { Button } from '@/ui'
+import { STATIC_SITE } from '@/lib/staticSite'
 import styles from './GuestBanner.module.css'
 
 export interface GuestBannerProps {
@@ -26,9 +27,11 @@ export function GuestBanner({ signedIn, memoryOnly, busy, onSave }: GuestBannerP
           <span className={styles.srOnly}> {msg("· This browser blocks storage, so closing the tab loses this design.")}</span>
         </p>
       ) : null}
-      <Button variant="secondary" size="sm" leftIcon={<CloudUpload size={16} />} onClick={onSave} loading={busy}>
-        <span className={styles.buttonText}>{signedIn ? 'Save to account' : 'Sign up'}</span>
-      </Button>
+      {STATIC_SITE ? null : (
+        <Button variant="secondary" size="sm" leftIcon={<CloudUpload size={16} />} onClick={onSave} loading={busy}>
+          <span className={styles.buttonText}>{signedIn ? 'Save to account' : 'Sign up'}</span>
+        </Button>
+      )}
     </div>
   )
 }
