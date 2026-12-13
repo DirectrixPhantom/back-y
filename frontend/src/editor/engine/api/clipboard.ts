@@ -19,8 +19,8 @@ export class ClipboardApi {
 
   constructor(private readonly engine: EditorEngine) {}
 
-  /** JSON for the current selection, or null when nothing is selected. */
-  private payload(): ClipboardPayload | null {
+  /** JSON for the current selection, or null when nothing is selected (also what Save as Figure keeps). */
+  payload(): ClipboardPayload | null {
     const view = this.engine.activeView()
     if (!view) return null
     const selected = view.selectedObjects()
@@ -130,6 +130,21 @@ export class ClipboardApi {
     this.pasteCount += 1
     if (samePage) await this.engine.insert.objects(payload.objects, t.history.paste, { offset: DUPLICATE_OFFSET * this.pasteCount })
     else await this.engine.insert.objects(payload.objects, t.history.paste, { recenterOn: page })
+  }
+
+  /** A saved figure goes in the middle of the page, at its saved size. */
+  async placeFigure(payload: ClipboardPayload): Promise<void> {
+    const page = this.engine.pageSizeOf(this.engine.state.activePageId)
+    await this.engine.insert.objects(payload.objects, t.history.paste, { recenterOn: page })
+  }
+
+  /** The selection drawn on its own (no page, no other pieces), as a PNG data URL about `max` px across. */
+  selectionImage(max = 320): string | null {
+    const view = this.engine.activeView()
+    const active = view?.canvas.getActiveObject()
+    if (!active) return null
+    const big = Math.max(active.getScaledWidth(), active.getScaledHeight()) || 1
+    return active.toDataURL({ format: 'png', multiplier: Math.min(2, max / big) })
   }
 
   private async pasteText(text: string): Promise<void> {

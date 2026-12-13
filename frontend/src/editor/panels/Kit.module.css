@@ -313,3 +313,28 @@
 .swapGrid .cell[aria-current='true'] {
   box-shadow: inset 0 0 0 2px var(--ed-accent);
 }
+
+/* My Figures: each saved figure with a small remove button in its corner. */
+.figure {
+  position: relative;
+}
+.figureRemove {
+  position: absolute;
+  top: var(--spectrum-spacing-75);
+  right: var(--spectrum-spacing-75);
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--ed-surface);
+  color: var(--ed-text);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.2);
+  cursor: pointer;
+  transition: background var(--duration-fast);
+}
+.figureRemove:hover,
+.figureRemove:focus-visible {
+  background: var(--ed-surface-hover);
+}

@@ -5,6 +5,7 @@ import { useEditor } from '../context'
 import { COMIC_PAGES } from '../kit/comicPages'
 import { type Kit, type KitExample, kitFileUrl, kitGroupOf, kitPieceId, loadKit, partUrl, thumbUrl } from '../kit/kit'
 import { PopoverTool } from '../toolbar/parts'
+import { removeFigure, useFigures } from '../kit/figures'
 import ed from '../chrome/ed.module.css'
 import { LibrarySearch } from './library'
 import styles from './Kit.module.css'
@@ -80,6 +81,30 @@ function ExampleView({ example, onClose }: { example: KitExample; onClose: () =>
   )
 }
 
+/** Figures the user saved with Save as figure: a click drops one on the page; the corner button lets one go. */
+function MyFigures() {
+  const editor = useEditor()
+  const figures = useFigures()
+  if (!figures.length) return null
+  return (
+    <section className={styles.section}>
+      <h3 className={styles.heading}>My Figures</h3>
+      <div className={styles.grid}>
+        {figures.map((f) => (
+          <div key={f.id} className={styles.figure}>
+            <button type="button" className={styles.cell} aria-label={f.name} title={f.name} onClick={() => void editor.clipboard.placeFigure(f.payload)}>
+              <img src={f.thumb} alt="" draggable={false} />
+            </button>
+            <button type="button" className={styles.figureRemove} aria-label={`Remove ${f.name}`} title={`Remove ${f.name}`} onClick={() => removeFigure(f.id)}>
+              <X size={14} aria-hidden="true" />
+            </button>
+          </div>
+        ))}
+      </div>
+    </section>
+  )
+}
+
 export function CharactersPanel() {
   const { kit, failed } = useKit()
   const [who, setWho] = useState<string | null>(null)
@@ -109,6 +134,7 @@ export function CharactersPanel() {
           </button>
         ))}
       </div>
+      <MyFigures />
       {kit.examples.length ? (
         <section className={styles.section}>
           <h3 className={styles.heading}>Yacermino's Examples</h3>

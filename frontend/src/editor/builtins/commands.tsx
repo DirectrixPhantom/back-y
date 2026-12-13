@@ -36,6 +36,7 @@ import {
   ArrowDownToLine,
   Crop,
 } from 'lucide-react'
+import { saveFigure } from '../kit/figures'
 import { toggleContrast } from '@/lib/contrast'
 import { downloadBlob } from '@/lib/download'
 import { t } from '../strings'
@@ -126,6 +127,13 @@ export function registerBuiltinCommands(): void {
   registerCommand(writableMetadata({ id: 'arrange.fitToPage', get label() { return t.toolbar.fitToPage }, get group() { return t.cmdGroup.edit }, icon: <Maximize size={18} />, run: (e) => e.arrange.fitToPage(), enabled: ({ editor }) => editor.arrange.canFitToPage() }))
   registerCommand(writableMetadata({ id: 'edit.flipH', get label() { return t.cmd.editFlipH }, shortcut: 'Shift+H', get group() { return t.cmdGroup.edit }, icon: <FlipHorizontal2 size={18} />, run: (e) => e.arrange.flip('horizontal'), enabled: ({ state }) => state.selection.ids.length > 0 }))
   registerCommand(writableMetadata({ id: 'edit.flipV', get label() { return t.cmd.editFlipV }, shortcut: 'Shift+V', get group() { return t.cmdGroup.edit }, icon: <FlipVertical2 size={18} />, run: (e) => e.arrange.flip('vertical'), enabled: ({ state }) => state.selection.ids.length > 0 }))
+  registerCommand(writableMetadata({ id: 'kit.saveFigure', get label() { return t.cmd.saveFigure }, get group() { return t.cmdGroup.edit }, icon: <Save size={18} />, run: (e) => {
+    const payload = e.clipboard.payload()
+    const thumb = e.clipboard.selectionImage()
+    if (!payload || !thumb) return
+    if (!saveFigure({ thumb, payload })) e.toast(t.errors.saveFigure, 'error')
+    else e.toast(t.cmd.figureSaved, 'success')
+  }, enabled: ({ state }) => state.selection.ids.length > 0 }))
 
   registerCommand(writableMetadata({ id: 'arrange.front', get label() { return t.cmd.arrangeFront }, shortcut: 'Mod+Shift+]|Mod+Alt+]', get group() { return t.cmdGroup.arrange }, icon: <ArrowUpToLine size={18} />, run: (e) => e.arrange.zOrder('front'), enabled: ({ editor }) => hasSelection(editor) }))
   registerCommand(writableMetadata({ id: 'arrange.forward', get label() { return t.cmd.arrangeForward }, shortcut: 'Mod+]', get group() { return t.cmdGroup.arrange }, icon: <BringToFront size={18} />, run: (e) => e.arrange.zOrder('forward'), enabled: ({ editor }) => hasSelection(editor) }))

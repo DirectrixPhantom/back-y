@@ -26,7 +26,7 @@ export function contextMenuItems(editor: EditorEngine, selection: SelectionState
     return [...pick('edit.paste', 'edit.selectAll'), ...(includePageActions ? [sep('s1'), ...pick('page.add', 'file.resize')] : [])]
   }
   const lockLabel = selection.locked ? t.menuMisc.unlock : t.menuMisc.lock
-  const list: MenuItem[] = [...pick('edit.cut', 'edit.copy', 'edit.paste', 'edit.duplicate', 'edit.delete'), sep('s1'), ...pick('arrange.front', 'arrange.forward', 'arrange.backward', 'arrange.back'), sep('s2'), ...pick('edit.flipH', 'edit.flipV'), sep('s2f')]
+  const list: MenuItem[] = [...pick('edit.cut', 'edit.copy', 'edit.paste', 'edit.duplicate', 'edit.delete'), sep('s1'), ...pick('arrange.front', 'arrange.forward', 'arrange.backward', 'arrange.back'), sep('s2'), ...pick('edit.flipH', 'edit.flipV'), sep('s2f'), ...pick('kit.saveFigure'), sep('s2g')]
   if (selection.ids.length > 1) list.push(...pick('edit.group'))
   if (selection.kinds.includes('group') && selection.ids.length === 1) list.push(...pick('edit.ungroup'))
   const lock = itemFor(editor, 'edit.lock', lockLabel)

@@ -698,6 +698,7 @@ const english = {
     resized: (w: number, h: number) => `Design resized to ${w} by ${h}`,
   },
   errors: {
+    saveFigure: 'This browser has no room left to keep another figure.',
     upload: 'That image could not be added.',
     paste: 'Nothing usable was found on the clipboard.',
     imageLoad: 'That image could not be loaded.',
@@ -1141,6 +1142,8 @@ const english = {
     editLock: 'Lock / unlock',
     editFlipH: 'Flip horizontal',
     editFlipV: 'Flip vertical',
+    saveFigure: 'Save as figure',
+    figureSaved: 'Saved to My Figures',
     arrangeFront: 'Bring to front',
     arrangeForward: 'Bring forward',
     arrangeBackward: 'Send backward',
