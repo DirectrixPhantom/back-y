@@ -5,9 +5,10 @@
  * change the wrap width, not the glyph shapes; lines get a handle on each end (see `DoryLine`). The rotate
  * handle floats 28 px above the top edge and shows a rotate glyph.
  */
-import { ActiveSelection, Circle, controlsUtils, Ellipse, type FabricObject, IText, Path, Polygon, Polyline, Rect, Textbox, Triangle } from 'fabric'
+import { ActiveSelection, Circle, controlsUtils, Ellipse, type FabricObject, FabricImage, IText, Path, Polygon, Polyline, Rect, Textbox, Triangle } from 'fabric'
 import { DoryLine, installLineControls } from './DoryLine'
 import { asDory } from './dory'
+import { sideCropHandler } from './sideCrop'
 
 const ROTATE_RADIUS = 7
 export const ROTATE_OFFSET = -28
@@ -74,12 +75,19 @@ export function customizeControls(obj: FabricObject): void {
   // Text: the side handles set the wrap width of a text box (not while it rides a curve), a top or bottom handle
   // would only distort the glyphs. Shapes keep every handle; everything else (photos, groups, stickers) only the corners.
   const sidesOnly = obj instanceof IText
+  // Photos and kit parts: side handles crop from that side, as in Canva (Shift stretches). Not for masked pictures.
+  const sideCrop = obj instanceof FabricImage && !imageGrid && !asDory(obj).maskShape && !asDory(obj).isPlaceholder
   const wrapWidth = obj instanceof Textbox && !(typeof (obj as { curveAmount?: number }).curveAmount === 'number' && (obj as { curveAmount?: number }).curveAmount !== 0)
   for (const name of EDGES) {
     const control = controls[name]
     if (!control) continue
     if (sidesOnly) control.visible = wrapWidth && (name === 'ml' || name === 'mr')
-    else control.visible = isShape(obj) || imageGrid
+    else control.visible = isShape(obj) || imageGrid || sideCrop
+    if (sideCrop) {
+      control.actionHandler = sideCropHandler(name)
+      control.actionName = 'crop'
+      control.getActionName = () => 'crop'
+    }
     if (imageGrid && (name === 'ml' || name === 'mr')) {
       control.actionHandler = controlsUtils.scalingX
       control.actionName = 'scaleX'

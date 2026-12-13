@@ -204,6 +204,7 @@ export class PageCanvas {
       // Handles are drawn after the page clip, so the ones that hang past the page stay visible.
       controlsAboveOverlay: true,
     })
+    this.installSelectBehind()
     this.dragCache = new DragLayerCache(this.canvas)
     const wrapper = this.canvas.wrapperEl
     wrapper.style.position = 'absolute'
@@ -887,10 +888,37 @@ export class PageCanvas {
     } else {
       this.placeholderClick = null
     }
-    if (ev.altKey && target && !asDory(target).locked) void this.altDragCopy(target)
+    // Alt-drag copies (Canva); Alt on a handle is Fabric's resize-from-centre instead, so only a plain drag copies.
+    const action = (this.canvas as unknown as { _currentTransform?: { action?: string } | null })._currentTransform?.action
+    if (ev.altKey && target && !asDory(target).locked && (!action || action === 'drag')) void this.altDragCopy(target)
   }
 
   private placeholderClick: { id: string; x: number; y: number } | null = null
+
+  /**
+   * Ctrl-click (Cmd on a Mac) selects the element behind the one on top, as in Canva; each further Ctrl-click goes one
+   * layer deeper and wraps back to the top. A Ctrl-press on the selection's own handles still grabs the handle.
+   */
+  private installSelectBehind(): void {
+    const canvas = this.canvas
+    const base = canvas.findTarget.bind(canvas)
+    canvas.findTarget = ((e: TPointerEvent) => {
+      const info = base(e)
+      const ev = e as Partial<MouseEvent>
+      if (!(ev.ctrlKey || ev.metaKey) || canvas.isDrawingMode) return info
+      const active = canvas.getActiveObject()
+      if (active?.findControl(canvas.getViewportPoint(e), false)) return info
+      const point = canvas.getScenePoint(e)
+      const hits = canvas
+        .getObjects()
+        .filter((o) => o.visible && o.selectable && o.evented && !asDory(o).isUi && o.containsPoint(point))
+        .reverse()
+      if (hits.length < 2) return info
+      const at = active ? hits.indexOf(active) : -1
+      const next = at === -1 ? hits[1] : hits[(at + 1) % hits.length]
+      return { ...info, target: next, currentTarget: next, subTargets: [], currentSubTargets: [] }
+    }) as typeof canvas.findTarget
+  }
 
   private onMouseMove(e: TPointerEventInfo<MouseEvent>): void {
     if (this.canvas.isDrawingMode) return
