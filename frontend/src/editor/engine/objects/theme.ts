@@ -53,8 +53,7 @@ export function selectionStyle(theme: CanvasTheme): Partial<FabricObject> {
     padding: 2,
     lockSkewingX: true,
     lockSkewingY: true,
-    snapAngle: 15,
-    snapThreshold: 4,
+    // Rotation snapping is done in PageCanvas (object:rotating): magnets at 45 degree steps, Shift for 15 degree steps.
   }
 }
 

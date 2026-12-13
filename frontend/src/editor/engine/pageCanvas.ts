@@ -99,9 +99,11 @@ export interface OverlayState {
   /** Object under the pointer (outlined while it is not selected). */
   hover: FabricObject | null
   rulerGuides: PageGuide[]
+  /** While a piece is being turned: its angle, shown in a badge under it (like Canva). */
+  angle?: { x: number; y: number; deg: number } | null
 }
 
-const EMPTY_OVERLAY: OverlayState = { guides: [], spacing: [], hover: null, rulerGuides: [] }
+const EMPTY_OVERLAY: OverlayState = { guides: [], spacing: [], hover: null, rulerGuides: [], angle: null }
 
 const NUDGE_CLICK_SLOP = 6
 /** Breathing room between a text and its selection border, so the last glyph never pokes out of it. */
@@ -708,6 +710,20 @@ export class PageCanvas {
     })
     on('object:rotating', (e) => {
       this.dragCache.ensure()
+      // Free turning with magnets only at 0, 45, 90... (the old 15 degree magnets fought small turns of an arm);
+      // Shift turns in exact 15 degree steps.
+      const target = e.target
+      const shift = (e.e as Partial<MouseEvent> | undefined)?.shiftKey === true
+      if (shift) {
+        target.rotate(Math.round(target.angle / 15) * 15)
+      } else {
+        const near = Math.round(target.angle / 45) * 45
+        if (Math.abs(target.angle - near) < 3) target.rotate(near)
+      }
+      const r = target.getBoundingRect()
+      const deg = ((Math.round(target.angle) % 360) + 360) % 360
+      this.overlay.angle = { x: r.left + r.width / 2, y: r.top + r.height, deg }
+      this.drawOverlay()
       if (!(e.target instanceof ActiveSelection)) rigRotating(this.canvas, e.target)
       clampSlotImage(e.target)
       followFrames(this.frames)
@@ -726,9 +742,10 @@ export class PageCanvas {
       this.snapRects = null
       const hadGridDrop = this.gridImageDrag?.target !== null && this.gridImageDrag?.target !== undefined
       this.gridImageDrag = null
-      if (this.overlay.guides.length > 0 || this.overlay.spacing.length > 0) {
+      if (this.overlay.guides.length > 0 || this.overlay.spacing.length > 0 || this.overlay.angle) {
         this.overlay.guides = []
         this.overlay.spacing = []
+        this.overlay.angle = null
         this.drawOverlay()
       } else if (hadGridDrop) {
         this.drawOverlay()
@@ -1346,6 +1363,24 @@ export class PageCanvas {
       ctx.stroke()
     }
     for (const s of this.overlay.spacing) this.drawSpacing(ctx, s, px)
+    if (this.overlay.angle) this.drawAngle(ctx, this.overlay.angle, px)
+  }
+
+  private drawAngle(ctx: CanvasRenderingContext2D, a: { x: number; y: number; deg: number }, px: number): void {
+    const label = `${a.deg}°`
+    ctx.font = `700 ${11 * px}px Redaction, Georgia, serif` // Spectrum font-size-50 (11px), bold
+    const tw = ctx.measureText(label).width
+    const padX = 6 * px
+    const hgt = 18 * px
+    const cy = a.y + 24 * px
+    ctx.fillStyle = this.host.theme.guide
+    ctx.beginPath()
+    ctx.roundRect(a.x - tw / 2 - padX, cy - hgt / 2, tw + padX * 2, hgt, 4 * px)
+    ctx.fill()
+    ctx.fillStyle = '#ffffff'
+    ctx.textBaseline = 'middle'
+    ctx.textAlign = 'center'
+    ctx.fillText(label, a.x, cy + 0.5 * px)
   }
 
   /**
