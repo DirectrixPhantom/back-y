@@ -18,6 +18,8 @@ export interface KitPart {
 }
 export interface KitGroup {
   name: string
+  /** One of the group, for labels: "Head" for Heads. */
+  kind?: string
   parts: string[]
 }
 export interface KitExample {
@@ -54,3 +56,19 @@ export const partUrl = (id: string, part?: KitPart): string => `${import.meta.en
 export const thumbUrl = (id: string, part?: KitPart): string => (part?.thumb ? `${import.meta.env.BASE_URL}kit/${part.thumb}` : partUrl(id, part))
 
 export const kitFileUrl = (file: string): string => `${import.meta.env.BASE_URL}kit/${file}`
+
+/** The kit piece id a picture on the page was made from (its `src`), or null for any other picture or a theme. */
+export function kitPieceId(src: unknown): string | null {
+  if (typeof src !== 'string') return null
+  const base = `${import.meta.env.BASE_URL}kit/`
+  const at = src.indexOf(base)
+  if (at === -1) return null
+  const rest = src.slice(at + base.length)
+  return /^[a-z0-9-]+\.png$/.test(rest) ? rest.slice(0, -4) : null
+}
+
+/** The character group (Heads, Legs...) a piece sits in. */
+export function kitGroupOf(kit: Kit, id: string): KitGroup | null {
+  for (const c of kit.characters) for (const g of c.groups) if (g.parts.includes(id)) return g
+  return null
+}

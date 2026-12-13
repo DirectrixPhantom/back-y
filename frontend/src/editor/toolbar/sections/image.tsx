@@ -1,4 +1,6 @@
 import { Crop, Frame, Replace } from 'lucide-react'
+import { kitPieceId } from '../../kit/kit'
+import { KitSwapTool } from '../../panels/KitPanels'
 import { I } from '../../chrome/icons'
 import { useEditor, useSelection } from '../../context'
 import { isBackgroundRemovalAvailable } from '../../engine/bgRemoval'
@@ -105,6 +107,8 @@ export function ImageSection() {
   const editor = useEditor()
   const sel = useSelection()
   const fillsPlaceholder = sel.objects[0]?.slot !== undefined
+  // A piece of Yacermino's kit: Swap takes the place of Upscale and Remove Background, which do nothing useful on it.
+  const kitPiece = kitPieceId(sel.objects[0]?.src) !== null
   // The in-browser model, or a server option for this user (the list arrives a moment later).
   const removal = useBackgroundRemovalOptions()
   const canRemoveBackground = isBackgroundRemovalAvailable() || removal?.options.some((option) => option.kind === 'server') === true
@@ -119,7 +123,8 @@ export function ImageSection() {
           <Crop size={18} aria-hidden="true" />
         </ToolButton>
       )}
-      {isUpscaleSupported() && editor.style.canUpscale() ? (
+      {kitPiece ? <KitSwapTool src={sel.objects[0]?.src} /> : null}
+      {!kitPiece && isUpscaleSupported() && editor.style.canUpscale() ? (
         <ToolButton label={t.toolbar.upscale} featured testId="ed-upscale" onClick={() => editor.openDialog('upscale')}>
           {I.upscale}
           <span className={ed.toolText}>{t.toolbar.upscale}</span>
@@ -128,7 +133,7 @@ export function ImageSection() {
       <ToolButton label={t.toolbar.replaceImage} testId="ed-replace-image" onClick={() => void editor.insert.pickAndReplaceImage()}>
         <Replace size={18} aria-hidden="true" />
       </ToolButton>
-      {canRemoveBackground ? (
+      {!kitPiece && canRemoveBackground ? (
         <ToolButton label={t.toolbar.removeBackground} featured testId="ed-remove-bg" onClick={() => editor.openDialog('background-removal')}>
           {I.removeBg}
           <span className={ed.toolText}>{t.ctx.removeBackground}</span>

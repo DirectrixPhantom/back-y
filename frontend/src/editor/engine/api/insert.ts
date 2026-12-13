@@ -288,6 +288,39 @@ export class InsertApi {
     }
   }
 
+  /**
+   * Swaps the selected kit piece for another (a head for another head): same spot, turn and flip, at the new piece's
+   * own kit scale so it keeps the right size next to the rest of the figure.
+   */
+  async swapKitPart(part: { url: string; name: string; scale?: number }): Promise<void> {
+    const pageId = this.engine.state.activePageId
+    const view = this.engine.activeView()
+    const obj = view?.selectedObjects()[0]
+    if (!view || !obj || obj.type !== 'image') return
+    const img = obj as FabricImage
+    const page = this.engine.pageSizeOf(pageId)
+    const at = img.getCenterPoint()
+    try {
+      const url = await this.engine.assets.resolve(part.url)
+      await img.setSrc(url, { crossOrigin: 'anonymous' })
+      const d = asDory(img)
+      d.docSrc = part.url
+      d.assetId = undefined
+      d.name = part.name
+      const natW = img.getElement().width || img.width || 1
+      const natH = img.getElement().height || img.height || 1
+      const scale = Math.min(1, (page.height * 0.92) / KIT_FIGURE_PX) * (part.scale ?? 1)
+      img.set({ cropX: 0, cropY: 0, width: natW, height: natH, scaleX: scale, scaleY: scale })
+      img.setPositionByOrigin(at, 'center', 'center')
+      if (d.filterSpecs && d.filterSpecs.length > 0) applyImageFilters(img, d.filterSpecs)
+      img.setCoords()
+      view.canvas.requestRenderAll()
+      this.engine.commit(pageId, { label: t.history.replaceImage })
+    } catch {
+      this.engine.toast(t.errors.imageLoad, 'error')
+    }
+  }
+
   async imageFromAsset(ref: AssetRef, at?: { x: number; y: number }, pageId?: string): Promise<void> {
     const target = pageId ?? this.engine.state.activePageId
     try {
@@ -391,24 +424,26 @@ export class InsertApi {
   }
 
   /**
-   * Where a new kit piece goes: the middle of the view, stepped down and right past any piece already sitting there, so
-   * pieces added one after another stay in sight instead of hiding under each other.
+   * Where a new kit piece goes: the middle of the view, or the nearest free spot around it, so pieces added one after
+   * another stay in sight instead of hiding under each other.
    */
   private freeSpot(pageId: string): { x: number; y: number } {
     const c = this.center()
     const canvas = this.engine.viewOf(pageId)?.canvas
     if (!canvas) return c
     const page = this.engine.pageSizeOf(pageId)
-    const step = page.width * 0.12
+    const step = page.width * 0.18
     const taken = (x: number, y: number): boolean =>
       canvas.getObjects().some((o) => {
         if (asDory(o).isUi) return false
         const p = o.getCenterPoint()
         return Math.abs(p.x - x) < step / 2 && Math.abs(p.y - y) < step / 2
       })
-    for (let i = 0; i < 12; i++) {
-      const x = c.x + i * step
-      const y = c.y + i * step * 0.5
+    // The middle first, then the spots around it, so pieces stay on the page instead of walking off one edge.
+    const ring: Array<[number, number]> = [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, 1], [1, -1], [-1, -1], [2, 0], [-2, 0], [2, 1], [-2, 1], [2, -1], [-2, -1]]
+    for (const [dx, dy] of ring) {
+      const x = c.x + dx * step
+      const y = c.y + dy * step
       if (!taken(x, y)) return { x, y }
     }
     return c

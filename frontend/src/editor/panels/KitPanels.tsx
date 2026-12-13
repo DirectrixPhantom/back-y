@@ -3,7 +3,9 @@ import { useEffect, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useEditor } from '../context'
 import { COMIC_PAGES } from '../kit/comicPages'
-import { type Kit, type KitExample, kitFileUrl, loadKit, partUrl, thumbUrl } from '../kit/kit'
+import { type Kit, type KitExample, kitFileUrl, kitGroupOf, kitPieceId, loadKit, partUrl, thumbUrl } from '../kit/kit'
+import { PopoverTool } from '../toolbar/parts'
+import ed from '../chrome/ed.module.css'
 import { LibrarySearch } from './library'
 import styles from './Kit.module.css'
 
@@ -176,5 +178,41 @@ export function AllPartsPanel() {
       <LibrarySearch value={query} onChange={setQuery} placeholder="Search Parts" clearLabel="Clear" testId="kit-search" />
       <Pieces kit={kit} groups={groups} />
     </div>
+  )
+}
+
+/** Toolbar button for a selected kit piece: "Swap Head" opens that piece's group to pick another in its place. */
+export function KitSwapTool({ src }: { src: unknown }) {
+  const editor = useEditor()
+  const { kit } = useKit()
+  const id = kitPieceId(src)
+  const group = kit && id ? kitGroupOf(kit, id) : null
+  if (!kit || !id || !group || !group.kind) return null
+  const label = `Swap ${group.kind}`
+  return (
+    <PopoverTool label={label} trigger={<span className={ed.textButton}>{label}</span>} width={336} testId="ed-kit-swap">
+      {(close) => (
+        <div className={`${styles.grid} ${styles.swapGrid}`}>
+          {group.parts.map((pid) => {
+            const part = kit.parts[pid]
+            return (
+              <button
+                key={pid}
+                type="button"
+                className={styles.cell}
+                aria-label={part.name}
+                aria-current={pid === id || undefined}
+                onClick={() => {
+                  close()
+                  void editor.insert.swapKitPart({ url: partUrl(pid, part), name: part.name, scale: part.scale })
+                }}
+              >
+                <img src={thumbUrl(pid, part)} alt="" loading="lazy" draggable={false} />
+              </button>
+            )
+          })}
+        </div>
+      )}
+    </PopoverTool>
   )
 }

@@ -40,6 +40,17 @@ def title(s): return ' '.join(w if w.isupper() else w[:1].upper() + w[1:] for w 
 man = json.load(io.open(os.path.join(APP, 'manifest.json'), encoding='utf-8'))
 by_sheet = {}
 for p in man['parts']: by_sheet.setdefault(p['sheet'], []).append(p)
+# Fused cut-outs split by hand into their pieces (12-13), kept in splits/ as "<fused id>-<piece>.png"; each joins its
+# sheet in the fused piece's place. The upside-down head from Livia 05 was turned upright.
+SPLITS = os.path.join(os.path.dirname(__file__), 'splits')
+fused = {p['id']: p for p in man['parts'] if p['id'] in FUSED}
+for f in sorted(os.listdir(SPLITS)):
+    if not f.endswith('.png'): continue
+    sid = f[:-4]
+    base = next(k for k in fused if sid.startswith(k + '-'))
+    from PIL import Image as _I
+    w, h = _I.open(os.path.join(SPLITS, f)).size
+    by_sheet[fused[base]['sheet']].append({'id': sid, 'n': fused[base]['n'] + 0.5, 'w': w, 'h': h, 'category': fused[base]['category'], 'split': True})
 
 os.makedirs(os.path.join(OUT, 'thumbs'), exist_ok=True)
 parts, characters, themes = {}, [], []
@@ -56,7 +67,9 @@ for name, folder in FOLDERS:
             parts[pid] = {'name': f'{title(sheet)} {i}', 'w': p['w'], 'h': p['h'], 'cat': p['category'], 'tags': [slug(name), slug(sheet)], 'thumb': f'thumbs/{pid}.png'}
             k = PIECE_SCALE.get(pid, SHEET_SCALE.get(sheet, 1.0))
             if k != 1.0: parts[pid]['scale'] = k
-            for src, dst in ((os.path.join(APP, 'parts', pid + '.png'), os.path.join(OUT, pid + '.png')), (os.path.join(APP, 'thumbs', pid + '.png'), os.path.join(OUT, 'thumbs', pid + '.png'))):
+            root = SPLITS if p.get('split') else os.path.join(APP, 'parts')
+            troot = os.path.join(SPLITS, 'thumbs') if p.get('split') else os.path.join(APP, 'thumbs')
+            for src, dst in ((os.path.join(root, pid + '.png'), os.path.join(OUT, pid + '.png')), (os.path.join(troot, pid + '.png'), os.path.join(OUT, 'thumbs', pid + '.png'))):
                 if not os.path.exists(dst): shutil.copyfile(src, dst)
             ids.append(pid)
         groups.append({'name': title(sheet), 'parts': ids})
@@ -66,7 +79,7 @@ for name, folder in FOLDERS:
     assert not missing, f'{name}: pieces missing from order.json: {sorted(missing)}'
     # Names say what a piece is, for Layers: "Livia Head 12", "Boot 3" (Other Characters mixes several people).
     for g in groups:
-        kind = SINGULAR[g['name']]
+        kind = g['kind'] = SINGULAR[g['name']]
         for i, pid in enumerate(g['parts'], 1):
             parts[pid]['name'] = f'Livia {kind} {i}' if name == 'Livia' else f'{kind} {i}'
     characters.append({'slug': slug(name), 'name': name, 'cover': COVERS[name], 'groups': groups})

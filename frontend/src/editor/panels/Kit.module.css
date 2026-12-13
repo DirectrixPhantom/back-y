@@ -303,3 +303,13 @@
     animation: none;
   }
 }
+
+/* The Swap picker on the toolbar: the piece's own group, scrolling when it is long. */
+.swapGrid {
+  max-height: min(60vh, 480px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.swapGrid .cell[aria-current='true'] {
+  box-shadow: inset 0 0 0 2px var(--ed-accent);
+}
