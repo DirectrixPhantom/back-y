@@ -1,8 +1,14 @@
+/* The sidebar does not scroll its tool, so the kit panels scroll themselves (Jet 12-13: "why can't i scroll?"). */
 .panel {
   display: flex;
+  flex: 1;
   flex-direction: column;
   gap: var(--spectrum-spacing-300);
+  min-height: 0;
   padding-block-end: var(--spectrum-spacing-400);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 .section {
