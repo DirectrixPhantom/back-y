@@ -66,6 +66,9 @@ export function AdjustPanel() {
   const specs = (sel.objects[0]?.filters ?? []) as ImageFilterSpec[]
   return (
     <PopoverStack width={288}>
+      <button type="button" className={`${ed.btn} ${ed.primary}`} onClick={() => editor.style.autoAdjust()}>
+        {t.toolbar.autoAdjust}
+      </button>
       <Field label={t.toolbar.filterPresets}>
         <div className={styles.presetGrid}>
           {FILTER_PRESETS.map((p) => (

@@ -17,6 +17,7 @@ import { applyEffects } from '../objects/effects'
 import { readField } from '../fields'
 import { type FillSpec, buildFill } from '../objects/fills'
 import { FILTER_PRESETS, applyImageFilters, normalizeSpecs, withSpec } from '../objects/filters'
+import { autoAdjustSpecs } from '../objects/autoAdjust'
 import { applyMask } from '../objects/masks'
 import { hasSlot } from '../objects/slot'
 import { createPlaceholder, createPolygon, createStar } from '../objects/factories'
@@ -361,6 +362,17 @@ export class StyleApi {
     const imgs = this.adjustable()
     const current = asDory(imgs[0] ?? ({} as FabricObject)).filterSpecs
     this.setFilters(withSpec(current, type, value), `filter:${type}`)
+  }
+
+  /** Picks brightness, contrast and saturation from the selected picture's own pixels; other filters stay. */
+  autoAdjust(): void {
+    const img = this.images()[0]
+    if (!img) return
+    const source = ((img as unknown as { _originalElement?: CanvasImageSource })._originalElement ?? img.getElement()) as CanvasImageSource & { naturalWidth?: number; width: number; naturalHeight?: number; height: number }
+    const specs = autoAdjustSpecs(source, source.naturalWidth || source.width || 1, source.naturalHeight || source.height || 1)
+    let list = asDory(img).filterSpecs ?? []
+    for (const s of specs) list = withSpec(list, s.type, s.value)
+    this.setFilters(list, 'auto-adjust')
   }
 
   applyFilterPreset(id: string): void {

@@ -493,6 +493,7 @@ const english = {
     grayscale: 'Grayscale',
     sepia: 'Sepia',
     reset: 'Reset',
+    autoAdjust: 'Auto Adjust',
     mask: 'Frame',
     maskNone: 'No frame',
     replaceImage: 'Replace image',
