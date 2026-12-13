@@ -3,7 +3,7 @@
  * arbitrary document objects (paste, templates, third-party kinds). Every method places the new object on
  * the active page, selects it and records one history step.
  */
-import { type FabricImage, type FabricObject, IText, Point } from 'fabric'
+import { type FabricImage, type FabricObject, IText, Point, Rect } from 'fabric'
 import type { AssetRef } from '@/types/adapter'
 import type { CropRect } from '../upscale/types'
 import type { ElementItem } from '@/types/api'
@@ -13,7 +13,7 @@ import { UploadError } from '../assets'
 import { applyMask } from '../objects/masks'
 import { applySlotClip } from '../objects/masks'
 import { coverSlotTransform, shiftSlot, slotOf } from '../objects/slot'
-import { asDory } from '../objects/dory'
+import { applyLock, asDory, ensureId } from '../objects/dory'
 import { DEFAULT_QR } from '../objects/qr'
 import {
   TEXT_PRESETS,
@@ -404,7 +404,30 @@ export class InsertApi {
     }
     const page = this.engine.pageSizeOf(pageId)
     const frames = panels.map(([x, y, w, h]) => createPlaceholder({ x: (x + w / 2) * page.width, y: (y + h / 2) * page.height }, w * page.width, h * page.height))
-    await this.add(frames, t.history.addImagePlaceholder, { pageId })
+    // Each panel gets a locked black border on top, like Yacermino's inked panel lines. It answers clicks on its line
+    // only, so a click inside still picks the panel under it.
+    const ink = Math.max(2, Math.round(page.width * 0.005))
+    const borders = panels.map(([x, y, w, h]) => {
+      const r = new Rect({
+        left: (x + w / 2) * page.width,
+        top: (y + h / 2) * page.height,
+        originX: 'center',
+        originY: 'center',
+        width: w * page.width,
+        height: h * page.height,
+        fill: '',
+        stroke: 'rgb(0, 0, 0)',
+        strokeWidth: ink,
+        strokeUniform: true,
+        perPixelTargetFind: true,
+      })
+      ensureId(r)
+      asDory(r).name = 'Panel Border'
+      asDory(r).locked = true
+      applyLock(r)
+      return r
+    })
+    await this.add([...frames, ...borders], t.history.addImagePlaceholder, { pageId })
   }
 
   async placeholder(mask?: MaskShape): Promise<void> {

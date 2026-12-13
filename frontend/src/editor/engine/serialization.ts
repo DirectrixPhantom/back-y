@@ -31,6 +31,7 @@ export const EXTRA_PROPS: readonly string[] = [
   'name',
   /** Drawings only: the eraser rubs these out (@erase2d/fabric). */
   'erasable',
+  'perPixelTargetFind',
   /** Position lock. */
   'locked',
   /** Signed arc amount for curved text. */

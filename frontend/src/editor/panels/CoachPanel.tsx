@@ -27,7 +27,8 @@ function check(editor: EditorEngine): Problem[] {
   if (!view) return []
   const page = editor.pageSizeOf(pageId)
   const canvas = view.canvas
-  const objs = canvas.getObjects().filter((o) => o.visible && !asDory(o).isUi)
+  // Panel borders from Comic Pages are page furniture, not parts to coach.
+  const objs = canvas.getObjects().filter((o) => o.visible && !asDory(o).isUi && asDory(o).name !== 'Panel Border')
   const commit = (label: string) => {
     canvas.requestRenderAll()
     editor.commit(pageId, { label })
