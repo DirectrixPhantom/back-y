@@ -1947,560 +1947,560 @@
 "id": "barbarian-lord-01-00",
 "sheet": "Barbarian Lord 01",
 "category": "Arms",
-"w": 448,
-"h": 467,
+"w": 197,
+"h": 205,
 "n": 0
 },
 {
 "id": "barbarian-lord-01-01",
 "sheet": "Barbarian Lord 01",
 "category": "Heads",
-"w": 586,
-"h": 840,
+"w": 258,
+"h": 370,
 "n": 1
 },
 {
 "id": "barbarian-lord-01-02",
 "sheet": "Barbarian Lord 01",
 "category": "Heads",
-"w": 422,
-"h": 898,
+"w": 186,
+"h": 395,
 "n": 2
 },
 {
 "id": "barbarian-lord-01-03",
 "sheet": "Barbarian Lord 01",
 "category": "Bodies",
-"w": 1132,
-"h": 1938,
+"w": 498,
+"h": 853,
 "n": 3
 },
 {
 "id": "barbarian-lord-01-04",
 "sheet": "Barbarian Lord 01",
 "category": "Bodies",
-"w": 1936,
-"h": 1795,
+"w": 852,
+"h": 790,
 "n": 4
 },
 {
 "id": "barbarian-lord-01-05",
 "sheet": "Barbarian Lord 01",
 "category": "Arms",
-"w": 497,
-"h": 442,
+"w": 219,
+"h": 194,
 "n": 5
 },
 {
 "id": "barbarian-lord-01-06",
 "sheet": "Barbarian Lord 01",
 "category": "Arms",
-"w": 365,
-"h": 732,
+"w": 161,
+"h": 322,
 "n": 6
 },
 {
 "id": "barbarian-lord-02-00",
 "sheet": "Barbarian Lord 02",
 "category": "Hair",
-"w": 428,
-"h": 939,
+"w": 180,
+"h": 394,
 "n": 0
 },
 {
 "id": "barbarian-lord-02-01",
 "sheet": "Barbarian Lord 02",
 "category": "Heads",
-"w": 318,
-"h": 523,
+"w": 134,
+"h": 220,
 "n": 1
 },
 {
 "id": "barbarian-lord-02-02",
 "sheet": "Barbarian Lord 02",
 "category": "Heads",
-"w": 707,
-"h": 706,
+"w": 297,
+"h": 297,
 "n": 2
 },
 {
 "id": "barbarian-lord-02-03",
 "sheet": "Barbarian Lord 02",
 "category": "Hands",
-"w": 210,
-"h": 246,
+"w": 88,
+"h": 103,
 "n": 3
 },
 {
 "id": "barbarian-lord-02-04",
 "sheet": "Barbarian Lord 02",
 "category": "Arms",
-"w": 511,
-"h": 398,
+"w": 215,
+"h": 167,
 "n": 4
 },
 {
 "id": "barbarian-lord-02-05",
 "sheet": "Barbarian Lord 02",
 "category": "Bodies",
-"w": 1823,
-"h": 2059,
+"w": 766,
+"h": 865,
 "n": 5
 },
 {
 "id": "barbarian-lord-02-06",
 "sheet": "Barbarian Lord 02",
 "category": "Heads",
-"w": 789,
-"h": 681,
+"w": 331,
+"h": 286,
 "n": 6
 },
 {
 "id": "barbarian-lord-02-07",
 "sheet": "Barbarian Lord 02",
 "category": "Hands",
-"w": 175,
-"h": 178,
+"w": 74,
+"h": 75,
 "n": 7
 },
 {
 "id": "barbarian-lord-02-08",
 "sheet": "Barbarian Lord 02",
 "category": "Hands",
-"w": 172,
-"h": 219,
+"w": 72,
+"h": 92,
 "n": 8
 },
 {
 "id": "barbarian-lord-02-09",
 "sheet": "Barbarian Lord 02",
 "category": "Hands",
-"w": 157,
-"h": 266,
+"w": 66,
+"h": 112,
 "n": 9
 },
 {
 "id": "barbarian-lord-02-10",
 "sheet": "Barbarian Lord 02",
 "category": "Arms",
-"w": 431,
-"h": 360,
+"w": 181,
+"h": 151,
 "n": 10
 },
 {
 "id": "barbarian-lord-02-11",
 "sheet": "Barbarian Lord 02",
 "category": "Hair",
-"w": 419,
-"h": 923,
+"w": 176,
+"h": 388,
 "n": 11
 },
 {
 "id": "barbarian-lord-02-12",
 "sheet": "Barbarian Lord 02",
 "category": "Hands",
-"w": 157,
-"h": 313,
+"w": 66,
+"h": 131,
 "n": 12
 },
 {
 "id": "barbarian-lord-02-13",
 "sheet": "Barbarian Lord 02",
 "category": "Heads",
-"w": 1225,
-"h": 709,
+"w": 514,
+"h": 298,
 "n": 13
 },
 {
 "id": "barbarian-lord-02-14",
 "sheet": "Barbarian Lord 02",
 "category": "Hands",
-"w": 204,
-"h": 306,
+"w": 86,
+"h": 129,
 "n": 14
 },
 {
 "id": "barbarian-lord-02-15",
 "sheet": "Barbarian Lord 02",
 "category": "Hands",
-"w": 185,
-"h": 258,
+"w": 78,
+"h": 108,
 "n": 15
 },
 {
 "id": "barbarian-lord-02-16",
 "sheet": "Barbarian Lord 02",
 "category": "Arms",
-"w": 536,
-"h": 591,
+"w": 225,
+"h": 248,
 "n": 16
 },
 {
 "id": "barbarian-lord-02-17",
 "sheet": "Barbarian Lord 02",
 "category": "Hands",
-"w": 234,
-"h": 176,
+"w": 98,
+"h": 74,
 "n": 17
 },
 {
 "id": "barbarian-lord-02-18",
 "sheet": "Barbarian Lord 02",
 "category": "Heads",
-"w": 311,
-"h": 470,
+"w": 131,
+"h": 197,
 "n": 18
 },
 {
 "id": "barbarian-lord-02-19",
 "sheet": "Barbarian Lord 02",
 "category": "Hair",
-"w": 683,
-"h": 600,
+"w": 287,
+"h": 252,
 "n": 19
 },
 {
 "id": "barbarian-lord-02-20",
 "sheet": "Barbarian Lord 02",
 "category": "Hands",
-"w": 182,
-"h": 177,
+"w": 76,
+"h": 74,
 "n": 20
 },
 {
 "id": "barbarian-lord-02-21",
 "sheet": "Barbarian Lord 02",
 "category": "Hands",
-"w": 197,
-"h": 282,
+"w": 83,
+"h": 118,
 "n": 21
 },
 {
 "id": "barbarian-lord-03-00",
 "sheet": "Barbarian Lord 03",
 "category": "Legs",
-"w": 425,
-"h": 1462,
+"w": 196,
+"h": 673,
 "n": 0
 },
 {
 "id": "barbarian-lord-03-01",
 "sheet": "Barbarian Lord 03",
 "category": "Legs",
-"w": 515,
-"h": 1407,
+"w": 237,
+"h": 647,
 "n": 1
 },
 {
 "id": "barbarian-lord-03-02",
 "sheet": "Barbarian Lord 03",
 "category": "Legs",
-"w": 779,
-"h": 1266,
+"w": 358,
+"h": 582,
 "n": 2
 },
 {
 "id": "barbarian-lord-03-03",
 "sheet": "Barbarian Lord 03",
 "category": "Legs",
-"w": 780,
-"h": 701,
+"w": 359,
+"h": 322,
 "n": 3
 },
 {
 "id": "barbarian-lord-03-04",
 "sheet": "Barbarian Lord 03",
 "category": "Legs",
-"w": 487,
-"h": 621,
+"w": 224,
+"h": 286,
 "n": 4
 },
 {
 "id": "barbarian-lord-03-05",
 "sheet": "Barbarian Lord 03",
 "category": "Legs",
-"w": 569,
-"h": 664,
+"w": 262,
+"h": 305,
 "n": 5
 },
 {
 "id": "barbarian-lord-03-06",
 "sheet": "Barbarian Lord 03",
 "category": "Legs",
-"w": 499,
-"h": 1357,
+"w": 230,
+"h": 624,
 "n": 6
 },
 {
 "id": "barbarian-lord-03-07",
 "sheet": "Barbarian Lord 03",
 "category": "Legs",
-"w": 269,
-"h": 726,
+"w": 124,
+"h": 334,
 "n": 7
 },
 {
 "id": "barbarian-lord-03-08",
 "sheet": "Barbarian Lord 03",
 "category": "Legs",
-"w": 858,
-"h": 678,
+"w": 395,
+"h": 312,
 "n": 8
 },
 {
 "id": "barbarian-lord-2-00",
 "sheet": "Barbarian Lord 2",
 "category": "Legs",
-"w": 240,
-"h": 411,
+"w": 216,
+"h": 370,
 "n": 0
 },
 {
 "id": "barbarian-lord-2-01",
 "sheet": "Barbarian Lord 2",
 "category": "Bodies",
-"w": 903,
-"h": 1069,
+"w": 813,
+"h": 962,
 "n": 1
 },
 {
 "id": "barbarian-lord-2-02",
 "sheet": "Barbarian Lord 2",
 "category": "Heads",
-"w": 200,
-"h": 222,
+"w": 180,
+"h": 200,
 "n": 2
 },
 {
 "id": "barbarian-lord-2-03",
 "sheet": "Barbarian Lord 2",
 "category": "Legs",
-"w": 298,
-"h": 728,
+"w": 268,
+"h": 655,
 "n": 3
 },
 {
 "id": "barbarian-lord-2-04",
 "sheet": "Barbarian Lord 2",
 "category": "Arms",
-"w": 224,
-"h": 279,
+"w": 202,
+"h": 251,
 "n": 4
 },
 {
 "id": "barbarian-lord-2-05",
 "sheet": "Barbarian Lord 2",
 "category": "Legs",
-"w": 592,
-"h": 668,
+"w": 533,
+"h": 601,
 "n": 5
 },
 {
 "id": "barbarian-lord-2-06",
 "sheet": "Barbarian Lord 2",
 "category": "Hair",
-"w": 167,
-"h": 359,
+"w": 150,
+"h": 323,
 "n": 6
 },
 {
 "id": "barbarian-lord-2-07",
 "sheet": "Barbarian Lord 2",
 "category": "Bodies",
-"w": 747,
-"h": 1080,
+"w": 672,
+"h": 972,
 "n": 7
 },
 {
 "id": "barbarian-lord-2-08",
 "sheet": "Barbarian Lord 2",
 "category": "Arms",
-"w": 281,
-"h": 237,
+"w": 253,
+"h": 213,
 "n": 8
 },
 {
 "id": "barbarian-lord-2-09",
 "sheet": "Barbarian Lord 2",
 "category": "Heads",
-"w": 138,
-"h": 238,
+"w": 124,
+"h": 214,
 "n": 9
 },
 {
 "id": "barbarian-lord-2-10",
 "sheet": "Barbarian Lord 2",
 "category": "Legs",
-"w": 256,
-"h": 671,
+"w": 230,
+"h": 604,
 "n": 10
 },
 {
 "id": "barbarian-lord-2-11",
 "sheet": "Barbarian Lord 2",
 "category": "Legs",
-"w": 222,
-"h": 689,
+"w": 200,
+"h": 620,
 "n": 11
 },
 {
 "id": "barbarian-lord-2-12",
 "sheet": "Barbarian Lord 2",
 "category": "Arms",
-"w": 185,
-"h": 277,
+"w": 166,
+"h": 249,
 "n": 12
 },
 {
 "id": "barbarian-lord-2-13",
 "sheet": "Barbarian Lord 2",
 "category": "Bodies",
-"w": 917,
-"h": 578,
+"w": 825,
+"h": 520,
 "n": 13
 },
 {
 "id": "barbarian-lord-2-14",
 "sheet": "Barbarian Lord 2",
 "category": "Heads",
-"w": 217,
-"h": 190,
+"w": 195,
+"h": 171,
 "n": 14
 },
 {
 "id": "barbarian-lord-2-15",
 "sheet": "Barbarian Lord 2",
 "category": "Legs",
-"w": 305,
-"h": 375,
+"w": 274,
+"h": 338,
 "n": 15
 },
 {
 "id": "barbaric-fur-cape-00",
 "sheet": "Barbaric Fur Cape",
 "category": "Capes",
-"w": 1168,
-"h": 1597,
+"w": 677,
+"h": 926,
 "n": 0
 },
 {
 "id": "barbaric-fur-cape-01",
 "sheet": "Barbaric Fur Cape",
 "category": "Capes",
-"w": 919,
-"h": 1638,
+"w": 533,
+"h": 950,
 "n": 1
 },
 {
 "id": "barbaric-fur-cape-02",
 "sheet": "Barbaric Fur Cape",
 "category": "Capes",
-"w": 1192,
-"h": 1464,
+"w": 691,
+"h": 849,
 "n": 2
 },
 {
 "id": "barbaric-fur-cape-03",
 "sheet": "Barbaric Fur Cape",
 "category": "Capes",
-"w": 1648,
-"h": 1624,
+"w": 956,
+"h": 942,
 "n": 3
 },
 {
 "id": "barbaric-fur-cape-04",
 "sheet": "Barbaric Fur Cape",
 "category": "Capes",
-"w": 1104,
-"h": 1200,
+"w": 640,
+"h": 696,
 "n": 4
 },
 {
 "id": "barbaric-fur-cape-05",
 "sheet": "Barbaric Fur Cape",
 "category": "Capes",
-"w": 1632,
-"h": 1344,
+"w": 947,
+"h": 780,
 "n": 5
 },
 {
 "id": "barbaric-fur-cape-06",
 "sheet": "Barbaric Fur Cape",
 "category": "Capes",
-"w": 1216,
-"h": 1512,
+"w": 705,
+"h": 877,
 "n": 6
 },
 {
 "id": "barbaric-fur-cape-07",
 "sheet": "Barbaric Fur Cape",
 "category": "Capes",
-"w": 1255,
-"h": 1687,
+"w": 728,
+"h": 978,
 "n": 7
 },
 {
 "id": "barbaric-fur-cape-08",
 "sheet": "Barbaric Fur Cape",
 "category": "Capes",
-"w": 1224,
-"h": 1432,
+"w": 710,
+"h": 831,
 "n": 8
 },
 {
 "id": "barbaric-fur-cape-09",
 "sheet": "Barbaric Fur Cape",
 "category": "Capes",
-"w": 2367,
-"h": 944,
+"w": 1373,
+"h": 548,
 "n": 9
 },
 {
 "id": "barbaric-fur-cape-10",
 "sheet": "Barbaric Fur Cape",
 "category": "Capes",
-"w": 2331,
-"h": 1111,
+"w": 1352,
+"h": 644,
 "n": 10
 },
 {
 "id": "barbaric-fur-cape-11",
 "sheet": "Barbaric Fur Cape",
 "category": "Capes",
-"w": 2242,
-"h": 1398,
+"w": 1300,
+"h": 811,
 "n": 11
 },
 {
 "id": "barbaric-fur-cape-12",
 "sheet": "Barbaric Fur Cape",
 "category": "Capes",
-"w": 1847,
-"h": 792,
+"w": 1071,
+"h": 459,
 "n": 12
 },
 {
 "id": "barbaric-fur-cape-13",
 "sheet": "Barbaric Fur Cape",
 "category": "Capes",
-"w": 842,
-"h": 1678,
+"w": 488,
+"h": 973,
 "n": 13
 },
 {
 "id": "barbaric-fur-cape-14",
 "sheet": "Barbaric Fur Cape",
 "category": "Capes",
-"w": 1720,
-"h": 1096,
+"w": 998,
+"h": 636,
 "n": 14
 },
 {
 "id": "barbaric-fur-cape-15",
 "sheet": "Barbaric Fur Cape",
 "category": "Capes",
-"w": 1768,
-"h": 816,
+"w": 1025,
+"h": 473,
 "n": 15
 }
 ]
