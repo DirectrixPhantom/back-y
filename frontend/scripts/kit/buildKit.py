@@ -19,13 +19,17 @@ FUSED = {'livia-barlow-05-006', 'livia-bust-000', 'asian-head-023', 'ninja-girl-
 # Each folder's pieces in body-part order (heads, bodies, arms, legs, then clothes and props), sorted by eye on numbered
 # contact sheets 12-13 and kept by piece id in order.json, so leaving a piece out never shifts the others.
 ORDER = json.load(io.open(os.path.join(os.path.dirname(__file__), 'order.json'), encoding='utf-8'))
-# Yacermino drew each sheet at its own size: sheet 05's legs and arms are about 2.5 times the heads on sheet 04. Each
-# factor brings a sheet to sheet 04's scale, measured 12-13 on head height, crown to chin, at full size: sheet 04 138 px,
-# sheet 05 230 (its upside-down head), figure 01-001 189, figure 01-000 92, sheet 02 heads 1.47 times sheet 04's.
-# Bodices (bust) meet sheet 04's necks as drawn. Other Characters factors are by eye against Livia (not measured).
+# Yacermino drew each sheet at its own size: Livia sheet 05's legs and arms are about 2.5 times sheet 04's heads.
+# Pieces on one sheet match each other, so each sheet gets one factor that brings it to sheet 04's size, measured
+# 12-13 on pixel grids. Sheets with heads: head height, crown to chin (sheet 04: 138 px). Sheets without: against a
+# whole Livia (figure 01-000 at sheet 04 size): bodices neck to waist, legs crotch to sole, boots knee to sole, capes
+# shoulder to calf. Two sheets hold two sizes, so some pieces get their own factor: Livia 01's tall figure, and the
+# close-up on Vixen 01 (its head, body, arm and clothes) next to its small whole figure.
 SHEET_SCALE = {'Livia Barlow 04': 1.0, 'livia bust': 1.0, "Livia's cape": 1.0, 'Livia Barlow 05': 0.6, 'Livia Barlow 02': 0.68,
-               'asian head': 0.77, 'Ninja girl kit': 0.77, 'Vixen 01': 1.5, 'Waitress': 1.5, 'Clients And Waitress': 1.5}
-PIECE_SCALE = {'livia-barlow-01-000': 1.5, 'livia-barlow-01-001': 0.73, 'livia-barlow-01-002': 1.5}
+               'Livia Barlow 01': 1.45, 'asian head': 1.0, 'Villainess Head': 1.15, 'Ninja girl kit': 1.0, 'Women Torso 2': 1.0,
+               'Bare Legs 01': 1.3, 'Bare Legs 02': 1.15, 'Bare Legs 03': 1.25, 'Bare Legs 04': 1.05,
+               'Vixen 01': 0.62, 'Waitress': 1.0, 'Clients And Waitress': 1.0}
+PIECE_SCALE = {'livia-barlow-01-001': 0.73, 'vixen-01-000': 1.1}
 SINGULAR = {'Heads': 'Head', 'Bodies': 'Body', 'Arms': 'Arm', 'Sleeves': 'Sleeve', 'Legs': 'Legs', 'Capes': 'Cape', 'Whole Figures': 'Figure',
             'Boots': 'Boot', 'Clothes': 'Clothing', 'Weapons': 'Weapon', 'Blood': 'Blood', 'Props': 'Prop'}
 COVERS = {'Livia': 'livia-barlow-01-000', 'Other Characters': 'waitress-000'}
