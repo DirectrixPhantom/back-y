@@ -1949,8 +1949,7 @@
 "category": "Arms",
 "w": 448,
 "h": 467,
-"n": 0,
-"file": "barbarian-lord-01-00.webp"
+"n": 0
 },
 {
 "id": "barbarian-lord-01-01",
@@ -1958,8 +1957,7 @@
 "category": "Heads",
 "w": 586,
 "h": 840,
-"n": 1,
-"file": "barbarian-lord-01-01.webp"
+"n": 1
 },
 {
 "id": "barbarian-lord-01-02",
@@ -1967,8 +1965,7 @@
 "category": "Heads",
 "w": 422,
 "h": 898,
-"n": 2,
-"file": "barbarian-lord-01-02.webp"
+"n": 2
 },
 {
 "id": "barbarian-lord-01-03",
@@ -1976,8 +1973,7 @@
 "category": "Bodies",
 "w": 1132,
 "h": 1938,
-"n": 3,
-"file": "barbarian-lord-01-03.webp"
+"n": 3
 },
 {
 "id": "barbarian-lord-01-04",
@@ -1985,8 +1981,7 @@
 "category": "Bodies",
 "w": 1936,
 "h": 1795,
-"n": 4,
-"file": "barbarian-lord-01-04.webp"
+"n": 4
 },
 {
 "id": "barbarian-lord-01-05",
@@ -1994,8 +1989,7 @@
 "category": "Arms",
 "w": 497,
 "h": 442,
-"n": 5,
-"file": "barbarian-lord-01-05.webp"
+"n": 5
 },
 {
 "id": "barbarian-lord-01-06",
@@ -2003,8 +1997,7 @@
 "category": "Arms",
 "w": 365,
 "h": 732,
-"n": 6,
-"file": "barbarian-lord-01-06.webp"
+"n": 6
 },
 {
 "id": "barbarian-lord-02-00",
@@ -2012,8 +2005,7 @@
 "category": "Hair",
 "w": 428,
 "h": 939,
-"n": 0,
-"file": "barbarian-lord-02-00.webp"
+"n": 0
 },
 {
 "id": "barbarian-lord-02-01",
@@ -2021,8 +2013,7 @@
 "category": "Heads",
 "w": 318,
 "h": 523,
-"n": 1,
-"file": "barbarian-lord-02-01.webp"
+"n": 1
 },
 {
 "id": "barbarian-lord-02-02",
@@ -2030,8 +2021,7 @@
 "category": "Heads",
 "w": 707,
 "h": 706,
-"n": 2,
-"file": "barbarian-lord-02-02.webp"
+"n": 2
 },
 {
 "id": "barbarian-lord-02-03",
@@ -2039,8 +2029,7 @@
 "category": "Hands",
 "w": 210,
 "h": 246,
-"n": 3,
-"file": "barbarian-lord-02-03.webp"
+"n": 3
 },
 {
 "id": "barbarian-lord-02-04",
@@ -2048,8 +2037,7 @@
 "category": "Arms",
 "w": 511,
 "h": 398,
-"n": 4,
-"file": "barbarian-lord-02-04.webp"
+"n": 4
 },
 {
 "id": "barbarian-lord-02-05",
@@ -2057,8 +2045,7 @@
 "category": "Bodies",
 "w": 1823,
 "h": 2059,
-"n": 5,
-"file": "barbarian-lord-02-05.webp"
+"n": 5
 },
 {
 "id": "barbarian-lord-02-06",
@@ -2066,8 +2053,7 @@
 "category": "Heads",
 "w": 789,
 "h": 681,
-"n": 6,
-"file": "barbarian-lord-02-06.webp"
+"n": 6
 },
 {
 "id": "barbarian-lord-02-07",
@@ -2075,8 +2061,7 @@
 "category": "Hands",
 "w": 175,
 "h": 178,
-"n": 7,
-"file": "barbarian-lord-02-07.webp"
+"n": 7
 },
 {
 "id": "barbarian-lord-02-08",
@@ -2084,8 +2069,7 @@
 "category": "Hands",
 "w": 172,
 "h": 219,
-"n": 8,
-"file": "barbarian-lord-02-08.webp"
+"n": 8
 },
 {
 "id": "barbarian-lord-02-09",
@@ -2093,8 +2077,7 @@
 "category": "Hands",
 "w": 157,
 "h": 266,
-"n": 9,
-"file": "barbarian-lord-02-09.webp"
+"n": 9
 },
 {
 "id": "barbarian-lord-02-10",
@@ -2102,8 +2085,7 @@
 "category": "Arms",
 "w": 431,
 "h": 360,
-"n": 10,
-"file": "barbarian-lord-02-10.webp"
+"n": 10
 },
 {
 "id": "barbarian-lord-02-11",
@@ -2111,8 +2093,7 @@
 "category": "Hair",
 "w": 419,
 "h": 923,
-"n": 11,
-"file": "barbarian-lord-02-11.webp"
+"n": 11
 },
 {
 "id": "barbarian-lord-02-12",
@@ -2120,8 +2101,7 @@
 "category": "Hands",
 "w": 157,
 "h": 313,
-"n": 12,
-"file": "barbarian-lord-02-12.webp"
+"n": 12
 },
 {
 "id": "barbarian-lord-02-13",
@@ -2129,8 +2109,7 @@
 "category": "Heads",
 "w": 1225,
 "h": 709,
-"n": 13,
-"file": "barbarian-lord-02-13.webp"
+"n": 13
 },
 {
 "id": "barbarian-lord-02-14",
@@ -2138,8 +2117,7 @@
 "category": "Hands",
 "w": 204,
 "h": 306,
-"n": 14,
-"file": "barbarian-lord-02-14.webp"
+"n": 14
 },
 {
 "id": "barbarian-lord-02-15",
@@ -2147,8 +2125,7 @@
 "category": "Hands",
 "w": 185,
 "h": 258,
-"n": 15,
-"file": "barbarian-lord-02-15.webp"
+"n": 15
 },
 {
 "id": "barbarian-lord-02-16",
@@ -2156,8 +2133,7 @@
 "category": "Arms",
 "w": 536,
 "h": 591,
-"n": 16,
-"file": "barbarian-lord-02-16.webp"
+"n": 16
 },
 {
 "id": "barbarian-lord-02-17",
@@ -2165,8 +2141,7 @@
 "category": "Hands",
 "w": 234,
 "h": 176,
-"n": 17,
-"file": "barbarian-lord-02-17.webp"
+"n": 17
 },
 {
 "id": "barbarian-lord-02-18",
@@ -2174,8 +2149,7 @@
 "category": "Heads",
 "w": 311,
 "h": 470,
-"n": 18,
-"file": "barbarian-lord-02-18.webp"
+"n": 18
 },
 {
 "id": "barbarian-lord-02-19",
@@ -2183,8 +2157,7 @@
 "category": "Hair",
 "w": 683,
 "h": 600,
-"n": 19,
-"file": "barbarian-lord-02-19.webp"
+"n": 19
 },
 {
 "id": "barbarian-lord-02-20",
@@ -2192,8 +2165,7 @@
 "category": "Hands",
 "w": 182,
 "h": 177,
-"n": 20,
-"file": "barbarian-lord-02-20.webp"
+"n": 20
 },
 {
 "id": "barbarian-lord-02-21",
@@ -2201,8 +2173,7 @@
 "category": "Hands",
 "w": 197,
 "h": 282,
-"n": 21,
-"file": "barbarian-lord-02-21.webp"
+"n": 21
 },
 {
 "id": "barbarian-lord-03-00",
@@ -2210,8 +2181,7 @@
 "category": "Legs",
 "w": 425,
 "h": 1462,
-"n": 0,
-"file": "barbarian-lord-03-00.webp"
+"n": 0
 },
 {
 "id": "barbarian-lord-03-01",
@@ -2219,8 +2189,7 @@
 "category": "Legs",
 "w": 515,
 "h": 1407,
-"n": 1,
-"file": "barbarian-lord-03-01.webp"
+"n": 1
 },
 {
 "id": "barbarian-lord-03-02",
@@ -2228,8 +2197,7 @@
 "category": "Legs",
 "w": 779,
 "h": 1266,
-"n": 2,
-"file": "barbarian-lord-03-02.webp"
+"n": 2
 },
 {
 "id": "barbarian-lord-03-03",
@@ -2237,8 +2205,7 @@
 "category": "Legs",
 "w": 780,
 "h": 701,
-"n": 3,
-"file": "barbarian-lord-03-03.webp"
+"n": 3
 },
 {
 "id": "barbarian-lord-03-04",
@@ -2246,8 +2213,7 @@
 "category": "Legs",
 "w": 487,
 "h": 621,
-"n": 4,
-"file": "barbarian-lord-03-04.webp"
+"n": 4
 },
 {
 "id": "barbarian-lord-03-05",
@@ -2255,8 +2221,7 @@
 "category": "Legs",
 "w": 569,
 "h": 664,
-"n": 5,
-"file": "barbarian-lord-03-05.webp"
+"n": 5
 },
 {
 "id": "barbarian-lord-03-06",
@@ -2264,8 +2229,7 @@
 "category": "Legs",
 "w": 499,
 "h": 1357,
-"n": 6,
-"file": "barbarian-lord-03-06.webp"
+"n": 6
 },
 {
 "id": "barbarian-lord-03-07",
@@ -2273,8 +2237,7 @@
 "category": "Legs",
 "w": 269,
 "h": 726,
-"n": 7,
-"file": "barbarian-lord-03-07.webp"
+"n": 7
 },
 {
 "id": "barbarian-lord-03-08",
@@ -2282,8 +2245,7 @@
 "category": "Legs",
 "w": 858,
 "h": 678,
-"n": 8,
-"file": "barbarian-lord-03-08.webp"
+"n": 8
 },
 {
 "id": "barbarian-lord-2-00",
@@ -2291,8 +2253,7 @@
 "category": "Legs",
 "w": 240,
 "h": 411,
-"n": 0,
-"file": "barbarian-lord-2-00.webp"
+"n": 0
 },
 {
 "id": "barbarian-lord-2-01",
@@ -2300,8 +2261,7 @@
 "category": "Bodies",
 "w": 903,
 "h": 1069,
-"n": 1,
-"file": "barbarian-lord-2-01.webp"
+"n": 1
 },
 {
 "id": "barbarian-lord-2-02",
@@ -2309,8 +2269,7 @@
 "category": "Heads",
 "w": 200,
 "h": 222,
-"n": 2,
-"file": "barbarian-lord-2-02.webp"
+"n": 2
 },
 {
 "id": "barbarian-lord-2-03",
@@ -2318,8 +2277,7 @@
 "category": "Legs",
 "w": 298,
 "h": 728,
-"n": 3,
-"file": "barbarian-lord-2-03.webp"
+"n": 3
 },
 {
 "id": "barbarian-lord-2-04",
@@ -2327,8 +2285,7 @@
 "category": "Arms",
 "w": 224,
 "h": 279,
-"n": 4,
-"file": "barbarian-lord-2-04.webp"
+"n": 4
 },
 {
 "id": "barbarian-lord-2-05",
@@ -2336,8 +2293,7 @@
 "category": "Legs",
 "w": 592,
 "h": 668,
-"n": 5,
-"file": "barbarian-lord-2-05.webp"
+"n": 5
 },
 {
 "id": "barbarian-lord-2-06",
@@ -2345,8 +2301,7 @@
 "category": "Hair",
 "w": 167,
 "h": 359,
-"n": 6,
-"file": "barbarian-lord-2-06.webp"
+"n": 6
 },
 {
 "id": "barbarian-lord-2-07",
@@ -2354,8 +2309,7 @@
 "category": "Bodies",
 "w": 747,
 "h": 1080,
-"n": 7,
-"file": "barbarian-lord-2-07.webp"
+"n": 7
 },
 {
 "id": "barbarian-lord-2-08",
@@ -2363,8 +2317,7 @@
 "category": "Arms",
 "w": 281,
 "h": 237,
-"n": 8,
-"file": "barbarian-lord-2-08.webp"
+"n": 8
 },
 {
 "id": "barbarian-lord-2-09",
@@ -2372,8 +2325,7 @@
 "category": "Heads",
 "w": 138,
 "h": 238,
-"n": 9,
-"file": "barbarian-lord-2-09.webp"
+"n": 9
 },
 {
 "id": "barbarian-lord-2-10",
@@ -2381,8 +2333,7 @@
 "category": "Legs",
 "w": 256,
 "h": 671,
-"n": 10,
-"file": "barbarian-lord-2-10.webp"
+"n": 10
 },
 {
 "id": "barbarian-lord-2-11",
@@ -2390,8 +2341,7 @@
 "category": "Legs",
 "w": 222,
 "h": 689,
-"n": 11,
-"file": "barbarian-lord-2-11.webp"
+"n": 11
 },
 {
 "id": "barbarian-lord-2-12",
@@ -2399,8 +2349,7 @@
 "category": "Arms",
 "w": 185,
 "h": 277,
-"n": 12,
-"file": "barbarian-lord-2-12.webp"
+"n": 12
 },
 {
 "id": "barbarian-lord-2-13",
@@ -2408,8 +2357,7 @@
 "category": "Bodies",
 "w": 917,
 "h": 578,
-"n": 13,
-"file": "barbarian-lord-2-13.webp"
+"n": 13
 },
 {
 "id": "barbarian-lord-2-14",
@@ -2417,8 +2365,7 @@
 "category": "Heads",
 "w": 217,
 "h": 190,
-"n": 14,
-"file": "barbarian-lord-2-14.webp"
+"n": 14
 },
 {
 "id": "barbarian-lord-2-15",
@@ -2426,8 +2373,7 @@
 "category": "Legs",
 "w": 305,
 "h": 375,
-"n": 15,
-"file": "barbarian-lord-2-15.webp"
+"n": 15
 },
 {
 "id": "barbaric-fur-cape-00",
@@ -2435,8 +2381,7 @@
 "category": "Capes",
 "w": 1168,
 "h": 1597,
-"n": 0,
-"file": "barbaric-fur-cape-00.webp"
+"n": 0
 },
 {
 "id": "barbaric-fur-cape-01",
@@ -2444,8 +2389,7 @@
 "category": "Capes",
 "w": 919,
 "h": 1638,
-"n": 1,
-"file": "barbaric-fur-cape-01.webp"
+"n": 1
 },
 {
 "id": "barbaric-fur-cape-02",
@@ -2453,8 +2397,7 @@
 "category": "Capes",
 "w": 1192,
 "h": 1464,
-"n": 2,
-"file": "barbaric-fur-cape-02.webp"
+"n": 2
 },
 {
 "id": "barbaric-fur-cape-03",
@@ -2462,8 +2405,7 @@
 "category": "Capes",
 "w": 1648,
 "h": 1624,
-"n": 3,
-"file": "barbaric-fur-cape-03.webp"
+"n": 3
 },
 {
 "id": "barbaric-fur-cape-04",
@@ -2471,8 +2413,7 @@
 "category": "Capes",
 "w": 1104,
 "h": 1200,
-"n": 4,
-"file": "barbaric-fur-cape-04.webp"
+"n": 4
 },
 {
 "id": "barbaric-fur-cape-05",
@@ -2480,8 +2421,7 @@
 "category": "Capes",
 "w": 1632,
 "h": 1344,
-"n": 5,
-"file": "barbaric-fur-cape-05.webp"
+"n": 5
 },
 {
 "id": "barbaric-fur-cape-06",
@@ -2489,8 +2429,7 @@
 "category": "Capes",
 "w": 1216,
 "h": 1512,
-"n": 6,
-"file": "barbaric-fur-cape-06.webp"
+"n": 6
 },
 {
 "id": "barbaric-fur-cape-07",
@@ -2498,8 +2437,7 @@
 "category": "Capes",
 "w": 1255,
 "h": 1687,
-"n": 7,
-"file": "barbaric-fur-cape-07.webp"
+"n": 7
 },
 {
 "id": "barbaric-fur-cape-08",
@@ -2507,8 +2445,7 @@
 "category": "Capes",
 "w": 1224,
 "h": 1432,
-"n": 8,
-"file": "barbaric-fur-cape-08.webp"
+"n": 8
 },
 {
 "id": "barbaric-fur-cape-09",
@@ -2516,8 +2453,7 @@
 "category": "Capes",
 "w": 2367,
 "h": 944,
-"n": 9,
-"file": "barbaric-fur-cape-09.webp"
+"n": 9
 },
 {
 "id": "barbaric-fur-cape-10",
@@ -2525,8 +2461,7 @@
 "category": "Capes",
 "w": 2331,
 "h": 1111,
-"n": 10,
-"file": "barbaric-fur-cape-10.webp"
+"n": 10
 },
 {
 "id": "barbaric-fur-cape-11",
@@ -2534,8 +2469,7 @@
 "category": "Capes",
 "w": 2242,
 "h": 1398,
-"n": 11,
-"file": "barbaric-fur-cape-11.webp"
+"n": 11
 },
 {
 "id": "barbaric-fur-cape-12",
@@ -2543,8 +2477,7 @@
 "category": "Capes",
 "w": 1847,
 "h": 792,
-"n": 12,
-"file": "barbaric-fur-cape-12.webp"
+"n": 12
 },
 {
 "id": "barbaric-fur-cape-13",
@@ -2552,8 +2485,7 @@
 "category": "Capes",
 "w": 842,
 "h": 1678,
-"n": 13,
-"file": "barbaric-fur-cape-13.webp"
+"n": 13
 },
 {
 "id": "barbaric-fur-cape-14",
@@ -2561,8 +2493,7 @@
 "category": "Capes",
 "w": 1720,
 "h": 1096,
-"n": 14,
-"file": "barbaric-fur-cape-14.webp"
+"n": 14
 },
 {
 "id": "barbaric-fur-cape-15",
@@ -2570,7 +2501,6 @@
 "category": "Capes",
 "w": 1768,
 "h": 816,
-"n": 15,
-"file": "barbaric-fur-cape-15.webp"
+"n": 15
 }
 ]
