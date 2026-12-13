@@ -34,6 +34,7 @@ import {
   Ungroup,
   ArrowUpToLine,
   ArrowDownToLine,
+  Crop,
 } from 'lucide-react'
 import { toggleContrast } from '@/lib/contrast'
 import { downloadBlob } from '@/lib/download'
@@ -203,7 +204,7 @@ export function registerBuiltinCommands(): void {
     run: (e) => void e.videos.setAsBackground(),
     enabled: ({ state }) => state.selection.ids.length === 1 && state.selection.kinds[0] === 'video' && !state.selection.locked,
   }))
-  registerCommand(writableMetadata({ id: 'image.crop', get label() { return t.cmd.imageCrop }, shortcut: 'Enter', get group() { return t.cmdGroup.image }, run: (e) => (e.state.ui.cropping ? e.crop.apply() : e.crop.start()), enabled: ({ state }) => state.ui.cropping !== null || (state.selection.ids.length === 1 && (state.selection.kinds.includes('image') || state.selection.kinds.includes('video')) && !state.selection.editing) }))
+  registerCommand(writableMetadata({ id: 'image.crop', get label() { return t.cmd.imageCrop }, shortcut: 'Enter', get group() { return t.cmdGroup.image }, icon: <Crop size={18} />, run: (e) => (e.state.ui.cropping ? e.crop.apply() : e.crop.start()), enabled: ({ state }) => state.ui.cropping !== null || (state.selection.ids.length === 1 && (state.selection.kinds.includes('image') || state.selection.kinds.includes('video')) && !state.selection.editing) }))
 }
 
 function stepPage(e: EditorEngine, delta: number): void {

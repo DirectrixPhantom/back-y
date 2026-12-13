@@ -80,10 +80,9 @@
   font: var(--spectrum-bold-font-weight) var(--spectrum-font-size-75) / var(--spectrum-line-height-100) var(--font-sans);
 }
 
+/* Groups are set apart by space, not a line (Jet's spacing-not-dividers rule). */
 .sep {
-  height: 1px;
-  margin: var(--spectrum-spacing-75) var(--spectrum-spacing-100);
-  background: var(--color-border);
+  height: var(--spectrum-spacing-100);
 }
 
 @keyframes menu-in {
