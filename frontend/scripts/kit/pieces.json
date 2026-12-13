@@ -1,0 +1,2506 @@
+[
+{
+"id": "asian-head-000",
+"sheet": "asian head",
+"category": "Heads",
+"w": 151,
+"h": 183,
+"n": 0
+},
+{
+"id": "asian-head-001",
+"sheet": "asian head",
+"category": "Heads",
+"w": 166,
+"h": 164,
+"n": 1
+},
+{
+"id": "asian-head-002",
+"sheet": "asian head",
+"category": "Heads",
+"w": 204,
+"h": 156,
+"n": 2
+},
+{
+"id": "asian-head-003",
+"sheet": "asian head",
+"category": "Heads",
+"w": 185,
+"h": 170,
+"n": 3
+},
+{
+"id": "asian-head-004",
+"sheet": "asian head",
+"category": "Heads",
+"w": 152,
+"h": 205,
+"n": 4
+},
+{
+"id": "asian-head-005",
+"sheet": "asian head",
+"category": "Heads",
+"w": 191,
+"h": 179,
+"n": 5
+},
+{
+"id": "asian-head-006",
+"sheet": "asian head",
+"category": "Heads",
+"w": 187,
+"h": 166,
+"n": 6
+},
+{
+"id": "asian-head-007",
+"sheet": "asian head",
+"category": "Heads",
+"w": 199,
+"h": 169,
+"n": 7
+},
+{
+"id": "asian-head-008",
+"sheet": "asian head",
+"category": "Heads",
+"w": 142,
+"h": 197,
+"n": 8
+},
+{
+"id": "asian-head-009",
+"sheet": "asian head",
+"category": "Heads",
+"w": 164,
+"h": 164,
+"n": 9
+},
+{
+"id": "asian-head-010",
+"sheet": "asian head",
+"category": "Heads",
+"w": 153,
+"h": 205,
+"n": 10
+},
+{
+"id": "asian-head-011",
+"sheet": "asian head",
+"category": "Heads",
+"w": 154,
+"h": 197,
+"n": 11
+},
+{
+"id": "asian-head-012",
+"sheet": "asian head",
+"category": "Heads",
+"w": 156,
+"h": 177,
+"n": 12
+},
+{
+"id": "asian-head-013",
+"sheet": "asian head",
+"category": "Heads",
+"w": 163,
+"h": 191,
+"n": 13
+},
+{
+"id": "asian-head-014",
+"sheet": "asian head",
+"category": "Heads",
+"w": 140,
+"h": 180,
+"n": 14
+},
+{
+"id": "asian-head-015",
+"sheet": "asian head",
+"category": "Heads",
+"w": 154,
+"h": 187,
+"n": 15
+},
+{
+"id": "asian-head-016",
+"sheet": "asian head",
+"category": "Heads",
+"w": 149,
+"h": 169,
+"n": 16
+},
+{
+"id": "asian-head-017",
+"sheet": "asian head",
+"category": "Heads",
+"w": 177,
+"h": 193,
+"n": 17
+},
+{
+"id": "asian-head-018",
+"sheet": "asian head",
+"category": "Heads",
+"w": 137,
+"h": 174,
+"n": 18
+},
+{
+"id": "asian-head-019",
+"sheet": "asian head",
+"category": "Heads",
+"w": 159,
+"h": 181,
+"n": 19
+},
+{
+"id": "asian-head-020",
+"sheet": "asian head",
+"category": "Heads",
+"w": 168,
+"h": 197,
+"n": 20
+},
+{
+"id": "asian-head-021",
+"sheet": "asian head",
+"category": "Heads",
+"w": 158,
+"h": 190,
+"n": 21
+},
+{
+"id": "asian-head-022",
+"sheet": "asian head",
+"category": "Heads",
+"w": 149,
+"h": 176,
+"n": 22
+},
+{
+"id": "asian-head-023",
+"sheet": "asian head",
+"category": "Heads",
+"w": 225,
+"h": 342,
+"n": 23
+},
+{
+"id": "asian-head-024",
+"sheet": "asian head",
+"category": "Heads",
+"w": 157,
+"h": 176,
+"n": 24
+},
+{
+"id": "asian-head-025",
+"sheet": "asian head",
+"category": "Heads",
+"w": 241,
+"h": 204,
+"n": 25
+},
+{
+"id": "asian-head-026",
+"sheet": "asian head",
+"category": "Heads",
+"w": 155,
+"h": 188,
+"n": 26
+},
+{
+"id": "asian-head-027",
+"sheet": "asian head",
+"category": "Heads",
+"w": 227,
+"h": 194,
+"n": 27
+},
+{
+"id": "bare-legs-01-000",
+"sheet": "Bare Legs 01",
+"category": "Legs",
+"w": 155,
+"h": 487,
+"n": 0
+},
+{
+"id": "bare-legs-01-001",
+"sheet": "Bare Legs 01",
+"category": "Legs",
+"w": 202,
+"h": 480,
+"n": 1
+},
+{
+"id": "bare-legs-01-002",
+"sheet": "Bare Legs 01",
+"category": "Legs",
+"w": 405,
+"h": 666,
+"n": 2
+},
+{
+"id": "bare-legs-01-003",
+"sheet": "Bare Legs 01",
+"category": "Legs",
+"w": 175,
+"h": 500,
+"n": 3
+},
+{
+"id": "bare-legs-01-004",
+"sheet": "Bare Legs 01",
+"category": "Legs",
+"w": 240,
+"h": 222,
+"n": 4
+},
+{
+"id": "bare-legs-01-005",
+"sheet": "Bare Legs 01",
+"category": "Legs",
+"w": 180,
+"h": 529,
+"n": 5
+},
+{
+"id": "bare-legs-01-006",
+"sheet": "Bare Legs 01",
+"category": "Legs",
+"w": 197,
+"h": 514,
+"n": 6
+},
+{
+"id": "bare-legs-01-007",
+"sheet": "Bare Legs 01",
+"category": "Legs",
+"w": 227,
+"h": 510,
+"n": 7
+},
+{
+"id": "bare-legs-01-008",
+"sheet": "Bare Legs 01",
+"category": "Legs",
+"w": 186,
+"h": 250,
+"n": 8
+},
+{
+"id": "bare-legs-01-009",
+"sheet": "Bare Legs 01",
+"category": "Legs",
+"w": 151,
+"h": 286,
+"n": 9
+},
+{
+"id": "bare-legs-01-010",
+"sheet": "Bare Legs 01",
+"category": "Legs",
+"w": 220,
+"h": 452,
+"n": 10
+},
+{
+"id": "bare-legs-01-011",
+"sheet": "Bare Legs 01",
+"category": "Legs",
+"w": 492,
+"h": 471,
+"n": 11
+},
+{
+"id": "bare-legs-01-012",
+"sheet": "Bare Legs 01",
+"category": "Legs",
+"w": 211,
+"h": 243,
+"n": 12
+},
+{
+"id": "bare-legs-02-000",
+"sheet": "Bare Legs 02",
+"category": "Legs",
+"w": 356,
+"h": 577,
+"n": 0
+},
+{
+"id": "bare-legs-02-001",
+"sheet": "Bare Legs 02",
+"category": "Legs",
+"w": 307,
+"h": 599,
+"n": 1
+},
+{
+"id": "bare-legs-02-002",
+"sheet": "Bare Legs 02",
+"category": "Legs",
+"w": 210,
+"h": 576,
+"n": 2
+},
+{
+"id": "bare-legs-02-003",
+"sheet": "Bare Legs 02",
+"category": "Legs",
+"w": 167,
+"h": 608,
+"n": 3
+},
+{
+"id": "bare-legs-02-004",
+"sheet": "Bare Legs 02",
+"category": "Legs",
+"w": 510,
+"h": 586,
+"n": 4
+},
+{
+"id": "bare-legs-02-005",
+"sheet": "Bare Legs 02",
+"category": "Legs",
+"w": 236,
+"h": 591,
+"n": 5
+},
+{
+"id": "bare-legs-02-006",
+"sheet": "Bare Legs 02",
+"category": "Legs",
+"w": 115,
+"h": 71,
+"n": 6
+},
+{
+"id": "bare-legs-02-007",
+"sheet": "Bare Legs 02",
+"category": "Legs",
+"w": 363,
+"h": 464,
+"n": 7
+},
+{
+"id": "bare-legs-02-008",
+"sheet": "Bare Legs 02",
+"category": "Legs",
+"w": 533,
+"h": 168,
+"n": 8
+},
+{
+"id": "bare-legs-02-009",
+"sheet": "Bare Legs 02",
+"category": "Legs",
+"w": 256,
+"h": 275,
+"n": 9
+},
+{
+"id": "bare-legs-03-000",
+"sheet": "Bare Legs 03",
+"category": "Legs",
+"w": 185,
+"h": 582,
+"n": 0
+},
+{
+"id": "bare-legs-03-001",
+"sheet": "Bare Legs 03",
+"category": "Legs",
+"w": 317,
+"h": 571,
+"n": 1
+},
+{
+"id": "bare-legs-03-002",
+"sheet": "Bare Legs 03",
+"category": "Legs",
+"w": 207,
+"h": 635,
+"n": 2
+},
+{
+"id": "bare-legs-03-003",
+"sheet": "Bare Legs 03",
+"category": "Legs",
+"w": 376,
+"h": 604,
+"n": 3
+},
+{
+"id": "bare-legs-03-004",
+"sheet": "Bare Legs 03",
+"category": "Legs",
+"w": 289,
+"h": 547,
+"n": 4
+},
+{
+"id": "bare-legs-03-005",
+"sheet": "Bare Legs 03",
+"category": "Legs",
+"w": 227,
+"h": 598,
+"n": 5
+},
+{
+"id": "bare-legs-03-006",
+"sheet": "Bare Legs 03",
+"category": "Legs",
+"w": 410,
+"h": 352,
+"n": 6
+},
+{
+"id": "bare-legs-04-000",
+"sheet": "Bare Legs 04",
+"category": "Legs",
+"w": 416,
+"h": 295,
+"n": 0
+},
+{
+"id": "bare-legs-04-001",
+"sheet": "Bare Legs 04",
+"category": "Legs",
+"w": 298,
+"h": 317,
+"n": 1
+},
+{
+"id": "bare-legs-04-002",
+"sheet": "Bare Legs 04",
+"category": "Legs",
+"w": 185,
+"h": 680,
+"n": 2
+},
+{
+"id": "bare-legs-04-003",
+"sheet": "Bare Legs 04",
+"category": "Legs",
+"w": 223,
+"h": 445,
+"n": 3
+},
+{
+"id": "bare-legs-04-004",
+"sheet": "Bare Legs 04",
+"category": "Legs",
+"w": 209,
+"h": 1045,
+"n": 4
+},
+{
+"id": "bare-legs-04-005",
+"sheet": "Bare Legs 04",
+"category": "Legs",
+"w": 180,
+"h": 591,
+"n": 5
+},
+{
+"id": "bare-legs-04-006",
+"sheet": "Bare Legs 04",
+"category": "Legs",
+"w": 326,
+"h": 608,
+"n": 6
+},
+{
+"id": "bare-legs-04-007",
+"sheet": "Bare Legs 04",
+"category": "Legs",
+"w": 268,
+"h": 600,
+"n": 7
+},
+{
+"id": "bare-legs-04-008",
+"sheet": "Bare Legs 04",
+"category": "Legs",
+"w": 289,
+"h": 297,
+"n": 8
+},
+{
+"id": "clients-and-waitress-000",
+"sheet": "Clients And Waitress",
+"category": "Figures",
+"w": 305,
+"h": 54,
+"n": 0
+},
+{
+"id": "clients-and-waitress-001",
+"sheet": "Clients And Waitress",
+"category": "Figures",
+"w": 416,
+"h": 296,
+"n": 1
+},
+{
+"id": "clients-and-waitress-002",
+"sheet": "Clients And Waitress",
+"category": "Figures",
+"w": 416,
+"h": 883,
+"n": 2
+},
+{
+"id": "clients-and-waitress-003",
+"sheet": "Clients And Waitress",
+"category": "Figures",
+"w": 368,
+"h": 530,
+"n": 3
+},
+{
+"id": "clients-and-waitress-004",
+"sheet": "Clients And Waitress",
+"category": "Figures",
+"w": 62,
+"h": 63,
+"n": 4
+},
+{
+"id": "clients-and-waitress-005",
+"sheet": "Clients And Waitress",
+"category": "Figures",
+"w": 339,
+"h": 646,
+"n": 5
+},
+{
+"id": "livia-barlow-01-000",
+"sheet": "Livia Barlow 01",
+"category": "Figures",
+"w": 372,
+"h": 747,
+"n": 0
+},
+{
+"id": "livia-barlow-01-001",
+"sheet": "Livia Barlow 01",
+"category": "Figures",
+"w": 435,
+"h": 1363,
+"n": 1
+},
+{
+"id": "livia-barlow-01-002",
+"sheet": "Livia Barlow 01",
+"category": "Figures",
+"w": 365,
+"h": 637,
+"n": 2
+},
+{
+"id": "livia-barlow-02-000",
+"sheet": "Livia Barlow 02",
+"category": "Figures",
+"w": 460,
+"h": 527,
+"n": 0
+},
+{
+"id": "livia-barlow-02-001",
+"sheet": "Livia Barlow 02",
+"category": "Figures",
+"w": 969,
+"h": 205,
+"n": 1
+},
+{
+"id": "livia-barlow-02-002",
+"sheet": "Livia Barlow 02",
+"category": "Figures",
+"w": 284,
+"h": 146,
+"n": 2
+},
+{
+"id": "livia-barlow-02-003",
+"sheet": "Livia Barlow 02",
+"category": "Figures",
+"w": 163,
+"h": 258,
+"n": 3
+},
+{
+"id": "livia-barlow-02-004",
+"sheet": "Livia Barlow 02",
+"category": "Figures",
+"w": 187,
+"h": 256,
+"n": 4
+},
+{
+"id": "livia-barlow-02-005",
+"sheet": "Livia Barlow 02",
+"category": "Figures",
+"w": 483,
+"h": 362,
+"n": 5
+},
+{
+"id": "livia-barlow-02-006",
+"sheet": "Livia Barlow 02",
+"category": "Figures",
+"w": 287,
+"h": 231,
+"n": 6
+},
+{
+"id": "livia-barlow-02-007",
+"sheet": "Livia Barlow 02",
+"category": "Figures",
+"w": 352,
+"h": 131,
+"n": 7
+},
+{
+"id": "livia-barlow-04-000",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 130,
+"h": 152,
+"n": 0
+},
+{
+"id": "livia-barlow-04-001",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 134,
+"h": 175,
+"n": 1
+},
+{
+"id": "livia-barlow-04-002",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 155,
+"h": 140,
+"n": 2
+},
+{
+"id": "livia-barlow-04-003",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 166,
+"h": 120,
+"n": 3
+},
+{
+"id": "livia-barlow-04-004",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 127,
+"h": 153,
+"n": 4
+},
+{
+"id": "livia-barlow-04-005",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 164,
+"h": 119,
+"n": 5
+},
+{
+"id": "livia-barlow-04-006",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 119,
+"h": 137,
+"n": 6
+},
+{
+"id": "livia-barlow-04-007",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 174,
+"h": 275,
+"n": 7
+},
+{
+"id": "livia-barlow-04-008",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 126,
+"h": 190,
+"n": 8
+},
+{
+"id": "livia-barlow-04-009",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 99,
+"h": 207,
+"n": 9
+},
+{
+"id": "livia-barlow-04-010",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 136,
+"h": 166,
+"n": 10
+},
+{
+"id": "livia-barlow-04-011",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 160,
+"h": 123,
+"n": 11
+},
+{
+"id": "livia-barlow-04-012",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 130,
+"h": 128,
+"n": 12
+},
+{
+"id": "livia-barlow-04-013",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 148,
+"h": 304,
+"n": 13
+},
+{
+"id": "livia-barlow-04-014",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 152,
+"h": 155,
+"n": 14
+},
+{
+"id": "livia-barlow-04-015",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 145,
+"h": 189,
+"n": 15
+},
+{
+"id": "livia-barlow-04-016",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 128,
+"h": 178,
+"n": 16
+},
+{
+"id": "livia-barlow-04-017",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 115,
+"h": 107,
+"n": 17
+},
+{
+"id": "livia-barlow-04-018",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 133,
+"h": 226,
+"n": 18
+},
+{
+"id": "livia-barlow-04-019",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 159,
+"h": 290,
+"n": 19
+},
+{
+"id": "livia-barlow-04-020",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 127,
+"h": 196,
+"n": 20
+},
+{
+"id": "livia-barlow-04-021",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 134,
+"h": 248,
+"n": 21
+},
+{
+"id": "livia-barlow-04-022",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 139,
+"h": 201,
+"n": 22
+},
+{
+"id": "livia-barlow-04-023",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 140,
+"h": 252,
+"n": 23
+},
+{
+"id": "livia-barlow-04-024",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 132,
+"h": 279,
+"n": 24
+},
+{
+"id": "livia-barlow-04-025",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 170,
+"h": 257,
+"n": 25
+},
+{
+"id": "livia-barlow-04-026",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 182,
+"h": 274,
+"n": 26
+},
+{
+"id": "livia-barlow-04-027",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 149,
+"h": 298,
+"n": 27
+},
+{
+"id": "livia-barlow-04-028",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 138,
+"h": 323,
+"n": 28
+},
+{
+"id": "livia-barlow-04-029",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 147,
+"h": 294,
+"n": 29
+},
+{
+"id": "livia-barlow-04-030",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 235,
+"h": 300,
+"n": 30
+},
+{
+"id": "livia-barlow-04-031",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 146,
+"h": 307,
+"n": 31
+},
+{
+"id": "livia-barlow-04-032",
+"sheet": "Livia Barlow 04",
+"category": "Figures",
+"w": 163,
+"h": 249,
+"n": 32
+},
+{
+"id": "livia-barlow-05-000",
+"sheet": "Livia Barlow 05",
+"category": "Figures",
+"w": 177,
+"h": 349,
+"n": 0
+},
+{
+"id": "livia-barlow-05-001",
+"sheet": "Livia Barlow 05",
+"category": "Figures",
+"w": 782,
+"h": 1248,
+"n": 1
+},
+{
+"id": "livia-barlow-05-002",
+"sheet": "Livia Barlow 05",
+"category": "Figures",
+"w": 329,
+"h": 245,
+"n": 2
+},
+{
+"id": "livia-barlow-05-003",
+"sheet": "Livia Barlow 05",
+"category": "Figures",
+"w": 236,
+"h": 316,
+"n": 3
+},
+{
+"id": "livia-barlow-05-004",
+"sheet": "Livia Barlow 05",
+"category": "Figures",
+"w": 418,
+"h": 449,
+"n": 4
+},
+{
+"id": "livia-barlow-05-005",
+"sheet": "Livia Barlow 05",
+"category": "Figures",
+"w": 213,
+"h": 291,
+"n": 5
+},
+{
+"id": "livia-barlow-05-006",
+"sheet": "Livia Barlow 05",
+"category": "Figures",
+"w": 1190,
+"h": 990,
+"n": 6
+},
+{
+"id": "livia-barlow-05-007",
+"sheet": "Livia Barlow 05",
+"category": "Figures",
+"w": 377,
+"h": 491,
+"n": 7
+},
+{
+"id": "livia-barlow-05-008",
+"sheet": "Livia Barlow 05",
+"category": "Figures",
+"w": 309,
+"h": 398,
+"n": 8
+},
+{
+"id": "livia-barlow-05-009",
+"sheet": "Livia Barlow 05",
+"category": "Figures",
+"w": 439,
+"h": 244,
+"n": 9
+},
+{
+"id": "livia-bust-000",
+"sheet": "livia bust",
+"category": "Heads",
+"w": 210,
+"h": 469,
+"n": 0
+},
+{
+"id": "livia-bust-001",
+"sheet": "livia bust",
+"category": "Heads",
+"w": 176,
+"h": 244,
+"n": 1
+},
+{
+"id": "livia-bust-002",
+"sheet": "livia bust",
+"category": "Heads",
+"w": 199,
+"h": 317,
+"n": 2
+},
+{
+"id": "livia-bust-003",
+"sheet": "livia bust",
+"category": "Heads",
+"w": 146,
+"h": 346,
+"n": 3
+},
+{
+"id": "livia-bust-004",
+"sheet": "livia bust",
+"category": "Heads",
+"w": 145,
+"h": 207,
+"n": 4
+},
+{
+"id": "livia-bust-005",
+"sheet": "livia bust",
+"category": "Heads",
+"w": 172,
+"h": 133,
+"n": 5
+},
+{
+"id": "livias-cape-000",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 497,
+"h": 540,
+"n": 0
+},
+{
+"id": "livias-cape-001",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 438,
+"h": 421,
+"n": 1
+},
+{
+"id": "livias-cape-002",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 479,
+"h": 541,
+"n": 2
+},
+{
+"id": "livias-cape-003",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 722,
+"h": 540,
+"n": 3
+},
+{
+"id": "livias-cape-004",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 576,
+"h": 590,
+"n": 4
+},
+{
+"id": "livias-cape-005",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 685,
+"h": 439,
+"n": 5
+},
+{
+"id": "livias-cape-006",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 340,
+"h": 646,
+"n": 6
+},
+{
+"id": "livias-cape-007",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 412,
+"h": 623,
+"n": 7
+},
+{
+"id": "livias-cape-008",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 620,
+"h": 610,
+"n": 8
+},
+{
+"id": "livias-cape-009",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 436,
+"h": 642,
+"n": 9
+},
+{
+"id": "livias-cape-010",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 581,
+"h": 627,
+"n": 10
+},
+{
+"id": "livias-cape-011",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 470,
+"h": 631,
+"n": 11
+},
+{
+"id": "livias-cape-012",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 448,
+"h": 644,
+"n": 12
+},
+{
+"id": "livias-cape-013",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 509,
+"h": 597,
+"n": 13
+},
+{
+"id": "livias-cape-014",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 421,
+"h": 724,
+"n": 14
+},
+{
+"id": "livias-cape-015",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 523,
+"h": 634,
+"n": 15
+},
+{
+"id": "livias-cape-016",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 297,
+"h": 691,
+"n": 16
+},
+{
+"id": "livias-cape-017",
+"sheet": "Livia's cape",
+"category": "Costume",
+"w": 700,
+"h": 335,
+"n": 17
+},
+{
+"id": "ninja-girl-kit-000",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 44,
+"h": 81,
+"n": 0
+},
+{
+"id": "ninja-girl-kit-001",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 88,
+"h": 43,
+"n": 1
+},
+{
+"id": "ninja-girl-kit-002",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 221,
+"h": 252,
+"n": 2
+},
+{
+"id": "ninja-girl-kit-003",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 76,
+"h": 52,
+"n": 3
+},
+{
+"id": "ninja-girl-kit-004",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 209,
+"h": 47,
+"n": 4
+},
+{
+"id": "ninja-girl-kit-005",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 50,
+"h": 161,
+"n": 5
+},
+{
+"id": "ninja-girl-kit-006",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 200,
+"h": 256,
+"n": 6
+},
+{
+"id": "ninja-girl-kit-007",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 122,
+"h": 278,
+"n": 7
+},
+{
+"id": "ninja-girl-kit-008",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 228,
+"h": 251,
+"n": 8
+},
+{
+"id": "ninja-girl-kit-009",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 168,
+"h": 84,
+"n": 9
+},
+{
+"id": "ninja-girl-kit-010",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 59,
+"h": 79,
+"n": 10
+},
+{
+"id": "ninja-girl-kit-011",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 227,
+"h": 211,
+"n": 11
+},
+{
+"id": "ninja-girl-kit-012",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 160,
+"h": 87,
+"n": 12
+},
+{
+"id": "ninja-girl-kit-013",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 67,
+"h": 95,
+"n": 13
+},
+{
+"id": "ninja-girl-kit-014",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 102,
+"h": 128,
+"n": 14
+},
+{
+"id": "ninja-girl-kit-015",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 101,
+"h": 107,
+"n": 15
+},
+{
+"id": "ninja-girl-kit-016",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 215,
+"h": 245,
+"n": 16
+},
+{
+"id": "ninja-girl-kit-017",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 268,
+"h": 182,
+"n": 17
+},
+{
+"id": "ninja-girl-kit-018",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 57,
+"h": 117,
+"n": 18
+},
+{
+"id": "ninja-girl-kit-019",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 214,
+"h": 226,
+"n": 19
+},
+{
+"id": "ninja-girl-kit-020",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 90,
+"h": 70,
+"n": 20
+},
+{
+"id": "ninja-girl-kit-021",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 47,
+"h": 463,
+"n": 21
+},
+{
+"id": "ninja-girl-kit-022",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 179,
+"h": 214,
+"n": 22
+},
+{
+"id": "ninja-girl-kit-023",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 76,
+"h": 131,
+"n": 23
+},
+{
+"id": "ninja-girl-kit-024",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 173,
+"h": 207,
+"n": 24
+},
+{
+"id": "ninja-girl-kit-025",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 159,
+"h": 118,
+"n": 25
+},
+{
+"id": "ninja-girl-kit-026",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 172,
+"h": 165,
+"n": 26
+},
+{
+"id": "ninja-girl-kit-027",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 197,
+"h": 258,
+"n": 27
+},
+{
+"id": "ninja-girl-kit-028",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 144,
+"h": 167,
+"n": 28
+},
+{
+"id": "ninja-girl-kit-029",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 42,
+"h": 124,
+"n": 29
+},
+{
+"id": "ninja-girl-kit-030",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 58,
+"h": 108,
+"n": 30
+},
+{
+"id": "ninja-girl-kit-031",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 128,
+"h": 228,
+"n": 31
+},
+{
+"id": "ninja-girl-kit-032",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 455,
+"h": 289,
+"n": 32
+},
+{
+"id": "ninja-girl-kit-033",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 187,
+"h": 162,
+"n": 33
+},
+{
+"id": "ninja-girl-kit-034",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 136,
+"h": 48,
+"n": 34
+},
+{
+"id": "ninja-girl-kit-035",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 100,
+"h": 248,
+"n": 35
+},
+{
+"id": "ninja-girl-kit-036",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 172,
+"h": 163,
+"n": 36
+},
+{
+"id": "ninja-girl-kit-037",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 202,
+"h": 232,
+"n": 37
+},
+{
+"id": "ninja-girl-kit-038",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 73,
+"h": 121,
+"n": 38
+},
+{
+"id": "ninja-girl-kit-039",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 96,
+"h": 94,
+"n": 39
+},
+{
+"id": "ninja-girl-kit-040",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 106,
+"h": 221,
+"n": 40
+},
+{
+"id": "ninja-girl-kit-041",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 77,
+"h": 42,
+"n": 41
+},
+{
+"id": "ninja-girl-kit-042",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 407,
+"h": 36,
+"n": 42
+},
+{
+"id": "ninja-girl-kit-043",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 67,
+"h": 42,
+"n": 43
+},
+{
+"id": "ninja-girl-kit-044",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 60,
+"h": 35,
+"n": 44
+},
+{
+"id": "ninja-girl-kit-045",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 74,
+"h": 63,
+"n": 45
+},
+{
+"id": "ninja-girl-kit-046",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 119,
+"h": 226,
+"n": 46
+},
+{
+"id": "ninja-girl-kit-047",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 66,
+"h": 35,
+"n": 47
+},
+{
+"id": "ninja-girl-kit-048",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 54,
+"h": 34,
+"n": 48
+},
+{
+"id": "ninja-girl-kit-049",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 66,
+"h": 33,
+"n": 49
+},
+{
+"id": "ninja-girl-kit-050",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 76,
+"h": 58,
+"n": 50
+},
+{
+"id": "ninja-girl-kit-051",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 65,
+"h": 58,
+"n": 51
+},
+{
+"id": "ninja-girl-kit-052",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 234,
+"h": 80,
+"n": 52
+},
+{
+"id": "ninja-girl-kit-053",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 91,
+"h": 207,
+"n": 53
+},
+{
+"id": "ninja-girl-kit-054",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 58,
+"h": 212,
+"n": 54
+},
+{
+"id": "ninja-girl-kit-055",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 75,
+"h": 205,
+"n": 55
+},
+{
+"id": "ninja-girl-kit-056",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 122,
+"h": 211,
+"n": 56
+},
+{
+"id": "ninja-girl-kit-057",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 77,
+"h": 273,
+"n": 57
+},
+{
+"id": "ninja-girl-kit-058",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 214,
+"h": 307,
+"n": 58
+},
+{
+"id": "ninja-girl-kit-059",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 91,
+"h": 204,
+"n": 59
+},
+{
+"id": "ninja-girl-kit-060",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 171,
+"h": 158,
+"n": 60
+},
+{
+"id": "ninja-girl-kit-061",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 76,
+"h": 214,
+"n": 61
+},
+{
+"id": "ninja-girl-kit-062",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 63,
+"h": 207,
+"n": 62
+},
+{
+"id": "ninja-girl-kit-063",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 133,
+"h": 176,
+"n": 63
+},
+{
+"id": "ninja-girl-kit-064",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 90,
+"h": 221,
+"n": 64
+},
+{
+"id": "ninja-girl-kit-065",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 90,
+"h": 107,
+"n": 65
+},
+{
+"id": "ninja-girl-kit-066",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 58,
+"h": 210,
+"n": 66
+},
+{
+"id": "ninja-girl-kit-067",
+"sheet": "Ninja girl kit",
+"category": "Costume",
+"w": 147,
+"h": 113,
+"n": 67
+},
+{
+"id": "villainess-head-000",
+"sheet": "Villainess Head",
+"category": "Heads",
+"w": 247,
+"h": 221,
+"n": 0
+},
+{
+"id": "villainess-head-001",
+"sheet": "Villainess Head",
+"category": "Heads",
+"w": 131,
+"h": 168,
+"n": 1
+},
+{
+"id": "villainess-head-002",
+"sheet": "Villainess Head",
+"category": "Heads",
+"w": 145,
+"h": 174,
+"n": 2
+},
+{
+"id": "villainess-head-003",
+"sheet": "Villainess Head",
+"category": "Heads",
+"w": 267,
+"h": 327,
+"n": 3
+},
+{
+"id": "villainess-head-004",
+"sheet": "Villainess Head",
+"category": "Heads",
+"w": 309,
+"h": 532,
+"n": 4
+},
+{
+"id": "villainess-head-005",
+"sheet": "Villainess Head",
+"category": "Heads",
+"w": 125,
+"h": 164,
+"n": 5
+},
+{
+"id": "villainess-head-006",
+"sheet": "Villainess Head",
+"category": "Heads",
+"w": 151,
+"h": 150,
+"n": 6
+},
+{
+"id": "villainess-head-007",
+"sheet": "Villainess Head",
+"category": "Heads",
+"w": 211,
+"h": 477,
+"n": 7
+},
+{
+"id": "villainess-head-008",
+"sheet": "Villainess Head",
+"category": "Heads",
+"w": 198,
+"h": 305,
+"n": 8
+},
+{
+"id": "villainess-head-009",
+"sheet": "Villainess Head",
+"category": "Heads",
+"w": 141,
+"h": 173,
+"n": 9
+},
+{
+"id": "vixen-01-000",
+"sheet": "Vixen 01",
+"category": "Figures",
+"w": 378,
+"h": 748,
+"n": 0
+},
+{
+"id": "vixen-01-001",
+"sheet": "Vixen 01",
+"category": "Figures",
+"w": 227,
+"h": 260,
+"n": 1
+},
+{
+"id": "vixen-01-002",
+"sheet": "Vixen 01",
+"category": "Figures",
+"w": 165,
+"h": 346,
+"n": 2
+},
+{
+"id": "vixen-01-003",
+"sheet": "Vixen 01",
+"category": "Figures",
+"w": 658,
+"h": 745,
+"n": 3
+},
+{
+"id": "vixen-01-004",
+"sheet": "Vixen 01",
+"category": "Figures",
+"w": 468,
+"h": 597,
+"n": 4
+},
+{
+"id": "vixen-01-005",
+"sheet": "Vixen 01",
+"category": "Figures",
+"w": 202,
+"h": 97,
+"n": 5
+},
+{
+"id": "vixen-01-006",
+"sheet": "Vixen 01",
+"category": "Figures",
+"w": 355,
+"h": 169,
+"n": 6
+},
+{
+"id": "waitress-000",
+"sheet": "Waitress",
+"category": "Figures",
+"w": 593,
+"h": 734,
+"n": 0
+},
+{
+"id": "women-torso-2-000",
+"sheet": "Women Torso 2",
+"category": "Figures",
+"w": 196,
+"h": 283,
+"n": 0
+},
+{
+"id": "women-torso-2-001",
+"sheet": "Women Torso 2",
+"category": "Figures",
+"w": 202,
+"h": 287,
+"n": 1
+},
+{
+"id": "women-torso-2-002",
+"sheet": "Women Torso 2",
+"category": "Figures",
+"w": 217,
+"h": 312,
+"n": 2
+},
+{
+"id": "women-torso-2-003",
+"sheet": "Women Torso 2",
+"category": "Figures",
+"w": 159,
+"h": 238,
+"n": 3
+},
+{
+"id": "women-torso-2-004",
+"sheet": "Women Torso 2",
+"category": "Figures",
+"w": 190,
+"h": 252,
+"n": 4
+},
+{
+"id": "women-torso-2-005",
+"sheet": "Women Torso 2",
+"category": "Figures",
+"w": 261,
+"h": 274,
+"n": 5
+},
+{
+"id": "barbarian-lord-01-00",
+"sheet": "Barbarian Lord 01",
+"category": "Arms",
+"w": 448,
+"h": 467,
+"n": 0
+},
+{
+"id": "barbarian-lord-01-01",
+"sheet": "Barbarian Lord 01",
+"category": "Heads",
+"w": 586,
+"h": 840,
+"n": 1
+},
+{
+"id": "barbarian-lord-01-02",
+"sheet": "Barbarian Lord 01",
+"category": "Heads",
+"w": 422,
+"h": 898,
+"n": 2
+},
+{
+"id": "barbarian-lord-01-03",
+"sheet": "Barbarian Lord 01",
+"category": "Bodies",
+"w": 1132,
+"h": 1938,
+"n": 3
+},
+{
+"id": "barbarian-lord-01-04",
+"sheet": "Barbarian Lord 01",
+"category": "Bodies",
+"w": 1936,
+"h": 1795,
+"n": 4
+},
+{
+"id": "barbarian-lord-01-05",
+"sheet": "Barbarian Lord 01",
+"category": "Arms",
+"w": 497,
+"h": 442,
+"n": 5
+},
+{
+"id": "barbarian-lord-01-06",
+"sheet": "Barbarian Lord 01",
+"category": "Arms",
+"w": 365,
+"h": 732,
+"n": 6
+},
+{
+"id": "barbarian-lord-02-00",
+"sheet": "Barbarian Lord 02",
+"category": "Hair",
+"w": 428,
+"h": 939,
+"n": 0
+},
+{
+"id": "barbarian-lord-02-01",
+"sheet": "Barbarian Lord 02",
+"category": "Heads",
+"w": 318,
+"h": 523,
+"n": 1
+},
+{
+"id": "barbarian-lord-02-02",
+"sheet": "Barbarian Lord 02",
+"category": "Heads",
+"w": 707,
+"h": 706,
+"n": 2
+},
+{
+"id": "barbarian-lord-02-03",
+"sheet": "Barbarian Lord 02",
+"category": "Hands",
+"w": 210,
+"h": 246,
+"n": 3
+},
+{
+"id": "barbarian-lord-02-04",
+"sheet": "Barbarian Lord 02",
+"category": "Arms",
+"w": 511,
+"h": 398,
+"n": 4
+},
+{
+"id": "barbarian-lord-02-05",
+"sheet": "Barbarian Lord 02",
+"category": "Bodies",
+"w": 1823,
+"h": 2059,
+"n": 5
+},
+{
+"id": "barbarian-lord-02-06",
+"sheet": "Barbarian Lord 02",
+"category": "Heads",
+"w": 789,
+"h": 681,
+"n": 6
+},
+{
+"id": "barbarian-lord-02-07",
+"sheet": "Barbarian Lord 02",
+"category": "Hands",
+"w": 175,
+"h": 178,
+"n": 7
+},
+{
+"id": "barbarian-lord-02-08",
+"sheet": "Barbarian Lord 02",
+"category": "Hands",
+"w": 172,
+"h": 219,
+"n": 8
+},
+{
+"id": "barbarian-lord-02-09",
+"sheet": "Barbarian Lord 02",
+"category": "Hands",
+"w": 157,
+"h": 266,
+"n": 9
+},
+{
+"id": "barbarian-lord-02-10",
+"sheet": "Barbarian Lord 02",
+"category": "Arms",
+"w": 431,
+"h": 360,
+"n": 10
+},
+{
+"id": "barbarian-lord-02-11",
+"sheet": "Barbarian Lord 02",
+"category": "Hair",
+"w": 419,
+"h": 923,
+"n": 11
+},
+{
+"id": "barbarian-lord-02-12",
+"sheet": "Barbarian Lord 02",
+"category": "Hands",
+"w": 157,
+"h": 313,
+"n": 12
+},
+{
+"id": "barbarian-lord-02-13",
+"sheet": "Barbarian Lord 02",
+"category": "Heads",
+"w": 1225,
+"h": 709,
+"n": 13
+},
+{
+"id": "barbarian-lord-02-14",
+"sheet": "Barbarian Lord 02",
+"category": "Hands",
+"w": 204,
+"h": 306,
+"n": 14
+},
+{
+"id": "barbarian-lord-02-15",
+"sheet": "Barbarian Lord 02",
+"category": "Hands",
+"w": 185,
+"h": 258,
+"n": 15
+},
+{
+"id": "barbarian-lord-02-16",
+"sheet": "Barbarian Lord 02",
+"category": "Arms",
+"w": 536,
+"h": 591,
+"n": 16
+},
+{
+"id": "barbarian-lord-02-17",
+"sheet": "Barbarian Lord 02",
+"category": "Hands",
+"w": 234,
+"h": 176,
+"n": 17
+},
+{
+"id": "barbarian-lord-02-18",
+"sheet": "Barbarian Lord 02",
+"category": "Heads",
+"w": 311,
+"h": 470,
+"n": 18
+},
+{
+"id": "barbarian-lord-02-19",
+"sheet": "Barbarian Lord 02",
+"category": "Hair",
+"w": 683,
+"h": 600,
+"n": 19
+},
+{
+"id": "barbarian-lord-02-20",
+"sheet": "Barbarian Lord 02",
+"category": "Hands",
+"w": 182,
+"h": 177,
+"n": 20
+},
+{
+"id": "barbarian-lord-02-21",
+"sheet": "Barbarian Lord 02",
+"category": "Hands",
+"w": 197,
+"h": 282,
+"n": 21
+},
+{
+"id": "barbarian-lord-03-00",
+"sheet": "Barbarian Lord 03",
+"category": "Legs",
+"w": 425,
+"h": 1462,
+"n": 0
+},
+{
+"id": "barbarian-lord-03-01",
+"sheet": "Barbarian Lord 03",
+"category": "Legs",
+"w": 515,
+"h": 1407,
+"n": 1
+},
+{
+"id": "barbarian-lord-03-02",
+"sheet": "Barbarian Lord 03",
+"category": "Legs",
+"w": 779,
+"h": 1266,
+"n": 2
+},
+{
+"id": "barbarian-lord-03-03",
+"sheet": "Barbarian Lord 03",
+"category": "Legs",
+"w": 780,
+"h": 701,
+"n": 3
+},
+{
+"id": "barbarian-lord-03-04",
+"sheet": "Barbarian Lord 03",
+"category": "Legs",
+"w": 487,
+"h": 621,
+"n": 4
+},
+{
+"id": "barbarian-lord-03-05",
+"sheet": "Barbarian Lord 03",
+"category": "Legs",
+"w": 569,
+"h": 664,
+"n": 5
+},
+{
+"id": "barbarian-lord-03-06",
+"sheet": "Barbarian Lord 03",
+"category": "Legs",
+"w": 499,
+"h": 1357,
+"n": 6
+},
+{
+"id": "barbarian-lord-03-07",
+"sheet": "Barbarian Lord 03",
+"category": "Legs",
+"w": 269,
+"h": 726,
+"n": 7
+},
+{
+"id": "barbarian-lord-03-08",
+"sheet": "Barbarian Lord 03",
+"category": "Legs",
+"w": 858,
+"h": 678,
+"n": 8
+},
+{
+"id": "barbarian-lord-2-00",
+"sheet": "Barbarian Lord 2",
+"category": "Legs",
+"w": 240,
+"h": 411,
+"n": 0
+},
+{
+"id": "barbarian-lord-2-01",
+"sheet": "Barbarian Lord 2",
+"category": "Bodies",
+"w": 903,
+"h": 1069,
+"n": 1
+},
+{
+"id": "barbarian-lord-2-02",
+"sheet": "Barbarian Lord 2",
+"category": "Heads",
+"w": 200,
+"h": 222,
+"n": 2
+},
+{
+"id": "barbarian-lord-2-03",
+"sheet": "Barbarian Lord 2",
+"category": "Legs",
+"w": 298,
+"h": 728,
+"n": 3
+},
+{
+"id": "barbarian-lord-2-04",
+"sheet": "Barbarian Lord 2",
+"category": "Arms",
+"w": 224,
+"h": 279,
+"n": 4
+},
+{
+"id": "barbarian-lord-2-05",
+"sheet": "Barbarian Lord 2",
+"category": "Legs",
+"w": 592,
+"h": 668,
+"n": 5
+},
+{
+"id": "barbarian-lord-2-06",
+"sheet": "Barbarian Lord 2",
+"category": "Hair",
+"w": 167,
+"h": 359,
+"n": 6
+},
+{
+"id": "barbarian-lord-2-07",
+"sheet": "Barbarian Lord 2",
+"category": "Bodies",
+"w": 747,
+"h": 1080,
+"n": 7
+},
+{
+"id": "barbarian-lord-2-08",
+"sheet": "Barbarian Lord 2",
+"category": "Arms",
+"w": 281,
+"h": 237,
+"n": 8
+},
+{
+"id": "barbarian-lord-2-09",
+"sheet": "Barbarian Lord 2",
+"category": "Heads",
+"w": 138,
+"h": 238,
+"n": 9
+},
+{
+"id": "barbarian-lord-2-10",
+"sheet": "Barbarian Lord 2",
+"category": "Legs",
+"w": 256,
+"h": 671,
+"n": 10
+},
+{
+"id": "barbarian-lord-2-11",
+"sheet": "Barbarian Lord 2",
+"category": "Legs",
+"w": 222,
+"h": 689,
+"n": 11
+},
+{
+"id": "barbarian-lord-2-12",
+"sheet": "Barbarian Lord 2",
+"category": "Arms",
+"w": 185,
+"h": 277,
+"n": 12
+},
+{
+"id": "barbarian-lord-2-13",
+"sheet": "Barbarian Lord 2",
+"category": "Bodies",
+"w": 917,
+"h": 578,
+"n": 13
+},
+{
+"id": "barbarian-lord-2-14",
+"sheet": "Barbarian Lord 2",
+"category": "Heads",
+"w": 217,
+"h": 190,
+"n": 14
+},
+{
+"id": "barbarian-lord-2-15",
+"sheet": "Barbarian Lord 2",
+"category": "Legs",
+"w": 305,
+"h": 375,
+"n": 15
+},
+{
+"id": "barbaric-fur-cape-00",
+"sheet": "Barbaric Fur Cape",
+"category": "Capes",
+"w": 1168,
+"h": 1597,
+"n": 0
+},
+{
+"id": "barbaric-fur-cape-01",
+"sheet": "Barbaric Fur Cape",
+"category": "Capes",
+"w": 919,
+"h": 1638,
+"n": 1
+},
+{
+"id": "barbaric-fur-cape-02",
+"sheet": "Barbaric Fur Cape",
+"category": "Capes",
+"w": 1192,
+"h": 1464,
+"n": 2
+},
+{
+"id": "barbaric-fur-cape-03",
+"sheet": "Barbaric Fur Cape",
+"category": "Capes",
+"w": 1648,
+"h": 1624,
+"n": 3
+},
+{
+"id": "barbaric-fur-cape-04",
+"sheet": "Barbaric Fur Cape",
+"category": "Capes",
+"w": 1104,
+"h": 1200,
+"n": 4
+},
+{
+"id": "barbaric-fur-cape-05",
+"sheet": "Barbaric Fur Cape",
+"category": "Capes",
+"w": 1632,
+"h": 1344,
+"n": 5
+},
+{
+"id": "barbaric-fur-cape-06",
+"sheet": "Barbaric Fur Cape",
+"category": "Capes",
+"w": 1216,
+"h": 1512,
+"n": 6
+},
+{
+"id": "barbaric-fur-cape-07",
+"sheet": "Barbaric Fur Cape",
+"category": "Capes",
+"w": 1255,
+"h": 1687,
+"n": 7
+},
+{
+"id": "barbaric-fur-cape-08",
+"sheet": "Barbaric Fur Cape",
+"category": "Capes",
+"w": 1224,
+"h": 1432,
+"n": 8
+},
+{
+"id": "barbaric-fur-cape-09",
+"sheet": "Barbaric Fur Cape",
+"category": "Capes",
+"w": 2367,
+"h": 944,
+"n": 9
+},
+{
+"id": "barbaric-fur-cape-10",
+"sheet": "Barbaric Fur Cape",
+"category": "Capes",
+"w": 2331,
+"h": 1111,
+"n": 10
+},
+{
+"id": "barbaric-fur-cape-11",
+"sheet": "Barbaric Fur Cape",
+"category": "Capes",
+"w": 2242,
+"h": 1398,
+"n": 11
+},
+{
+"id": "barbaric-fur-cape-12",
+"sheet": "Barbaric Fur Cape",
+"category": "Capes",
+"w": 1847,
+"h": 792,
+"n": 12
+},
+{
+"id": "barbaric-fur-cape-13",
+"sheet": "Barbaric Fur Cape",
+"category": "Capes",
+"w": 842,
+"h": 1678,
+"n": 13
+},
+{
+"id": "barbaric-fur-cape-14",
+"sheet": "Barbaric Fur Cape",
+"category": "Capes",
+"w": 1720,
+"h": 1096,
+"n": 14
+},
+{
+"id": "barbaric-fur-cape-15",
+"sheet": "Barbaric Fur Cape",
+"category": "Capes",
+"w": 1768,
+"h": 816,
+"n": 15
+}
+]
