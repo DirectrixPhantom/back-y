@@ -5,6 +5,7 @@ import { useEditor, useSelection } from '../context'
 import { t } from '../strings'
 import { Popover } from '../ui/Popover'
 import { Tooltip } from '../ui/Tooltip'
+import { formatShortcut } from '../shortcuts'
 import { type Limit, clampTo, rangeHint } from './limits'
 import { PopoverTool, ToolButton } from './parts'
 import ed from '../chrome/ed.module.css'
@@ -211,16 +212,34 @@ export function OpacityTool({ testId = 'ed-opacity' }: { testId?: string }) {
   )
 }
 
+/** Canva's Flip: one labelled button that opens Flip horizontal and Flip vertical (Shift+H, Shift+V). */
 export function FlipTools() {
   const editor = useEditor()
+  const ref = useRef<HTMLButtonElement>(null)
+  const [open, setOpen] = useState(false)
+  const close = useCallback(() => setOpen(false), [])
+  const run = (dir: 'horizontal' | 'vertical'): void => {
+    editor.arrange.flip(dir)
+    close()
+  }
   return (
     <>
-      <ToolButton label={t.toolbar.flipH} onClick={() => editor.arrange.flip('horizontal')} testId="ed-flip-h">
-        {I.flipH}
-      </ToolButton>
-      <ToolButton label={t.toolbar.flipV} onClick={() => editor.arrange.flip('vertical')} testId="ed-flip-v">
-        {I.flipV}
-      </ToolButton>
+      <Tooltip label={t.toolbar.flip} disabled={open}>
+        <button ref={ref} type="button" className={`${ed.toolBtn} ${open ? ed.active : ''}`} aria-label={t.toolbar.flip} aria-haspopup="menu" aria-expanded={open} data-testid="ed-flip" onClick={() => setOpen((o) => !o)}>
+          {I.flipH}
+          <span className={ed.toolText}>{t.toolbar.flip}</span>
+        </button>
+      </Tooltip>
+      <Popover open={open} onClose={close} anchorRef={ref} label={t.toolbar.flip} placement="bottom" variant="plain" cover>
+        <div className={ed.menuList} role="menu" data-testid="ed-flip-menu">
+          <button type="button" role="menuitem" className={ed.menuItem} data-testid="ed-flip-h" onClick={() => run('horizontal')}>
+            {t.toolbar.flipH} <span>{formatShortcut('Shift+H')}</span>
+          </button>
+          <button type="button" role="menuitem" className={ed.menuItem} data-testid="ed-flip-v" onClick={() => run('vertical')}>
+            {t.toolbar.flipV} <span>{formatShortcut('Shift+V')}</span>
+          </button>
+        </div>
+      </Popover>
     </>
   )
 }
