@@ -35,9 +35,8 @@ SHEET_SCALE = {'Livia Barlow 04': 1.0, 'livia bust': 1.0, "Livia's cape": 1.0, '
                'Vixen 01': 0.62, 'Waitress': 1.0, 'Clients And Waitress': 1.0,
                # Barbarian Lord: heads crown to chin (sheet 01 344 px, 02 365, 2 169), made 10% bigger than Livia's since
                # he is a man (a guess, nothing Yacermino said). Sheet 03 (legs) and the fur cape matched to sheet 2's legs and cape.
-               # His pictures are stored already shrunk by these factors (01 0.44, 02 0.42, 2 0.9, 03 0.46, cape 0.58), at Livia's
-               # resolution, so the site stays small enough for GitHub Pages to deploy; so their factor here is 1.
-               }
+               # Full resolution, as cut from his sheets (Jet 12-13: "no lower res pics").
+               'Barbarian Lord 01': 0.44, 'Barbarian Lord 02': 0.42, 'Barbarian Lord 2': 0.9, 'Barbarian Lord 03': 0.46, 'Barbaric Fur Cape': 0.58}
 PIECE_SCALE = {'livia-barlow-01-001': 0.73, 'vixen-01-000': 1.1}
 SINGULAR = {'Hair': 'Hair', 'Hands': 'Hand', 'Heads': 'Head', 'Bodies': 'Body', 'Arms': 'Arm', 'Sleeves': 'Sleeve', 'Legs': 'Legs', 'Capes': 'Cape', 'Whole Figures': 'Figure',
             'Boots': 'Boot', 'Clothes': 'Clothing', 'Weapons': 'Weapon', 'Blood': 'Blood', 'Props': 'Prop'}
