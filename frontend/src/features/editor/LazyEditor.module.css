@@ -3,4 +3,26 @@
   height: 100vh;
   height: 100dvh;
   min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.editor {
+  flex: 1;
+  min-height: 0;
+}
+
+.legal {
+  flex: none;
+  margin: 0;
+  padding: var(--spectrum-spacing-50) var(--spectrum-spacing-200);
+  background: var(--color-bg-subtle);
+  color: var(--color-text-muted);
+  font: var(--spectrum-regular-font-weight) var(--spectrum-font-size-50) / var(--spectrum-line-height-100) var(--font-sans);
+  text-align: center;
+}
+
+.legal a {
+  color: inherit;
+  text-decoration: underline;
 }

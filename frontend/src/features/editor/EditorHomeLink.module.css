@@ -8,3 +8,8 @@
 .link:hover {
   transform: scale(1.06);
 }
+
+.mark {
+  display: inline-flex;
+  flex: none;
+}

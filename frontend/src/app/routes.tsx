@@ -7,6 +7,7 @@ import { PageLoader } from './PageLoader'
 import { RouteErrorPage } from './RouteErrorPage'
 import { AuthLayout } from './layouts/AuthLayout'
 import { MarketingLayout } from './layouts/MarketingLayout'
+import { STATIC_SITE } from '@/lib/staticSite'
 import { RootLayout } from './layouts/RootLayout'
 
 const LandingPage = lazy(() => import('@/pages/LandingPage'))
@@ -51,7 +52,11 @@ export const routes: RouteObject[] = [
         children: [
           {
             element: localizedView(() => <MarketingLayout />),
-            children: [
+            // The static site has no landing page: every marketing address opens the editor.
+            children: STATIC_SITE ? [
+              { index: true, element: <Navigate to="/create" replace /> },
+              { path: '*', element: <Navigate to="/create" replace /> },
+            ] : [
               { index: true, element: localizedView(() => <LandingPage />) },
               { path: 'templates', element: localizedView(() => <TemplatesPage />) },
               { path: 'templates/:slug', element: localizedView(() => <TemplateDetailPage />) },
